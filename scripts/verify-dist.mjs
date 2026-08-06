@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url'
 
 const root = new URL('../dist/', import.meta.url)
 const requiredFiles = [
+  '_headers',
   'index.html',
   'manifest.webmanifest',
   'sw.js',
@@ -51,6 +52,16 @@ for (const path of assetReferences) {
 
 const webManifest = JSON.parse(await readFile(new URL('manifest.webmanifest', root), 'utf8'))
 if (webManifest.start_url !== './' || webManifest.scope !== './') failures.push('PWA start_url 和 scope 必须为相对路径 ./')
+
+const cloudflareHeaders = await readFile(new URL('_headers', root), 'utf8')
+for (const route of ['/', '/index.html', '/sw.js', '/manifest.webmanifest', '/soundfonts/manifest.json']) {
+  const escapedRoute = route.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  const rule = new RegExp(`(?:^|\\n)${escapedRoute}\\n\\s+Cache-Control: no-cache, no-store, must-revalidate(?:\\n|$)`)
+  if (!rule.test(cloudflareHeaders)) failures.push(`Cloudflare Pages _headers 缺少 ${route} 的禁止陈旧缓存规则`)
+}
+if (!/(?:^|\n)\/assets\/\*\n\s+Cache-Control: public, max-age=31536000, immutable(?:\n|$)/.test(cloudflareHeaders)) {
+  failures.push('Cloudflare Pages _headers 缺少带哈希 assets 的长期缓存规则')
+}
 
 const textExtensions = new Set(['.html', '.js', '.css', '.json', '.webmanifest'])
 const walk = async directory => {

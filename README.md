@@ -63,7 +63,7 @@ npm ci
 npm run build
 ```
 
-将构建生成的 `dist/` 目录原样发布到任意静态 Web 服务器即可。产物使用相对资源路径，既可部署在域名根路径，也可部署在 `/tools/lmnl/` 一类子目录；不需要 Node.js 服务端、外部 CDN 或额外复制 SF2。不要通过 `file://` 直接打开 `index.html`，AudioWorklet、PWA 和浏览器安全策略要求通过 HTTP(S) 提供文件。
+将构建生成的 `dist/` 目录原样发布到任意静态 Web 服务器即可。产物使用相对资源路径，既可部署在域名根路径，也可部署在 `/tools/lmnl/` 一类子目录；不需要 Node.js 服务端、外部 CDN 或额外复制 SF2。不要通过 `file://` 直接打开 `index.html`，AudioWorklet、PWA 和浏览器安全策略要求通过 HTTP(S) 提供文件。项目随构建提供 Cloudflare Pages `_headers`，会为入口、Service Worker、manifest 和带哈希资源设置合适的缓存策略。
 
 详细的静态服务器配置、缓存策略和发布检查见 [部署手册](./docs/部署手册.md)。
 
