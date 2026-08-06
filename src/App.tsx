@@ -11,16 +11,16 @@ import { serializeLMNL } from './lmnl/serializer'
 import type { TimelineEvent } from './lmnl/types'
 import { downloadBlob, exportMidi, importMidi } from './midi'
 import { AudioEngine } from './player/audioEngine'
-import { loadCachedSoundFont, loadLocalSoundFont, loadSoundFontFromUrl } from './soundfont/loader'
+import { loadCachedSoundFont, loadLocalSoundFont, loadSoundFontFromUrl, preloadDefaultSoundFont, resetDefaultSoundFontPreload } from './soundfont/loader'
 import type { SoundFontMetadata, SoundFontProgress } from './soundfont/types'
 import { clearSoundFontCache, deleteCachedSoundFont, listCachedSoundFonts } from './soundfont/cache'
 import { barAtQuarter, durationSeconds, localPosition, quarterToSeconds, secondsToQuarter } from './lmnl/timeline'
 import { detectAudioExportCapability, estimatePcmBytes, exportAudio, type AudioExportCapability, type AudioExportProgress } from './export/audio-export'
 import { readSoundFontPreference, writeSoundFontPreference, type SoundFontPreference } from './soundfont/preference'
+import { formatBytes, formatSoundFontProgress } from './soundfont/progress'
 
 type Dialog = 'export' | 'settings' | 'help' | 'menu' | 'demos' | null
 const formatTime = (seconds: number) => `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${(seconds % 60).toFixed(1).padStart(4, '0')}`
-const formatBytes = (bytes: number) => bytes >= 1024 ** 2 ? `${(bytes / 1024 ** 2).toFixed(1)} MB` : `${Math.ceil(bytes / 1024)} KB`
 const MIN_ZOOM = .125
 const MAX_ZOOM = 8
 const MIN_EDITOR_FONT_SIZE = 8
@@ -95,6 +95,10 @@ function App() {
       ? previous
       : { start, span, barStart, barSpan })
   }, [])
+  const reportSoundfont = useCallback((progress: SoundFontProgress) => {
+    setSoundfontProgress(progress)
+    setNotice(formatSoundFontProgress(progress))
+  }, [])
 
   useEffect(() => { engine.current.setMaster(master) }, [master])
   useEffect(() => {
@@ -102,6 +106,15 @@ function App() {
     catch { /* Storage may be disabled; the active session still keeps the setting. */ }
   }, [editorFontSize])
   useEffect(() => () => { cancelAnimationFrame(frame.current); exportAbort.current?.abort(); engine.current.close() }, [])
+  useEffect(() => {
+    let active = true
+    void preloadDefaultSoundFont(progress => { if (active) reportSoundfont(progress) }).catch(error => {
+      if (!active) return
+      setSoundfontProgress(null)
+      setNotice(error instanceof Error ? `内置 TimGM 6MB 音源预下载失败：${error.message}；播放时将重试` : '内置 TimGM 6MB 音源预下载失败；播放时将重试')
+    })
+    return () => { active = false }
+  }, [reportSoundfont])
   useEffect(() => {
     const clampWidths = () => {
       const reserved = window.innerWidth <= 1180 ? 360 : trackWidth + 420
@@ -172,7 +185,6 @@ function App() {
     return () => cancelAnimationFrame(meterFrame.current)
   }, [playing])
 
-  const reportSoundfont = (progress: SoundFontProgress) => { setSoundfontProgress(progress); setNotice(progress.label) }
   const cancelPlayback = () => { playbackRequest.current += 1; setPlaying(false); engine.current.stop() }
   const setPreferredSoundFont = (preference: SoundFontPreference | null) => {
     setSoundfontPreference(preference)
@@ -362,6 +374,7 @@ function App() {
     try {
       cancelPlayback()
       await clearSoundFontCache()
+      resetDefaultSoundFontPreload()
       setPreferredSoundFont(null)
       setCachedSoundfonts([])
       await engine.current.initialize(master)
@@ -457,7 +470,7 @@ function App() {
         <button className="button ghost" onClick={saveLMNL} disabled={empty}><Save size={15}/>保存</button>
         <button className="button ghost" onClick={() => setDialog('export')} disabled={empty}><Download size={15}/>导出</button>
       </div>
-      <div className="sound-status"><span className="status-dot"/><span>{notice}</span>{audioTask?.percent !== undefined && audioTask.stage !== 'complete' ? <i style={{ width: `${audioTask.percent}%` }}/> : soundfontProgress?.percent !== undefined && soundfontProgress.stage !== 'ready' && <i style={{ width: `${soundfontProgress.percent}%` }}/>}</div>
+      <div className="sound-status" role="status" aria-live="polite" aria-atomic="true" title={notice}><span className="status-dot"/><span>{notice}</span>{audioTask?.percent !== undefined && audioTask.stage !== 'complete' ? <i aria-hidden="true" style={{ width: `${audioTask.percent}%` }}/> : soundfontProgress?.percent !== undefined && soundfontProgress.stage !== 'ready' && <i aria-hidden="true" style={{ width: `${soundfontProgress.percent}%` }}/>}</div>
       <div className="top-actions">
         <IconButton label="帮助" onClick={() => setDialog('help')}><CircleHelp size={17}/></IconButton>
         <IconButton label="设置" onClick={() => setDialog('settings')}><Settings size={17}/></IconButton>

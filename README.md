@@ -73,7 +73,7 @@ npm run build
 - WebM/Opus 导出需要 WebCodecs `AudioEncoder`、`AudioData` 以及可用的 Opus 编码器。
 - 应用会通过 `AudioEncoder.isConfigSupported()` 检测真实能力，不只检查 API 是否存在。
 - 不支持音频编码时，LMNL 编辑、SF2 播放和 MIDI 导出仍可使用。
-- PWA 缓存应用壳；大型 SoundFont 不进入 Workbox，而由带 SHA-256 校验、进度与元数据的 Cache Storage/IndexedDB 层管理。
+- PWA 缓存应用壳；大型 SoundFont 不进入 Workbox。进入首页时会立即开始预下载内置 TimGM 6MB，顶栏信息实时显示百分比和传输字节，首次播放复用同一下载任务；文件由带 SHA-256 校验、进度与元数据的 Cache Storage/IndexedDB 层管理。
 
 ## 数据与隐私
 

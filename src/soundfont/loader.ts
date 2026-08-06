@@ -4,6 +4,18 @@ import { publicAssetUrl } from '../publicAsset'
 
 const emit = (callback: ((progress: SoundFontProgress) => void) | undefined, progress: SoundFontProgress) => callback?.(progress)
 
+let defaultSoundFontTask: Promise<LoadedSoundFont> | undefined
+let defaultSoundFontProgress: SoundFontProgress | undefined
+const defaultSoundFontListeners = new Set<(progress: SoundFontProgress) => void>()
+
+function emitDefaultSoundFont(progress: SoundFontProgress) {
+  defaultSoundFontProgress = progress
+  defaultSoundFontListeners.forEach(listener => {
+    try { listener(progress) }
+    catch { /* One UI observer must not interrupt the shared download. */ }
+  })
+}
+
 export async function sha256(buffer: ArrayBuffer): Promise<string> {
   const hash = await crypto.subtle.digest('SHA-256', buffer)
   return [...new Uint8Array(hash)].map(value => value.toString(16).padStart(2, '0')).join('')
@@ -17,6 +29,39 @@ export async function loadManifest(signal?: AbortSignal): Promise<SoundFontManif
   const response = await fetch(publicAssetUrl('soundfonts/manifest.json'), { signal })
   if (!response.ok) throw new Error(`SoundFont manifest 加载失败：HTTP ${response.status}`)
   return response.json()
+}
+
+/**
+ * Starts loading the bundled default SoundFont without initializing Web Audio.
+ * All callers share one task, so startup preloading and the first playback never
+ * download the same file twice.
+ */
+export function preloadDefaultSoundFont(onProgress?: (progress: SoundFontProgress) => void): Promise<LoadedSoundFont> {
+  if (onProgress) {
+    defaultSoundFontListeners.add(onProgress)
+    if (defaultSoundFontProgress) onProgress(defaultSoundFontProgress)
+  }
+  if (!defaultSoundFontTask) {
+    emitDefaultSoundFont({ stage: 'checking-cache', label: '正在准备内置 TimGM 6MB 音源…' })
+    defaultSoundFontTask = (async () => {
+      const manifest = await loadManifest()
+      const entry = manifest.soundfonts.find(item => item.id === manifest.defaultId)
+      if (!entry) throw new Error('SoundFont manifest 中没有默认音源')
+      return loadSoundFont(entry, emitDefaultSoundFont)
+    })().catch(error => {
+      defaultSoundFontTask = undefined
+      defaultSoundFontProgress = undefined
+      throw error
+    })
+  }
+  const task = defaultSoundFontTask
+  return onProgress ? task.finally(() => defaultSoundFontListeners.delete(onProgress)) : task
+}
+
+/** Invalidates the session task after the persistent SoundFont cache is cleared. */
+export function resetDefaultSoundFontPreload(): void {
+  defaultSoundFontTask = undefined
+  defaultSoundFontProgress = undefined
 }
 
 export async function loadSoundFont(entry: SoundFontManifestEntry, onProgress?: (progress: SoundFontProgress) => void, signal?: AbortSignal): Promise<LoadedSoundFont> {
@@ -59,6 +104,7 @@ export async function loadSoundFont(entry: SoundFontManifestEntry, onProgress?: 
   const metadata: SoundFontMetadata = { ...entry, url: resourceUrl, cacheKey: key, size: received, hash, createdAt: now, lastUsedAt: now, source: new URL(resourceUrl).origin === location.origin ? 'bundled' : 'network' }
   try { await putCachedSoundFont(key, buffer, metadata) }
   catch { /* Playback can continue when persistent browser storage is unavailable. */ }
+  emit(onProgress, { stage: 'ready', label: `${entry.name} 已下载并缓存`, received, total: total || received, percent: 100 })
   return { buffer: buffer.slice(0), metadata, fromCache: false }
 }
 

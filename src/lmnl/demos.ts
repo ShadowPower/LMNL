@@ -39,7 +39,7 @@ export const BUILT_IN_DEMOS: BuiltInDemo[] = [
   {
     id: 'sleepy-princess-op',
     title: '在魔王城说晚安 OP',
-    summary: '动画《在魔王城说晚安》的片头曲；54 小节精细 MIDI 转录，保留多音色编配与动态变化',
+    summary: '动画《在魔王城说晚安》的片头曲',
     source: sleepyPrincessOp,
   },
 ]

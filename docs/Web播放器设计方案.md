@@ -233,13 +233,13 @@ fetch 流式下载
 
 ```text
 正在检查缓存……
-正在下载 SoundFont……58%
+正在下载 SoundFont……58%（3.3 MB / 5.7 MB）
 正在解析 SoundFont……
 正在准备 Piano、Bass、Drums……3 / 4
 音色已就绪
 ```
 
-manifest 应包含文件字节数和版本哈希。下载时通过 `ReadableStream` 累计已接收字节，从而获得准确进度。
+manifest 应包含文件字节数和版本哈希。应用入口加载后立即启动默认 SoundFont 的共享预下载任务，但不提前创建受浏览器自动播放策略限制的 `AudioContext`。下载时通过 `ReadableStream` 累计已接收字节，从而获得准确进度；首次播放等待并复用同一任务，不能发起重复请求。
 
 解析 `.sf2` 通常没有逐字节进度回调，因此解析阶段显示不确定进度动画，不伪造百分比。
 

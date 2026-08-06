@@ -1,6 +1,6 @@
 import { AudioWorkletNodeSynthesizer, waitForReady } from 'js-synthesizer'
 import { exportMidi } from '../midi'
-import { loadManifest, loadSoundFont } from '../soundfont/loader'
+import { preloadDefaultSoundFont } from '../soundfont/loader'
 import type { LoadedSoundFont, SoundFontProgress } from '../soundfont/types'
 import type { Song, TimelineEvent } from '../lmnl/types'
 import { publicAssetUrl } from '../publicAsset'
@@ -21,7 +21,6 @@ export class AudioEngine {
   private soundFontBuffer?: ArrayBuffer
   private soundFontName?: string
   private initializing?: Promise<void>
-  private defaultLoading?: Promise<LoadedSoundFont>
   private soundFontLoadVersion = 0
   private playbackVersion = 0
   private playerQueue: Promise<void> = Promise.resolve()
@@ -72,13 +71,7 @@ export class AudioEngine {
   }
 
   async loadDefaultSoundFont(onProgress?: (progress: SoundFontProgress) => void): Promise<LoadedSoundFont> {
-    if (!this.defaultLoading) this.defaultLoading = (async () => {
-      const manifest = await loadManifest()
-      const entry = manifest.soundfonts.find(item => item.id === manifest.defaultId)
-      if (!entry) throw new Error('SoundFont manifest 中没有默认音源')
-      return loadSoundFont(entry, onProgress)
-    })().catch(error => { this.defaultLoading = undefined; throw error })
-    const loaded = await this.defaultLoading
+    const loaded = await preloadDefaultSoundFont(onProgress)
     await this.useSoundFont(loaded, onProgress)
     return loaded
   }
@@ -166,7 +159,7 @@ export class AudioEngine {
     this.stop()
     this.synth?.close()
     void this.context?.close()
-    this.synth = undefined; this.context = undefined; this.master = undefined; this.analyser = undefined; this.initializing = undefined; this.defaultLoading = undefined
+    this.synth = undefined; this.context = undefined; this.master = undefined; this.analyser = undefined; this.initializing = undefined
     this.soundFontId = undefined; this.soundFontBuffer = undefined; this.soundFontName = undefined; this.soundFontHash = undefined; this.playerQueue = Promise.resolve()
   }
 }
