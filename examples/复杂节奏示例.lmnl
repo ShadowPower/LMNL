@@ -1,0 +1,190 @@
+META:
+  title: "棱镜律动"
+  bpm: 112
+  key: A_minor
+  sig: 4/4
+
+TRACKS:
+  - id: Pluck | type: pitched | program: 12
+  - id: Keys | type: pitched | program: 4
+  - id: Bass | type: pitched | program: 33
+  - id: Drums | type: percussion
+
+DRUM_MAP:
+  rim: 37
+  tambourine: 54
+  shaker: 70
+
+BAR 1:
+  HARMONY @1.0: "Am9"
+  HARMONY @3.0: "D9"
+  Pluck:
+    - @1.5 NOTE E5 0.25 dyn=mp art=staccato
+    - @1.75 NOTE G5 0.25 dyn=mf
+    - @2.25 NOTE A5 0.5 dyn=f art=accent
+    - @3.0 NOTE F#5 0.25 dyn=mf art=staccato
+    - @3.5 NOTE E5 0.25 dyn=mp
+    - @3.75 NOTE C5 0.25 dyn=mf art=accent
+    - @4.5 NOTE D5 0.25 dyn=mp
+    - @4.75 NOTE E5 0.25 dyn=mf
+  Keys:
+    - @1.0 CHORD [A3,C4,E4,G4] 1.25 dyn=mp
+    - @2.5 CHORD [A3,C4,E4,G4] 0.25 dyn=mf art=staccato
+    - @3.0 CHORD [D3,F#3,A3,C4,E4] 1.0 dyn=mp
+    - @4.25 CHORD [D3,F#3,A3,C4] 0.5 dyn=mf art=accent
+  Bass:
+    - @1.0 NOTE A1 0.75 dyn=f art=accent
+    - @2.0 NOTE E2 0.5 dyn=mf
+    - @2.75 NOTE G2 0.25 dyn=mp art=staccato
+    - @3.0 NOTE D2 0.75 dyn=f art=accent
+    - @4.0 NOTE A2 0.5 dyn=mf
+    - @4.75 NOTE C2 0.25 dyn=mp
+  Drums:
+    - @1.0 DRUM [kick,hihat_c] dyn=f
+    - @1.25 DRUM shaker dyn=p
+    - @1.5 DRUM hihat_c dyn=mp
+    - @1.75 DRUM [kick,shaker] dyn=mf
+    - @2.0 DRUM [snare,hihat_c] dyn=f
+    - @2.25 DRUM shaker dyn=p
+    - @2.5 DRUM hihat_c dyn=mp
+    - @2.75 DRUM [snare,shaker] dyn=p
+    - @3.0 DRUM [kick,hihat_c] dyn=f
+    - @3.25 DRUM shaker dyn=mp
+    - @3.5 DRUM [kick,hihat_c] dyn=mf
+    - @3.75 DRUM shaker dyn=p
+    - @4.0 DRUM [snare,hihat_c] dyn=f
+    - @4.25 DRUM shaker dyn=p
+    - @4.5 DRUM hihat_o dyn=mf
+    - @4.75 DRUM [kick,shaker] dyn=mf
+
+BAR 2:
+  HARMONY @1.0: "Gmaj9"
+  HARMONY @3.0: "E7#9"
+  Pluck:
+    - @1.25 NOTE B4 0.25 dyn=mp
+    - @1.5 NOTE D5 0.5 dyn=mf art=accent
+    - @2.25 NOTE F#5 0.25 dyn=mp art=staccato
+    - @2.5 NOTE A5 0.25 dyn=mf
+    - @2.75 NOTE F#5 0.25 dyn=mp
+    - @3.25 NOTE G#5 0.25 dyn=mf art=accent
+    - @3.75 NOTE D5 0.25 dyn=mp
+    - @4.0 NOTE E5 0.5 dyn=f
+    - @4.75 NOTE B4 0.25 dyn=mp art=staccato
+  Keys:
+    - @1.0 CHORD [G3,B3,D4,F#4,A4] 1.0 dyn=mp
+    - @2.25 CHORD [G3,B3,D4,F#4] 0.5 dyn=mf art=staccato
+    - @3.0 CHORD [E3,G#3,B3,D4,G4] 0.75 dyn=mf
+    - @4.0 CHORD [E3,G#3,D4,G4] 0.25 dyn=f art=accent
+    - @4.5 CHORD [E3,G#3,B3,D4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE G1 0.5 dyn=f art=accent
+    - @1.75 NOTE D2 0.25 dyn=mp
+    - @2.0 NOTE G2 0.5 dyn=mf
+    - @2.75 NOTE F#2 0.25 dyn=mp
+    - @3.0 NOTE E2 0.5 dyn=f art=accent
+    - @3.75 NOTE B1 0.25 dyn=mp
+    - @4.0 NOTE D2 0.5 dyn=mf
+    - @4.75 NOTE G#1 0.25 dyn=mf art=accent
+  Drums:
+    - @1.0 DRUM [kick,hihat_c] dyn=f
+    - @1.25 DRUM shaker dyn=p
+    - @1.5 DRUM hihat_c dyn=mp
+    - @1.75 DRUM [snare,shaker] dyn=p
+    - @2.0 DRUM [snare,hihat_c] dyn=f
+    - @2.25 DRUM kick dyn=mp
+    - @2.5 DRUM hihat_c dyn=mp
+    - @2.75 DRUM shaker dyn=p
+    - @3.0 DRUM hihat_c dyn=mf
+    - @3.25 DRUM [kick,shaker] dyn=f
+    - @3.5 DRUM hihat_c dyn=mp
+    - @3.75 DRUM kick dyn=mf
+    - @4.0 DRUM [snare,hihat_c] dyn=f
+    - @4.25 DRUM shaker dyn=p
+    - @4.5 DRUM [kick,hihat_o] dyn=mf
+    - @4.75 DRUM [rim,shaker] dyn=mp
+
+BAR 3:
+  HARMONY @1.0: "Am9"
+  HARMONY @3.0: "Cmaj9"
+  Pluck:
+    - @1.0 NOTE A4 0.25 dyn=mf art=accent
+    - @1.75 NOTE C5 0.25 dyn=mp
+    - @2.0 NOTE E5 0.25 dyn=mf
+    - @2.5 NOTE G5 0.5 dyn=f art=accent
+    - @3.25 NOTE E5 0.25 dyn=mp
+    - @3.5 NOTE D5 0.25 dyn=mf
+    - @4.0 NOTE C5 0.5 dyn=mf
+    - @4.75 NOTE G4 0.25 dyn=mp
+  Keys:
+    - @1.0 CHORD [A3,C4,E4,G4,B4] 1.5 dyn=mp
+    - @2.75 CHORD [A3,C4,E4,G4] 0.25 dyn=mf art=staccato
+    - @3.0 CHORD [C3,G3,B3,D4,E4] 1.25 dyn=mp
+    - @4.5 CHORD [C3,G3,B3,E4] 0.5 dyn=mf art=accent
+  Bass:
+    - @1.0 NOTE A1 0.5 dyn=f art=accent
+    - @1.5 NOTE E2 0.25 dyn=mp
+    - @2.25 NOTE A2 0.5 dyn=mf
+    - @2.75 NOTE B2 0.25 dyn=mp
+    - @3.0 NOTE C2 0.75 dyn=f art=accent
+    - @4.0 NOTE G2 0.5 dyn=mf
+    - @4.75 NOTE E2 0.25 dyn=mp
+  Drums:
+    - @1.0 DRUM [kick,hihat_c,tambourine] dyn=f
+    - @1.25 DRUM shaker dyn=p
+    - @1.5 DRUM hihat_c dyn=mp
+    - @1.75 DRUM [kick,shaker] dyn=mf
+    - @2.0 DRUM [rim,hihat_c] dyn=mf
+    - @2.25 DRUM shaker dyn=p
+    - @2.5 DRUM [kick,hihat_c] dyn=f
+    - @2.75 DRUM shaker dyn=mp
+    - @3.0 DRUM [snare,hihat_c] dyn=f
+    - @3.25 DRUM shaker dyn=p
+    - @3.5 DRUM [kick,hihat_c] dyn=mf
+    - @3.75 DRUM [snare,shaker] dyn=p
+    - @4.0 DRUM [snare,hihat_c] dyn=f
+    - @4.25 DRUM kick dyn=mp
+    - @4.5 DRUM hihat_o dyn=mf
+    - @4.75 DRUM shaker dyn=p
+
+BAR 4:
+  HARMONY @1.0: "Bm7b5"
+  HARMONY @3.0: "E7sus4"
+  HARMONY @4.0: "E7alt"
+  Pluck:
+    - @1.25 NOTE D5 0.25 dyn=mp
+    - @1.5 NOTE F5 0.25 dyn=mf art=accent
+    - @2.25 NOTE A5 0.25 dyn=mp
+    - @2.5 NOTE F5 0.5 dyn=mf
+    - @3.25 NOTE A4 0.25 dyn=mp
+    - @3.5 NOTE B4 0.25 dyn=mf art=accent
+    - @4.0 TUPLET 5:4 [B4,D5,F5,G#5,B5] 1.0 dyn=f
+  Keys:
+    - @1.0 CHORD [B2,F3,A3,D4] 1.0 dyn=mp
+    - @2.25 CHORD [B2,F3,A3,D4] 0.5 dyn=mf art=staccato
+    - @3.0 CHORD [E3,A3,B3,D4] 0.75 dyn=mf
+    - @4.0 CHORD [E3,G#3,D4,F4] 1.0 dyn=f art=accent
+  Bass:
+    - @1.0 NOTE B1 0.5 dyn=f art=accent
+    - @1.75 NOTE F2 0.25 dyn=mp
+    - @2.0 NOTE A2 0.5 dyn=mf
+    - @2.75 NOTE D2 0.25 dyn=mp
+    - @3.0 NOTE E2 0.75 dyn=f art=accent
+    - @4.0 NOTE B1 0.5 dyn=mf
+    - @4.75 NOTE G#1 0.25 dyn=f art=accent
+  Drums:
+    - @1.0 DRUM [kick,hihat_c] dyn=f
+    - @1.25 DRUM shaker dyn=p
+    - @1.5 DRUM hihat_c dyn=mp
+    - @1.75 DRUM [kick,shaker] dyn=mf
+    - @2.0 DRUM [snare,hihat_c] dyn=f
+    - @2.25 DRUM shaker dyn=p
+    - @2.5 DRUM [kick,hihat_c] dyn=mf
+    - @2.75 DRUM shaker dyn=p
+    - @3.0 DRUM [kick,hihat_o] dyn=f
+    - @3.25 DRUM shaker dyn=mp
+    - @3.5 DRUM [snare,hihat_c] dyn=f
+    - @3.75 DRUM [kick,shaker] dyn=mf
+    - @4.0 DRUM [snare,tom_high] dyn=f
+    - @4.25 DRUM tom_mid dyn=mf
+    - @4.5 DRUM tom_low dyn=f
+    - @4.75 DRUM [kick,crash] dyn=ff

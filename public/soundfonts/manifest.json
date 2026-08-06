@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "defaultId": "timgm6mb",
+  "soundfonts": [
+    {
+      "id": "timgm6mb",
+      "name": "TimGM 6MB",
+      "url": "soundfonts/TimGM6mb.sf2",
+      "bytes": 5994284,
+      "sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+      "format": "sf2",
+      "version": "6mb",
+      "license": "GNU GPL v2",
+      "licenseUrl": "soundfonts/LICENSE.TimGM6mb.txt"
+    }
+  ]
+}

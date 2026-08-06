@@ -1,0 +1,3770 @@
+META:
+  title: "曙光之门：远行者之舞"
+  bpm: 120
+  key: D_major
+  sig: 12/8
+
+TRACKS:
+  - id: Flute | type: pitched | program: 73
+  - id: Harp | type: pitched | program: 46
+  - id: Xylophone | type: pitched | program: 13
+  - id: Piano | type: pitched | program: 0
+  - id: Bells | type: pitched | program: 9
+  - id: Fiddle | type: pitched | program: 110
+  - id: Strings | type: pitched | program: 48
+  - id: Guitar | type: pitched | program: 25
+  - id: Bass | type: pitched | program: 32
+  - id: Drums | type: percussion
+
+DRUM_MAP:
+  bodhran_low: 41
+  bodhran_high: 50
+  tambourine: 54
+  shaker: 70
+  triangle: 81
+
+BAR 1:
+  HARMONY: "Dadd9"
+  Harp:
+    - @1.0 MARK "I. Mist over the Highlands"
+    - @1.0 CC 10 42
+    - @1.0 NOTE D3 1.5 dyn=p
+    - @2.5 NOTE A3 1.5 dyn=p
+    - @4.0 NOTE E4 1.5 dyn=mp
+    - @5.5 NOTE F#4 1.5 dyn=mp
+  Piano:
+    - @1.0 CC 64 127
+    - @1.0 CHORD [D2,A2,D3,E3,A3] 6.0 dyn=pp
+  Bells:
+    - @4.0 NOTE A5 1.5 dyn=pp
+    - @5.5 NOTE D6 1.5 dyn=p
+  Strings:
+    - @1.0 CHORD [D3,A3,E4,F#4] 6.0 dyn=pp
+
+BAR 2:
+  HARMONY: "G6"
+  Flute:
+    - @4.0 NOTE B4 0.5 dyn=p
+    - @4.5 NOTE D5 0.5 dyn=p
+    - @5.0 NOTE E5 0.5 dyn=mp
+    - @5.5 NOTE D5 1.0 dyn=mp
+    - @6.5 NOTE B4 0.5 dyn=p
+  Harp:
+    - @1.0 NOTE G3 1.0 dyn=p
+    - @2.0 NOTE D4 0.5 dyn=p
+    - @2.5 NOTE E4 1.0 dyn=mp
+    - @3.5 NOTE G4 0.5 dyn=mp
+    - @4.0 NOTE B4 1.0 dyn=mp
+    - @5.0 NOTE D5 0.5 dyn=p
+    - @5.5 NOTE E5 1.0 dyn=p
+    - @6.5 NOTE D5 0.5 dyn=p
+  Piano:
+    - @1.0 CHORD [G2,D3,E3,B3] 6.0 dyn=p
+    - @6.75 CC 64 0
+  Strings:
+    - @1.0 CHORD [G3,B3,D4,E4] 6.0 dyn=p
+
+BAR 3:
+  HARMONY: "Bm7"
+  Flute:
+    - @1.0 NOTE F#5 0.5 dyn=mp
+    - @1.5 NOTE A5 0.5 dyn=mp
+    - @2.0 NOTE B5 1.0 dyn=mp
+    - @3.0 NOTE A5 0.5 dyn=mp
+    - @3.5 NOTE F#5 0.5 dyn=p
+    - @4.0 NOTE E5 1.0 dyn=mp
+    - @5.0 NOTE D5 0.5 dyn=p
+    - @5.5 NOTE E5 1.0 dyn=mp
+    - @6.5 NOTE F#5 0.5 dyn=mp
+  Harp:
+    - @1.0 NOTE B2 0.5 dyn=mp
+    - @1.5 NOTE F#3 0.5 dyn=p
+    - @2.0 NOTE A3 0.5 dyn=p
+    - @2.5 NOTE D4 0.5 dyn=mp
+    - @3.0 NOTE F#4 0.5 dyn=mp
+    - @3.5 NOTE A4 0.5 dyn=mp
+    - @4.0 NOTE B4 0.5 dyn=mp
+    - @4.5 NOTE A4 0.5 dyn=mp
+    - @5.0 NOTE F#4 0.5 dyn=p
+    - @5.5 NOTE D4 0.5 dyn=p
+    - @6.0 NOTE A3 0.5 dyn=p
+    - @6.5 NOTE F#3 0.5 dyn=p
+  Piano:
+    - @1.0 CHORD [B2,F#3,A3,D4] 3.0 dyn=p
+    - @4.0 CHORD [B2,F#3,A3,D4] 3.0 dyn=mp
+  Strings:
+    - @1.0 CHORD [B2,F#3,A3,D4] 6.0 dyn=p
+
+BAR 4:
+  HARMONY @1.0: "Asus4"
+  HARMONY @4.0: "A"
+  Flute:
+    - @1.0 NOTE A4 0.5 dyn=mp
+    - @1.5 NOTE D5 0.5 dyn=mp
+    - @2.0 NOTE E5 1.0 dyn=mp
+    - @3.0 NOTE F#5 0.5 dyn=mf
+    - @3.5 NOTE E5 0.5 dyn=mp
+    - @4.0 NOTE C#5 1.0 dyn=mp
+    - @5.0 NOTE B4 0.5 dyn=p
+    - @5.5 NOTE C#5 0.5 dyn=mp
+    - @6.0 NOTE E5 1.0 dyn=mf
+  Harp:
+    - @1.0 NOTE A2 0.5 dyn=mp
+    - @1.5 NOTE E3 0.5 dyn=p
+    - @2.0 NOTE A3 0.5 dyn=p
+    - @2.5 NOTE D4 0.5 dyn=mp
+    - @3.0 NOTE E4 0.5 dyn=mp
+    - @3.5 NOTE A4 0.5 dyn=mp
+    - @4.0 NOTE C#5 0.5 dyn=mp
+    - @4.5 NOTE A4 0.5 dyn=mp
+    - @5.0 NOTE E4 0.5 dyn=p
+    - @5.5 NOTE C#4 0.5 dyn=p
+    - @6.0 NOTE B3 0.5 dyn=p
+    - @6.5 NOTE E4 0.5 dyn=mp
+  Piano:
+    - @1.0 CHORD [A2,E3,A3,D4] 3.0 dyn=mp
+    - @4.0 CHORD [A2,E3,A3,C#4] 3.0 dyn=mp
+  Bells:
+    - @5.5 NOTE E6 0.5 dyn=p
+    - @6.0 NOTE A6 1.0 dyn=mp
+  Strings:
+    - @1.0 CHORD [A2,E3,A3,D4] 3.0 dyn=p
+    - @4.0 CHORD [A2,E3,A3,C#4] 3.0 dyn=mp
+  Drums:
+    - @5.5 DRUM bodhran_low dyn=p
+    - @6.0 DRUM bodhran_high dyn=mp
+    - @6.5 DRUM [bodhran_high,triangle] dyn=mf
+
+BAR 5:
+  HARMONY: "D"
+  Flute:
+    - @1.0 MARK "II. The Companions Gather"
+    - @1.0 NOTE F#5 0.5 dyn=mf art=accent
+    - @1.5 NOTE A5 0.5 dyn=mf
+    - @2.0 NOTE B5 0.5 dyn=mf
+    - @2.5 NOTE A5 1.0 dyn=mf
+    - @3.5 NOTE G5 0.25 dyn=mp
+    - @3.75 NOTE F#5 0.25 dyn=mf
+    - @4.0 NOTE E5 0.5 dyn=mf
+    - @4.5 NOTE D5 0.5 dyn=mf
+    - @5.0 NOTE E5 0.5 dyn=mf
+    - @5.5 NOTE F#5 1.0 dyn=mf
+    - @6.5 NOTE A5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE D3 0.5 dyn=mp
+    - @1.5 NOTE A3 0.5 dyn=mp
+    - @2.0 NOTE D4 0.5 dyn=mp
+    - @2.5 NOTE F#4 0.5 dyn=mp
+    - @3.0 NOTE A4 0.5 dyn=mp
+    - @3.5 NOTE D5 0.5 dyn=mp
+    - @4.0 NOTE A4 0.5 dyn=mp
+    - @4.5 NOTE F#4 0.5 dyn=mp
+    - @5.0 NOTE D4 0.5 dyn=mp
+    - @5.5 NOTE F#4 0.5 dyn=mp
+    - @6.0 NOTE A4 0.5 dyn=mp
+    - @6.5 NOTE D5 0.5 dyn=mp
+  Piano:
+    - @1.0 CHORD [D3,A3,D4,F#4] 3.0 dyn=mp
+    - @4.0 CHORD [D3,A3,D4,F#4] 3.0 dyn=mf
+  Strings:
+    - @1.0 CHORD [D3,A3,D4,F#4] 6.0 dyn=mp
+  Guitar:
+    - @1.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [A3,D4,F#4] 0.5 dyn=mp
+    - @4.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mf
+    - @5.5 CHORD [A3,D4,F#4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE D2 1.5 dyn=mf
+    - @2.5 NOTE A2 1.5 dyn=mp
+    - @4.0 NOTE D2 1.5 dyn=mf
+    - @5.5 NOTE A2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=mf
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=mf
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.0 DRUM shaker dyn=mp
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 6:
+  HARMONY: "G"
+  Flute:
+    - @1.0 NOTE B5 0.5 dyn=mf
+    - @1.5 NOTE A5 0.5 dyn=mf
+    - @2.0 NOTE G5 0.5 dyn=mf
+    - @2.5 NOTE D5 1.0 dyn=mp
+    - @3.5 NOTE G5 0.5 dyn=mf
+    - @4.0 NOTE A5 0.5 dyn=mf
+    - @4.5 NOTE B5 0.5 dyn=mf
+    - @5.0 NOTE D6 0.5 dyn=f
+    - @5.5 NOTE B5 1.0 dyn=mf
+    - @6.5 NOTE G5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE G3 0.5 dyn=mp
+    - @1.5 NOTE D4 0.5 dyn=mp
+    - @2.0 NOTE G4 0.5 dyn=mp
+    - @2.5 NOTE B4 0.5 dyn=mp
+    - @3.0 NOTE D5 0.5 dyn=mp
+    - @3.5 NOTE G5 0.5 dyn=mp
+    - @4.0 NOTE D5 0.5 dyn=mp
+    - @4.5 NOTE B4 0.5 dyn=mp
+    - @5.0 NOTE G4 0.5 dyn=mp
+    - @5.5 NOTE B4 0.5 dyn=mp
+    - @6.0 NOTE D5 0.5 dyn=mp
+    - @6.5 NOTE G5 0.5 dyn=mp
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 3.0 dyn=mp
+    - @4.0 CHORD [G2,D3,G3,B3] 3.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+    - @4.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf
+    - @5.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE G2 1.5 dyn=mf
+    - @2.5 NOTE D3 1.5 dyn=mp
+    - @4.0 NOTE G2 1.5 dyn=mf
+    - @5.5 NOTE D3 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=mf
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=mf
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.0 DRUM shaker dyn=mp
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 7:
+  HARMONY: "Bm7"
+  Flute:
+    - @1.0 NOTE F#5 0.5 dyn=mf
+    - @1.5 NOTE B5 0.5 dyn=mf
+    - @2.0 NOTE D6 0.5 dyn=f
+    - @2.5 NOTE C#6 0.5 dyn=mf
+    - @3.0 NOTE B5 0.5 dyn=mf
+    - @3.5 NOTE A5 0.5 dyn=mp
+    - @4.0 NOTE F#5 0.5 dyn=mf
+    - @4.5 NOTE E5 0.5 dyn=mp
+    - @5.0 NOTE D5 0.5 dyn=mp
+    - @5.5 NOTE E5 0.5 dyn=mf
+    - @6.0 NOTE F#5 0.5 dyn=mf
+    - @6.5 NOTE A5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE B2 0.5 dyn=mp
+    - @1.5 NOTE F#3 0.5 dyn=mp
+    - @2.0 NOTE B3 0.5 dyn=mp
+    - @2.5 NOTE D4 0.5 dyn=mp
+    - @3.0 NOTE F#4 0.5 dyn=mp
+    - @3.5 NOTE A4 0.5 dyn=mp
+    - @4.0 NOTE B4 0.5 dyn=mp
+    - @4.5 NOTE A4 0.5 dyn=mp
+    - @5.0 NOTE F#4 0.5 dyn=mp
+    - @5.5 NOTE D4 0.5 dyn=mp
+    - @6.0 NOTE F#4 0.5 dyn=mp
+    - @6.5 NOTE A4 0.5 dyn=mp
+  Piano:
+    - @1.0 CHORD [B2,F#3,A3,D4] 3.0 dyn=mp
+    - @4.0 CHORD [B2,F#3,A3,D4] 3.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [B2,F#3,B3,D4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [F#3,A3,D4] 0.5 dyn=mp
+    - @4.0 CHORD [B2,F#3,A3,D4] 0.75 dyn=mf
+    - @5.5 CHORD [F#3,A3,D4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE B1 1.5 dyn=mf
+    - @2.5 NOTE F#2 1.5 dyn=mp
+    - @4.0 NOTE B1 1.5 dyn=mf
+    - @5.5 NOTE A2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=mf
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=mf
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM [bodhran_high,tambourine] dyn=mf
+    - @6.0 DRUM shaker dyn=mp
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 8:
+  HARMONY: "A"
+  Flute:
+    - @1.0 NOTE A5 0.5 dyn=mf
+    - @1.5 NOTE E6 0.5 dyn=f
+    - @2.0 NOTE C#6 0.5 dyn=mf
+    - @2.5 NOTE A5 1.0 dyn=mf
+    - @3.5 NOTE E5 0.5 dyn=mp
+    - @4.0 NOTE F#5 0.5 dyn=mf
+    - @4.5 NOTE E5 0.5 dyn=mf
+    - @5.0 NOTE C#5 0.5 dyn=mp
+    - @5.5 NOTE B4 0.5 dyn=mp
+    - @6.0 NOTE C#5 0.5 dyn=mf
+    - @6.5 NOTE E5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE A2 0.5 dyn=mp
+    - @1.5 NOTE E3 0.5 dyn=mp
+    - @2.0 NOTE A3 0.5 dyn=mp
+    - @2.5 NOTE C#4 0.5 dyn=mp
+    - @3.0 NOTE E4 0.5 dyn=mp
+    - @3.5 NOTE A4 0.5 dyn=mp
+    - @4.0 NOTE E5 0.5 dyn=mp
+    - @4.5 NOTE C#5 0.5 dyn=mp
+    - @5.0 NOTE A4 0.5 dyn=mp
+    - @5.5 NOTE E4 0.5 dyn=mp
+    - @6.0 NOTE C#4 0.5 dyn=mp
+    - @6.5 NOTE E4 0.5 dyn=mp
+  Piano:
+    - @1.0 CHORD [A2,E3,A3,C#4] 3.0 dyn=mp
+    - @4.0 CHORD [A2,E3,G3,C#4] 3.0 dyn=mf
+  Bells:
+    - @4.0 NOTE A5 1.5 dyn=p
+    - @5.5 NOTE E6 1.5 dyn=mp
+  Guitar:
+    - @1.0 CHORD [A2,E3,A3,C#4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [E3,A3,C#4] 0.5 dyn=mp
+    - @4.0 CHORD [A2,E3,G3,C#4] 0.75 dyn=mf
+    - @5.5 CHORD [E3,G3,C#4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE A1 1.5 dyn=mf
+    - @2.5 NOTE E2 1.5 dyn=mp
+    - @4.0 NOTE G2 1.5 dyn=mf
+    - @5.5 NOTE E2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=mf
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=mf
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.0 DRUM tom_mid dyn=mf
+    - @6.5 DRUM [tom_high,crash] dyn=f
+
+BAR 9:
+  HARMONY: "D/F#"
+  Flute:
+    - @1.0 NOTE F#5 0.5 dyn=mf art=accent
+    - @1.5 NOTE A5 0.5 dyn=mf
+    - @2.0 NOTE D6 0.5 dyn=f
+    - @2.5 NOTE C#6 0.5 dyn=mf
+    - @3.0 NOTE B5 0.5 dyn=mf
+    - @3.5 NOTE A5 0.5 dyn=mf
+    - @4.0 NOTE F#5 0.5 dyn=mf
+    - @4.5 NOTE A5 0.5 dyn=mf
+    - @5.0 NOTE B5 0.5 dyn=mf
+    - @5.5 NOTE A5 1.0 dyn=mf
+    - @6.5 NOTE F#5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE F#3 0.5 dyn=mp
+    - @1.5 NOTE A3 0.5 dyn=mp
+    - @2.0 NOTE D4 0.5 dyn=mp
+    - @2.5 NOTE F#4 0.5 dyn=mp
+    - @3.0 NOTE A4 0.5 dyn=mp
+    - @3.5 NOTE D5 0.5 dyn=mp
+    - @4.0 NOTE A4 0.5 dyn=mp
+    - @4.5 NOTE F#4 0.5 dyn=mp
+    - @5.0 NOTE D4 0.5 dyn=mp
+    - @5.5 NOTE F#4 0.5 dyn=mp
+    - @6.0 NOTE A4 0.5 dyn=mp
+    - @6.5 NOTE D5 0.5 dyn=mp
+  Xylophone:
+    - @1.0 NOTE D5 0.5 dyn=mp art=staccato
+    - @2.5 NOTE A4 0.5 dyn=mp art=staccato
+    - @4.0 NOTE F#5 0.5 dyn=mp art=staccato
+    - @5.5 NOTE A5 0.5 dyn=mp art=staccato
+  Piano:
+    - @1.0 CHORD [F#2,A2,D3,F#3] 3.0 dyn=mf
+    - @4.0 CHORD [F#2,A2,D3,F#3] 3.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [A3,D4,F#4] 0.5 dyn=mp
+    - @4.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mf
+    - @5.5 CHORD [A3,D4,F#4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE F#2 1.5 dyn=mf
+    - @2.5 NOTE A2 1.5 dyn=mp
+    - @4.0 NOTE D2 1.5 dyn=mf
+    - @5.5 NOTE A2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=mf
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=mf
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.0 DRUM shaker dyn=mp
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 10:
+  HARMONY: "G"
+  Flute:
+    - @1.0 NOTE G5 0.5 dyn=mf
+    - @1.5 NOTE B5 0.5 dyn=mf
+    - @2.0 NOTE D6 0.5 dyn=f
+    - @2.5 NOTE B5 1.0 dyn=mf
+    - @3.5 NOTE G5 0.5 dyn=mf
+    - @4.0 NOTE A5 0.5 dyn=mf
+    - @4.5 NOTE G5 0.5 dyn=mf
+    - @5.0 NOTE E5 0.5 dyn=mp
+    - @5.5 NOTE D5 1.0 dyn=mf
+    - @6.5 NOTE G5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE G3 0.5 dyn=mp
+    - @1.5 NOTE D4 0.5 dyn=mp
+    - @2.0 NOTE G4 0.5 dyn=mp
+    - @2.5 NOTE B4 0.5 dyn=mp
+    - @3.0 NOTE D5 0.5 dyn=mp
+    - @3.5 NOTE G5 0.5 dyn=mp
+    - @4.0 NOTE D5 0.5 dyn=mp
+    - @4.5 NOTE B4 0.5 dyn=mp
+    - @5.0 NOTE G4 0.5 dyn=mp
+    - @5.5 NOTE E4 0.5 dyn=mp
+    - @6.0 NOTE D4 0.5 dyn=mp
+    - @6.5 NOTE B3 0.5 dyn=mp
+  Xylophone:
+    - @1.0 NOTE G5 0.5 dyn=mp art=staccato
+    - @2.5 NOTE D5 0.5 dyn=mp art=staccato
+    - @4.0 NOTE B5 0.5 dyn=mp art=staccato
+    - @5.5 NOTE G5 0.5 dyn=mp art=staccato
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 3.0 dyn=mf
+    - @4.0 CHORD [G2,D3,G3,B3] 3.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+    - @4.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf
+    - @5.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE G2 1.5 dyn=mf
+    - @2.5 NOTE D3 1.5 dyn=mp
+    - @4.0 NOTE G2 1.5 dyn=mf
+    - @5.5 NOTE B2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=mf
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=mf
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.0 DRUM shaker dyn=mp
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 11:
+  HARMONY: "Em7"
+  Flute:
+    - @1.0 NOTE E5 0.5 dyn=mf
+    - @1.5 NOTE G5 0.5 dyn=mf
+    - @2.0 NOTE B5 0.5 dyn=mf
+    - @2.5 NOTE D6 0.5 dyn=f
+    - @3.0 NOTE B5 0.5 dyn=mf
+    - @3.5 NOTE G5 0.5 dyn=mf
+    - @4.0 NOTE F#5 0.5 dyn=mf
+    - @4.5 NOTE E5 0.5 dyn=mf
+    - @5.0 NOTE D5 0.5 dyn=mp
+    - @5.5 NOTE E5 0.5 dyn=mf
+    - @6.0 NOTE F#5 0.5 dyn=mf
+    - @6.5 NOTE G5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE E3 0.5 dyn=mp
+    - @1.5 NOTE B3 0.5 dyn=mp
+    - @2.0 NOTE D4 0.5 dyn=mp
+    - @2.5 NOTE E4 0.5 dyn=mp
+    - @3.0 NOTE G4 0.5 dyn=mp
+    - @3.5 NOTE B4 0.5 dyn=mp
+    - @4.0 NOTE D5 0.5 dyn=mp
+    - @4.5 NOTE B4 0.5 dyn=mp
+    - @5.0 NOTE G4 0.5 dyn=mp
+    - @5.5 NOTE E4 0.5 dyn=mp
+    - @6.0 NOTE D4 0.5 dyn=mp
+    - @6.5 NOTE B3 0.5 dyn=mp
+  Xylophone:
+    - @1.0 NOTE E5 0.5 dyn=mp art=staccato
+    - @2.5 NOTE B5 0.5 dyn=mp art=staccato
+    - @4.0 NOTE G5 0.5 dyn=mp art=staccato
+    - @5.5 NOTE F#5 0.5 dyn=mp art=staccato
+  Piano:
+    - @1.0 CHORD [E2,B2,D3,G3] 3.0 dyn=mf
+    - @4.0 CHORD [E2,B2,D3,G3] 3.0 dyn=mf
+  Strings:
+    - @1.0 CHORD [E3,B3,D4,G4] 6.0 dyn=mp
+  Guitar:
+    - @1.0 CHORD [E3,B3,D4,G4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [B3,D4,G4] 0.5 dyn=mp
+    - @4.0 CHORD [E3,B3,D4,G4] 0.75 dyn=mf
+    - @5.5 CHORD [B3,D4,G4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE E2 1.5 dyn=mf
+    - @2.5 NOTE B2 1.5 dyn=mp
+    - @4.0 NOTE D2 1.5 dyn=mf
+    - @5.5 NOTE B2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=mf
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=mf
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM [bodhran_high,tambourine] dyn=mf
+    - @6.0 DRUM shaker dyn=mp
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 12:
+  HARMONY @1.0: "Asus4"
+  HARMONY @4.0: "A"
+  Flute:
+    - @1.0 NOTE A5 0.5 dyn=mf
+    - @1.5 NOTE D6 0.5 dyn=f
+    - @2.0 NOTE E6 0.5 dyn=f
+    - @2.5 NOTE D6 0.5 dyn=f
+    - @3.0 NOTE B5 0.5 dyn=mf
+    - @3.5 NOTE A5 0.5 dyn=mf
+    - @4.0 NOTE C#6 0.5 dyn=f
+    - @4.5 NOTE B5 0.5 dyn=mf
+    - @5.0 NOTE A5 0.5 dyn=mf
+    - @5.5 NOTE E5 0.5 dyn=mf
+    - @6.0 NOTE F#5 0.5 dyn=mf
+    - @6.5 NOTE A5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE A2 0.5 dyn=mp
+    - @1.5 NOTE E3 0.5 dyn=mp
+    - @2.0 NOTE A3 0.5 dyn=mp
+    - @2.5 NOTE D4 0.5 dyn=mp
+    - @3.0 NOTE E4 0.5 dyn=mp
+    - @3.5 NOTE A4 0.5 dyn=mp
+    - @4.0 NOTE C#5 0.5 dyn=mf
+    - @4.5 NOTE A4 0.5 dyn=mp
+    - @5.0 NOTE E4 0.5 dyn=mp
+    - @5.5 NOTE C#4 0.5 dyn=mp
+    - @6.0 NOTE E4 0.5 dyn=mp
+    - @6.5 NOTE A4 0.5 dyn=mf
+  Xylophone:
+    - @1.0 NOTE A5 0.5 dyn=mp art=staccato
+    - @2.5 NOTE D6 0.5 dyn=mp art=staccato
+    - @4.0 NOTE C#6 0.5 dyn=mf art=staccato
+    - @5.5 NOTE E6 0.5 dyn=mf art=staccato
+    - @6.5 NOTE A6 0.5 dyn=f art=accent
+  Piano:
+    - @1.0 CHORD [A2,E3,A3,D4] 3.0 dyn=mf
+    - @4.0 CHORD [A2,E3,G3,C#4] 3.0 dyn=mf
+  Bells:
+    - @1.0 NOTE A5 1.5 dyn=mp
+    - @2.5 NOTE D6 1.5 dyn=mp
+    - @4.0 NOTE C#6 1.5 dyn=mf
+    - @5.5 NOTE E6 1.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [A3,D4,E4,A4] 3.0 dyn=mf
+    - @4.0 CHORD [A3,C#4,E4,G4] 3.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [A2,E3,A3,D4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [E3,A3,D4] 0.5 dyn=mp
+    - @4.0 CHORD [A2,E3,G3,C#4] 0.75 dyn=mf
+    - @5.5 CHORD [E3,G3,C#4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE A1 1.5 dyn=mf
+    - @2.5 NOTE E2 1.5 dyn=mp
+    - @4.0 NOTE A1 1.5 dyn=mf
+    - @5.5 NOTE E2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=mf
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=mf
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM tom_low dyn=mf
+    - @6.0 DRUM tom_mid dyn=f
+    - @6.5 DRUM [tom_high,crash] dyn=f
+
+BAR 13:
+  HARMONY: "D"
+  Flute:
+    - @1.0 MARK "III. First Steps beyond the Gate"
+    - @1.0 NOTE D6 1.5 dyn=mp
+    - @2.5 NOTE A5 1.5 dyn=mp
+    - @4.0 NOTE B5 1.0 dyn=mf
+    - @5.0 NOTE A5 0.5 dyn=mp
+    - @5.5 NOTE F#5 1.5 dyn=mf
+  Xylophone:
+    - @1.0 NOTE D5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE F#5 0.5 dyn=mp art=staccato
+    - @4.0 NOTE A5 0.5 dyn=mf art=staccato
+    - @5.5 NOTE F#5 0.5 dyn=mp art=staccato
+  Piano:
+    - @1.0 CHORD [D2,A2,D3,F#3] 3.0 dyn=mf
+    - @4.0 CHORD [D2,A2,D3,F#3] 3.0 dyn=mf
+  Fiddle:
+    - @1.0 NOTE D5 0.5 dyn=mf art=accent
+    - @1.5 NOTE F#5 0.5 dyn=mf
+    - @2.0 NOTE A5 0.5 dyn=mf
+    - @2.5 NOTE B5 0.5 dyn=f
+    - @3.0 NOTE A5 0.5 dyn=mf
+    - @3.5 NOTE F#5 0.5 dyn=mf
+    - @4.0 NOTE E5 0.5 dyn=mf
+    - @4.5 NOTE F#5 0.5 dyn=mf
+    - @5.0 NOTE A5 0.5 dyn=f
+    - @5.5 NOTE F#5 0.5 dyn=mf
+    - @6.0 NOTE E5 0.5 dyn=mf
+    - @6.5 NOTE D5 0.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [D3,A3,D4,F#4] 6.0 dyn=mp
+  Guitar:
+    - @1.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [A3,D4,F#4] 0.5 dyn=mp
+    - @4.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mf
+    - @5.5 CHORD [A3,D4,F#4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE D2 1.5 dyn=mf
+    - @2.5 NOTE A2 1.5 dyn=mp
+    - @4.0 NOTE D3 1.5 dyn=mf
+    - @5.5 NOTE A2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 14:
+  HARMONY: "Cadd9"
+  Flute:
+    - @1.0 NOTE E5 1.0 dyn=mf
+    - @2.0 NOTE G5 0.5 dyn=mf
+    - @2.5 NOTE A5 1.0 dyn=mf
+    - @3.5 NOTE G5 0.5 dyn=mp
+    - @4.0 NOTE E5 1.0 dyn=mf
+    - @5.0 NOTE D5 0.5 dyn=mp
+    - @5.5 NOTE E5 1.0 dyn=mf
+    - @6.5 NOTE G5 0.5 dyn=mf
+  Xylophone:
+    - @1.0 NOTE C5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE G5 0.5 dyn=mp art=staccato
+    - @4.0 NOTE D5 0.5 dyn=mf art=staccato
+    - @5.5 NOTE E5 0.5 dyn=mp art=staccato
+  Piano:
+    - @1.0 CHORD [C3,G3,D4,E4] 3.0 dyn=mf
+    - @4.0 CHORD [C3,G3,D4,E4] 3.0 dyn=mf
+  Fiddle:
+    - @1.0 NOTE C5 0.5 dyn=mf art=accent
+    - @1.5 NOTE E5 0.5 dyn=mf
+    - @2.0 NOTE G5 0.5 dyn=mf
+    - @2.5 NOTE A5 0.5 dyn=f
+    - @3.0 NOTE G5 0.5 dyn=mf
+    - @3.5 NOTE E5 0.5 dyn=mf
+    - @4.0 NOTE D5 0.5 dyn=mf
+    - @4.5 NOTE E5 0.5 dyn=mf
+    - @5.0 NOTE G5 0.5 dyn=mf
+    - @5.5 NOTE E5 0.5 dyn=mf
+    - @6.0 NOTE D5 0.5 dyn=mp
+    - @6.5 NOTE C5 0.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [C3,G3,D4,E4] 6.0 dyn=mp
+  Guitar:
+    - @1.0 CHORD [C3,G3,C4,E4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [G3,C4,D4,E4] 0.5 dyn=mp
+    - @4.0 CHORD [C3,G3,D4,E4] 0.75 dyn=mf
+    - @5.5 CHORD [G3,C4,D4,E4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE C2 1.5 dyn=mf
+    - @2.5 NOTE G2 1.5 dyn=mp
+    - @4.0 NOTE C3 1.5 dyn=mf
+    - @5.5 NOTE G2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=mf
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 15:
+  HARMONY: "G"
+  Flute:
+    - @1.0 NOTE B5 0.5 dyn=mf
+    - @1.5 NOTE D6 0.5 dyn=f
+    - @2.0 NOTE E6 0.5 dyn=f
+    - @2.5 NOTE D6 1.0 dyn=f
+    - @3.5 NOTE B5 0.5 dyn=mf
+    - @4.0 NOTE A5 0.5 dyn=mf
+    - @4.5 NOTE G5 0.5 dyn=mf
+    - @5.0 NOTE A5 0.5 dyn=mf
+    - @5.5 NOTE B5 1.0 dyn=mf
+    - @6.5 NOTE D6 0.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE G5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE B5 0.5 dyn=mf art=staccato
+    - @4.0 NOTE D6 0.5 dyn=mf art=staccato
+    - @5.5 NOTE B5 0.5 dyn=mf art=staccato
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 3.0 dyn=mf
+    - @4.0 CHORD [G2,D3,G3,B3] 3.0 dyn=mf
+  Fiddle:
+    - @1.0 NOTE G4 0.5 dyn=mf art=accent
+    - @1.5 NOTE B4 0.5 dyn=mf
+    - @2.0 NOTE D5 0.5 dyn=mf
+    - @2.5 NOTE E5 0.5 dyn=f
+    - @3.0 NOTE D5 0.5 dyn=mf
+    - @3.5 NOTE B4 0.5 dyn=mf
+    - @4.0 NOTE A4 0.5 dyn=mf
+    - @4.5 NOTE B4 0.5 dyn=mf
+    - @5.0 NOTE D5 0.5 dyn=mf
+    - @5.5 NOTE B4 0.5 dyn=mf
+    - @6.0 NOTE A4 0.5 dyn=mp
+    - @6.5 NOTE G4 0.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [G3,B3,D4,G4] 6.0 dyn=mp
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+    - @4.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf
+    - @5.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE G2 1.5 dyn=mf
+    - @2.5 NOTE D3 1.5 dyn=mp
+    - @4.0 NOTE G2 1.5 dyn=mf
+    - @5.5 NOTE B2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 16:
+  HARMONY: "D/A"
+  Flute:
+    - @1.0 NOTE A5 0.5 dyn=mf
+    - @1.5 NOTE F#5 0.5 dyn=mf
+    - @2.0 NOTE D5 0.5 dyn=mf
+    - @2.5 NOTE F#5 1.0 dyn=mf
+    - @3.5 NOTE A5 0.5 dyn=mf
+    - @4.0 NOTE D6 1.5 dyn=f
+    - @5.5 NOTE A5 1.0 dyn=mf
+    - @6.5 NOTE F#5 0.5 dyn=mf
+  Xylophone:
+    - @1.0 NOTE A5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE D6 0.5 dyn=mf art=staccato
+    - @4.0 NOTE F#6 0.5 dyn=f art=staccato
+    - @5.5 NOTE D6 0.5 dyn=mf art=staccato
+  Piano:
+    - @1.0 CHORD [A2,D3,F#3,A3] 3.0 dyn=mf
+    - @4.0 CHORD [A2,D3,F#3,A3] 3.0 dyn=mf
+  Bells:
+    - @4.0 NOTE D6 1.5 dyn=mp
+    - @5.5 NOTE A6 1.5 dyn=mf
+  Fiddle:
+    - @1.0 NOTE A4 0.5 dyn=mf art=accent
+    - @1.5 NOTE D5 0.5 dyn=mf
+    - @2.0 NOTE F#5 0.5 dyn=mf
+    - @2.5 NOTE A5 0.5 dyn=f
+    - @3.0 NOTE F#5 0.5 dyn=mf
+    - @3.5 NOTE E5 0.5 dyn=mf
+    - @4.0 NOTE D5 1.0 dyn=mf
+    - @5.0 NOTE F#5 0.5 dyn=mf
+    - @5.5 NOTE E5 0.5 dyn=mf
+    - @6.0 NOTE D5 1.0 dyn=mf
+  Strings:
+    - @1.0 CHORD [A3,D4,F#4,A4] 6.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [A2,D3,A3,F#4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [D3,A3,D4,F#4] 0.5 dyn=mp
+    - @4.0 CHORD [A2,D3,A3,F#4] 0.75 dyn=mf
+    - @5.5 CHORD [D3,A3,D4,F#4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE A1 1.5 dyn=mf
+    - @2.5 NOTE D2 1.5 dyn=mp
+    - @4.0 NOTE A2 1.5 dyn=mf
+    - @5.5 NOTE F#2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=mf
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM tom_low dyn=mf
+    - @6.0 DRUM tom_mid dyn=mf
+    - @6.5 DRUM [tom_high,crash] dyn=f
+
+BAR 17:
+  HARMONY: "Bm"
+  Flute:
+    - @1.0 NOTE B5 1.5 dyn=mf
+    - @2.5 NOTE F#5 1.5 dyn=mp
+    - @4.0 NOTE A5 1.0 dyn=mf
+    - @5.0 NOTE F#5 0.5 dyn=mp
+    - @5.5 NOTE D5 1.5 dyn=mf
+  Harp:
+    - @1.0 NOTE B2 0.5 dyn=mf
+    - @1.5 NOTE F#3 0.5 dyn=mp
+    - @2.0 NOTE B3 0.5 dyn=mp
+    - @2.5 NOTE D4 0.5 dyn=mp
+    - @3.0 NOTE F#4 0.5 dyn=mp
+    - @3.5 NOTE B4 0.5 dyn=mf
+    - @4.0 NOTE F#4 0.5 dyn=mp
+    - @4.5 NOTE D4 0.5 dyn=mp
+    - @5.0 NOTE B3 0.5 dyn=mp
+    - @5.5 NOTE D4 0.5 dyn=mp
+    - @6.0 NOTE F#4 0.5 dyn=mp
+    - @6.5 NOTE A4 0.5 dyn=mf
+  Xylophone:
+    - @1.0 NOTE B4 0.5 dyn=mf art=staccato
+    - @2.5 NOTE F#5 0.5 dyn=mp art=staccato
+    - @4.0 NOTE D5 0.5 dyn=mf art=staccato
+    - @5.5 NOTE A5 0.5 dyn=mf art=staccato
+  Piano:
+    - @1.0 CHORD [B2,F#3,B3,D4] 3.0 dyn=mf
+    - @4.0 CHORD [B2,F#3,A3,D4] 3.0 dyn=mf
+  Fiddle:
+    - @1.0 NOTE B4 0.5 dyn=mf art=accent
+    - @1.5 NOTE D5 0.5 dyn=mf
+    - @2.0 NOTE F#5 0.5 dyn=mf
+    - @2.5 NOTE A5 0.5 dyn=f
+    - @3.0 NOTE F#5 0.5 dyn=mf
+    - @3.5 NOTE D5 0.5 dyn=mf
+    - @4.0 NOTE C#5 0.5 dyn=mf
+    - @4.5 NOTE D5 0.5 dyn=mf
+    - @5.0 NOTE F#5 0.5 dyn=mf
+    - @5.5 NOTE E5 0.5 dyn=mf
+    - @6.0 NOTE D5 0.5 dyn=mf
+    - @6.5 NOTE B4 0.5 dyn=mf
+  Guitar:
+    - @1.0 CHORD [B2,F#3,B3,D4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [F#3,B3,D4] 0.5 dyn=mp
+    - @4.0 CHORD [B2,F#3,A3,D4] 0.75 dyn=mf
+    - @5.5 CHORD [F#3,A3,D4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE B1 1.5 dyn=mf
+    - @2.5 NOTE F#2 1.5 dyn=mp
+    - @4.0 NOTE A2 1.5 dyn=mf
+    - @5.5 NOTE F#2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 18:
+  HARMONY: "G"
+  Flute:
+    - @1.0 NOTE G5 1.0 dyn=mf
+    - @2.0 NOTE B5 0.5 dyn=mf
+    - @2.5 NOTE D6 1.0 dyn=f
+    - @3.5 NOTE B5 0.5 dyn=mf
+    - @4.0 NOTE A5 1.0 dyn=mf
+    - @5.0 NOTE G5 0.5 dyn=mf
+    - @5.5 NOTE E5 1.0 dyn=mp
+    - @6.5 NOTE G5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE G2 0.5 dyn=mf
+    - @1.5 NOTE D3 0.5 dyn=mp
+    - @2.0 NOTE G3 0.5 dyn=mp
+    - @2.5 NOTE B3 0.5 dyn=mp
+    - @3.0 NOTE D4 0.5 dyn=mp
+    - @3.5 NOTE G4 0.5 dyn=mf
+    - @4.0 NOTE D5 0.5 dyn=mp
+    - @4.5 NOTE B4 0.5 dyn=mp
+    - @5.0 NOTE G4 0.5 dyn=mp
+    - @5.5 NOTE E4 0.5 dyn=mp
+    - @6.0 NOTE D4 0.5 dyn=mp
+    - @6.5 NOTE B3 0.5 dyn=mp
+  Xylophone:
+    - @1.0 NOTE G5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE D6 0.5 dyn=mf art=staccato
+    - @4.0 NOTE B5 0.5 dyn=mf art=staccato
+    - @5.5 NOTE E5 0.5 dyn=mp art=staccato
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 3.0 dyn=mf
+    - @4.0 CHORD [G2,D3,G3,B3] 3.0 dyn=mf
+  Fiddle:
+    - @1.0 NOTE G4 0.5 dyn=mf art=accent
+    - @1.5 NOTE B4 0.5 dyn=mf
+    - @2.0 NOTE D5 0.5 dyn=mf
+    - @2.5 NOTE G5 0.5 dyn=f
+    - @3.0 NOTE F#5 0.5 dyn=mf
+    - @3.5 NOTE E5 0.5 dyn=mf
+    - @4.0 NOTE D5 0.5 dyn=mf
+    - @4.5 NOTE B4 0.5 dyn=mf
+    - @5.0 NOTE G4 0.5 dyn=mf
+    - @5.5 NOTE A4 0.5 dyn=mf
+    - @6.0 NOTE B4 0.5 dyn=mf
+    - @6.5 NOTE D5 0.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [G3,B3,D4,G4] 6.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+    - @4.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf
+    - @5.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE G2 1.5 dyn=mf
+    - @2.5 NOTE D3 1.5 dyn=mp
+    - @4.0 NOTE B2 1.5 dyn=mf
+    - @5.5 NOTE D3 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=mf
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 19:
+  HARMONY: "D/F#"
+  Flute:
+    - @1.0 NOTE F#5 0.5 dyn=mf
+    - @1.5 NOTE A5 0.5 dyn=mf
+    - @2.0 NOTE D6 0.5 dyn=f
+    - @2.5 NOTE E6 0.5 dyn=f
+    - @3.0 NOTE D6 0.5 dyn=f
+    - @3.5 NOTE A5 0.5 dyn=mf
+    - @4.0 NOTE B5 0.5 dyn=mf
+    - @4.5 NOTE A5 0.5 dyn=mf
+    - @5.0 NOTE F#5 0.5 dyn=mf
+    - @5.5 NOTE E5 0.5 dyn=mf
+    - @6.0 NOTE F#5 0.5 dyn=mf
+    - @6.5 NOTE A5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE F#2 0.5 dyn=mf
+    - @1.5 NOTE A2 0.5 dyn=mp
+    - @2.0 NOTE D3 0.5 dyn=mp
+    - @2.5 NOTE F#3 0.5 dyn=mp
+    - @3.0 NOTE A3 0.5 dyn=mp
+    - @3.5 NOTE D4 0.5 dyn=mf
+    - @4.0 NOTE A4 0.5 dyn=mp
+    - @4.5 NOTE F#4 0.5 dyn=mp
+    - @5.0 NOTE D4 0.5 dyn=mp
+    - @5.5 NOTE F#4 0.5 dyn=mp
+    - @6.0 NOTE A4 0.5 dyn=mp
+    - @6.5 NOTE D5 0.5 dyn=mf
+  Xylophone:
+    - @1.0 NOTE F#5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE A5 0.5 dyn=mf art=staccato
+    - @4.0 NOTE D6 0.5 dyn=mf art=staccato
+    - @5.5 NOTE A5 0.5 dyn=mf art=staccato
+  Piano:
+    - @1.0 CHORD [F#2,A2,D3,F#3] 3.0 dyn=mf
+    - @4.0 CHORD [F#2,A2,D3,F#3] 3.0 dyn=mf
+  Fiddle:
+    - @1.0 NOTE D5 0.5 dyn=mf art=accent
+    - @1.5 NOTE E5 0.5 dyn=mf
+    - @2.0 NOTE F#5 0.5 dyn=mf
+    - @2.5 NOTE A5 0.5 dyn=f
+    - @3.0 NOTE B5 0.5 dyn=f
+    - @3.5 NOTE A5 0.5 dyn=mf
+    - @4.0 NOTE F#5 0.5 dyn=mf
+    - @4.5 NOTE E5 0.5 dyn=mf
+    - @5.0 NOTE D5 0.5 dyn=mf
+    - @5.5 NOTE A4 0.5 dyn=mp
+    - @6.0 NOTE D5 0.5 dyn=mf
+    - @6.5 NOTE F#5 0.5 dyn=mf
+  Guitar:
+    - @1.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [A3,D4,F#4] 0.5 dyn=mp
+    - @4.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mf
+    - @5.5 CHORD [A3,D4,F#4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE F#2 1.5 dyn=mf
+    - @2.5 NOTE A2 1.5 dyn=mp
+    - @4.0 NOTE D3 1.5 dyn=mf
+    - @5.5 NOTE A2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 20:
+  HARMONY @1.0: "Asus4"
+  HARMONY @4.0: "A"
+  Flute:
+    - @1.0 NOTE A5 0.5 dyn=mf
+    - @1.5 NOTE D6 0.5 dyn=f
+    - @2.0 NOTE E6 0.5 dyn=f
+    - @2.5 NOTE F#6 0.5 dyn=f
+    - @3.0 NOTE E6 0.5 dyn=f
+    - @3.5 NOTE D6 0.5 dyn=f
+    - @4.0 NOTE C#6 0.5 dyn=f
+    - @4.5 NOTE B5 0.5 dyn=mf
+    - @5.0 NOTE A5 0.5 dyn=mf
+    - @5.5 NOTE E5 0.5 dyn=mf
+    - @6.0 NOTE A5 1.0 dyn=f
+  Harp:
+    - @1.0 NOTE A2 0.5 dyn=mf
+    - @1.5 NOTE E3 0.5 dyn=mp
+    - @2.0 NOTE A3 0.5 dyn=mp
+    - @2.5 NOTE D4 0.5 dyn=mp
+    - @3.0 NOTE E4 0.5 dyn=mp
+    - @3.5 NOTE A4 0.5 dyn=mf
+    - @4.0 NOTE C#5 0.5 dyn=mf
+    - @4.5 NOTE A4 0.5 dyn=mp
+    - @5.0 NOTE E4 0.5 dyn=mp
+    - @5.5 NOTE C#4 0.5 dyn=mp
+    - @6.0 NOTE E4 0.5 dyn=mp
+    - @6.5 NOTE A4 0.5 dyn=mf
+  Xylophone:
+    - @1.0 NOTE A5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE D6 0.5 dyn=mf art=staccato
+    - @4.0 NOTE C#6 0.5 dyn=f art=staccato
+    - @5.5 NOTE E6 0.5 dyn=f art=staccato
+    - @6.5 NOTE A6 0.5 dyn=f art=accent
+  Piano:
+    - @1.0 CHORD [A2,E3,A3,D4] 3.0 dyn=mf
+    - @4.0 CHORD [A2,E3,G3,C#4] 3.0 dyn=f
+  Bells:
+    - @1.0 NOTE A5 1.5 dyn=mp
+    - @2.5 NOTE D6 1.5 dyn=mf
+    - @4.0 NOTE C#6 1.5 dyn=mf
+    - @5.5 NOTE E6 1.5 dyn=f
+  Fiddle:
+    - @1.0 NOTE A4 0.5 dyn=mf art=accent
+    - @1.5 NOTE B4 0.5 dyn=mf
+    - @2.0 NOTE D5 0.5 dyn=mf
+    - @2.5 NOTE E5 0.5 dyn=f
+    - @3.0 NOTE F#5 0.5 dyn=f
+    - @3.5 NOTE E5 0.5 dyn=mf
+    - @4.0 NOTE C#5 0.5 dyn=mf
+    - @4.5 NOTE E5 0.5 dyn=mf
+    - @5.0 NOTE A5 0.5 dyn=f
+    - @5.5 NOTE G5 0.5 dyn=mf
+    - @6.0 NOTE E5 0.5 dyn=mf
+    - @6.5 NOTE C#5 0.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [A3,D4,E4,A4] 3.0 dyn=mf
+    - @4.0 CHORD [A3,C#4,E4,G4] 3.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [A2,E3,A3,D4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [E3,A3,D4] 0.5 dyn=mf
+    - @4.0 CHORD [A2,E3,G3,C#4] 0.75 dyn=f
+    - @5.5 CHORD [E3,G3,C#4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE A1 1.5 dyn=f
+    - @2.5 NOTE E2 1.5 dyn=mf
+    - @4.0 NOTE A2 1.5 dyn=f
+    - @5.5 NOTE E2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM tom_low dyn=mf
+    - @6.0 DRUM tom_mid dyn=f
+    - @6.5 DRUM [tom_high,crash] dyn=ff
+
+BAR 21:
+  HARMONY: "G"
+  Flute:
+    - @1.0 MARK "IV. The Wide Green Road"
+    - @1.0 NOTE G5 0.5 dyn=mf art=accent
+    - @1.5 NOTE A5 0.5 dyn=mf
+    - @2.0 NOTE B5 1.0 dyn=mf
+    - @3.0 NOTE D6 0.5 dyn=f
+    - @3.5 NOTE B5 0.5 dyn=mf
+    - @4.0 NOTE A5 0.5 dyn=mf
+    - @4.5 NOTE G5 0.5 dyn=mf
+    - @5.0 NOTE E5 0.5 dyn=mp
+    - @5.5 NOTE G5 1.0 dyn=mf
+    - @6.5 NOTE B5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE G3 0.5 dyn=mp
+    - @1.5 NOTE B3 0.5 dyn=mp
+    - @2.0 NOTE D4 0.5 dyn=mp
+    - @2.5 NOTE G4 0.5 dyn=mf
+    - @3.0 NOTE B4 0.5 dyn=mp
+    - @3.5 NOTE D5 0.5 dyn=mf
+    - @4.0 NOTE G5 0.5 dyn=mf
+    - @4.5 NOTE D5 0.5 dyn=mp
+    - @5.0 NOTE B4 0.5 dyn=mp
+    - @5.5 NOTE G4 0.5 dyn=mp
+    - @6.0 NOTE D4 0.5 dyn=mp
+    - @6.5 NOTE B3 0.5 dyn=mp
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 1.5 dyn=mf
+    - @2.5 CHORD [D3,G3,B3,D4] 1.5 dyn=mp
+    - @4.0 CHORD [G2,D3,G3,B3] 1.5 dyn=mf
+    - @5.5 CHORD [D3,G3,B3,D4] 1.5 dyn=mp
+  Fiddle:
+    - @1.0 NOTE D5 1.5 dyn=mp
+    - @2.5 NOTE G5 1.0 dyn=mf
+    - @3.5 NOTE F#5 0.5 dyn=mp
+    - @4.0 NOTE E5 1.0 dyn=mf
+    - @5.0 NOTE D5 0.5 dyn=mp
+    - @5.5 NOTE B4 1.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [G3,B3,D4,G4] 6.0 dyn=mp
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+    - @4.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf
+    - @5.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE G2 1.5 dyn=mf
+    - @2.5 NOTE D3 1.5 dyn=mp
+    - @4.0 NOTE G2 1.5 dyn=mf
+    - @5.5 NOTE B2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.0 DRUM shaker dyn=mp
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 22:
+  HARMONY: "D"
+  Flute:
+    - @1.0 NOTE A5 0.5 dyn=mf
+    - @1.5 NOTE F#5 0.5 dyn=mf
+    - @2.0 NOTE D5 1.0 dyn=mf
+    - @3.0 NOTE E5 0.5 dyn=mf
+    - @3.5 NOTE F#5 0.5 dyn=mf
+    - @4.0 NOTE A5 0.5 dyn=mf
+    - @4.5 NOTE B5 0.5 dyn=mf
+    - @5.0 NOTE A5 0.5 dyn=mf
+    - @5.5 NOTE F#5 1.0 dyn=mf
+    - @6.5 NOTE D5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE D3 0.5 dyn=mp
+    - @1.5 NOTE A3 0.5 dyn=mp
+    - @2.0 NOTE D4 0.5 dyn=mp
+    - @2.5 NOTE F#4 0.5 dyn=mf
+    - @3.0 NOTE A4 0.5 dyn=mp
+    - @3.5 NOTE D5 0.5 dyn=mf
+    - @4.0 NOTE A4 0.5 dyn=mp
+    - @4.5 NOTE F#4 0.5 dyn=mp
+    - @5.0 NOTE D4 0.5 dyn=mp
+    - @5.5 NOTE F#4 0.5 dyn=mp
+    - @6.0 NOTE A4 0.5 dyn=mp
+    - @6.5 NOTE D5 0.5 dyn=mf
+  Piano:
+    - @1.0 CHORD [D2,A2,D3,F#3] 1.5 dyn=mf
+    - @2.5 CHORD [A2,D3,F#3,A3] 1.5 dyn=mp
+    - @4.0 CHORD [D2,A2,D3,F#3] 1.5 dyn=mf
+    - @5.5 CHORD [A2,D3,F#3,A3] 1.5 dyn=mp
+  Fiddle:
+    - @1.0 NOTE F#4 0.5 dyn=mf
+    - @1.5 NOTE A4 0.5 dyn=mf
+    - @2.0 NOTE D5 0.5 dyn=mf
+    - @2.5 NOTE F#5 0.5 dyn=mf
+    - @3.0 NOTE E5 0.5 dyn=mf
+    - @3.5 NOTE D5 0.5 dyn=mf
+    - @4.0 NOTE A4 0.5 dyn=mf
+    - @4.5 NOTE D5 0.5 dyn=mf
+    - @5.0 NOTE F#5 0.5 dyn=mf
+    - @5.5 NOTE E5 0.5 dyn=mf
+    - @6.0 NOTE D5 0.5 dyn=mf
+    - @6.5 NOTE A4 0.5 dyn=mp
+  Strings:
+    - @1.0 CHORD [D3,A3,D4,F#4] 6.0 dyn=mp
+  Guitar:
+    - @1.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [A3,D4,F#4] 0.5 dyn=mp
+    - @4.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mf
+    - @5.5 CHORD [A3,D4,F#4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE D2 1.5 dyn=mf
+    - @2.5 NOTE A2 1.5 dyn=mp
+    - @4.0 NOTE F#2 1.5 dyn=mf
+    - @5.5 NOTE A2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.0 DRUM shaker dyn=mp
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 23:
+  HARMONY: "A"
+  Flute:
+    - @1.0 NOTE E5 0.5 dyn=mf
+    - @1.5 NOTE A5 0.5 dyn=mf
+    - @2.0 NOTE C#6 0.5 dyn=f
+    - @2.5 NOTE E6 1.0 dyn=f
+    - @3.5 NOTE C#6 0.5 dyn=mf
+    - @4.0 NOTE B5 0.5 dyn=mf
+    - @4.5 NOTE A5 0.5 dyn=mf
+    - @5.0 NOTE E5 0.5 dyn=mp
+    - @5.5 NOTE F#5 1.0 dyn=mf
+    - @6.5 NOTE A5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE A2 0.5 dyn=mp
+    - @1.5 NOTE E3 0.5 dyn=mp
+    - @2.0 NOTE A3 0.5 dyn=mp
+    - @2.5 NOTE C#4 0.5 dyn=mf
+    - @3.0 NOTE E4 0.5 dyn=mp
+    - @3.5 NOTE A4 0.5 dyn=mf
+    - @4.0 NOTE E5 0.5 dyn=mf
+    - @4.5 NOTE C#5 0.5 dyn=mp
+    - @5.0 NOTE A4 0.5 dyn=mp
+    - @5.5 NOTE E4 0.5 dyn=mp
+    - @6.0 NOTE C#4 0.5 dyn=mp
+    - @6.5 NOTE E4 0.5 dyn=mp
+  Piano:
+    - @1.0 CHORD [A2,E3,A3,C#4] 1.5 dyn=mf
+    - @2.5 CHORD [E3,A3,C#4,E4] 1.5 dyn=mp
+    - @4.0 CHORD [A2,E3,G3,C#4] 1.5 dyn=mf
+    - @5.5 CHORD [E3,G3,C#4,E4] 1.5 dyn=mp
+  Fiddle:
+    - @1.0 NOTE A4 0.5 dyn=mf
+    - @1.5 NOTE C#5 0.5 dyn=mf
+    - @2.0 NOTE E5 0.5 dyn=mf
+    - @2.5 NOTE F#5 0.5 dyn=mf
+    - @3.0 NOTE E5 0.5 dyn=mf
+    - @3.5 NOTE C#5 0.5 dyn=mf
+    - @4.0 NOTE B4 0.5 dyn=mf
+    - @4.5 NOTE C#5 0.5 dyn=mf
+    - @5.0 NOTE E5 0.5 dyn=mf
+    - @5.5 NOTE C#5 0.5 dyn=mf
+    - @6.0 NOTE B4 0.5 dyn=mp
+    - @6.5 NOTE A4 0.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [A3,C#4,E4,A4] 3.0 dyn=mp
+    - @4.0 CHORD [A3,C#4,E4,G4] 3.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [A2,E3,A3,C#4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [E3,A3,C#4] 0.5 dyn=mp
+    - @4.0 CHORD [A2,E3,G3,C#4] 0.75 dyn=mf
+    - @5.5 CHORD [E3,G3,C#4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE A1 1.5 dyn=mf
+    - @2.5 NOTE E2 1.5 dyn=mp
+    - @4.0 NOTE G2 1.5 dyn=mf
+    - @5.5 NOTE E2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.0 DRUM shaker dyn=mp
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 24:
+  HARMONY: "Bm"
+  Flute:
+    - @1.0 NOTE F#5 0.5 dyn=mf
+    - @1.5 NOTE B5 0.5 dyn=mf
+    - @2.0 NOTE D6 0.5 dyn=f
+    - @2.5 NOTE F#6 0.5 dyn=f
+    - @3.0 NOTE E6 0.5 dyn=f
+    - @3.5 NOTE D6 0.5 dyn=f
+    - @4.0 NOTE B5 1.0 dyn=mf
+    - @5.0 NOTE A5 0.5 dyn=mf
+    - @5.5 NOTE F#5 1.0 dyn=mf
+    - @6.5 NOTE D5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE B2 0.5 dyn=mp
+    - @1.5 NOTE F#3 0.5 dyn=mp
+    - @2.0 NOTE B3 0.5 dyn=mp
+    - @2.5 NOTE D4 0.5 dyn=mf
+    - @3.0 NOTE F#4 0.5 dyn=mp
+    - @3.5 NOTE B4 0.5 dyn=mf
+    - @4.0 NOTE F#5 0.5 dyn=mf
+    - @4.5 NOTE D5 0.5 dyn=mp
+    - @5.0 NOTE B4 0.5 dyn=mp
+    - @5.5 NOTE F#4 0.5 dyn=mp
+    - @6.0 NOTE D4 0.5 dyn=mp
+    - @6.5 NOTE B3 0.5 dyn=mp
+  Xylophone:
+    - @1.0 NOTE B4 0.5 dyn=mp art=staccato
+    - @2.5 NOTE F#5 0.5 dyn=mf art=staccato
+    - @4.0 NOTE D6 0.5 dyn=mf art=staccato
+    - @5.5 NOTE F#5 0.5 dyn=mf art=staccato
+  Piano:
+    - @1.0 CHORD [B2,F#3,B3,D4] 1.5 dyn=mf
+    - @2.5 CHORD [F#3,B3,D4,F#4] 1.5 dyn=mp
+    - @4.0 CHORD [B2,F#3,A3,D4] 1.5 dyn=mf
+    - @5.5 CHORD [F#3,A3,D4,F#4] 1.5 dyn=mp
+  Fiddle:
+    - @1.0 NOTE D5 0.5 dyn=mf
+    - @1.5 NOTE F#5 0.5 dyn=mf
+    - @2.0 NOTE B5 0.5 dyn=f
+    - @2.5 NOTE A5 0.5 dyn=mf
+    - @3.0 NOTE F#5 0.5 dyn=mf
+    - @3.5 NOTE D5 0.5 dyn=mf
+    - @4.0 NOTE E5 0.5 dyn=mf
+    - @4.5 NOTE F#5 0.5 dyn=mf
+    - @5.0 NOTE A5 0.5 dyn=f
+    - @5.5 NOTE F#5 0.5 dyn=mf
+    - @6.0 NOTE E5 0.5 dyn=mf
+    - @6.5 NOTE D5 0.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [B2,F#3,B3,D4] 6.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [B2,F#3,B3,D4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [F#3,B3,D4] 0.5 dyn=mp
+    - @4.0 CHORD [B2,F#3,A3,D4] 0.75 dyn=mf
+    - @5.5 CHORD [F#3,A3,D4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE B1 1.5 dyn=mf
+    - @2.5 NOTE F#2 1.5 dyn=mp
+    - @4.0 NOTE A2 1.5 dyn=mf
+    - @5.5 NOTE F#2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM tom_low dyn=mf
+    - @6.0 DRUM tom_mid dyn=f
+    - @6.5 DRUM [tom_high,crash] dyn=f
+
+BAR 25:
+  HARMONY: "G"
+  Flute:
+    - @1.0 NOTE G5 0.5 dyn=mf art=accent
+    - @1.5 NOTE B5 0.5 dyn=mf
+    - @2.0 NOTE D6 0.5 dyn=f
+    - @2.5 NOTE E6 0.5 dyn=f
+    - @3.0 NOTE D6 0.5 dyn=f
+    - @3.5 NOTE B5 0.5 dyn=mf
+    - @4.0 NOTE A5 0.5 dyn=mf
+    - @4.5 NOTE G5 0.5 dyn=mf
+    - @5.0 NOTE E5 0.5 dyn=mp
+    - @5.5 NOTE D5 0.5 dyn=mp
+    - @6.0 NOTE G5 1.0 dyn=mf
+  Harp:
+    - @1.0 NOTE G2 0.5 dyn=mf
+    - @1.5 NOTE D3 0.5 dyn=mp
+    - @2.0 NOTE G3 0.5 dyn=mp
+    - @2.5 NOTE B3 0.5 dyn=mp
+    - @3.0 NOTE D4 0.5 dyn=mp
+    - @3.5 NOTE G4 0.5 dyn=mf
+    - @4.0 NOTE D5 0.5 dyn=mp
+    - @4.5 NOTE B4 0.5 dyn=mp
+    - @5.0 NOTE G4 0.5 dyn=mp
+    - @5.5 NOTE B4 0.5 dyn=mp
+    - @6.0 NOTE D5 0.5 dyn=mp
+    - @6.5 NOTE G5 0.5 dyn=mf
+  Xylophone:
+    - @1.0 NOTE G5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE B5 0.5 dyn=mf art=staccato
+    - @4.0 NOTE D6 0.5 dyn=mf art=staccato
+    - @5.5 NOTE G6 0.5 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 1.5 dyn=mf
+    - @2.5 CHORD [D3,G3,B3,D4] 1.5 dyn=mp
+    - @4.0 CHORD [G2,D3,G3,B3] 1.5 dyn=mf
+    - @5.5 CHORD [D3,G3,B3,D4] 1.5 dyn=mp
+  Fiddle:
+    - @1.0 NOTE B4 0.5 dyn=mf
+    - @1.5 NOTE D5 0.5 dyn=mf
+    - @2.0 NOTE G5 0.5 dyn=f
+    - @2.5 NOTE F#5 0.5 dyn=mf
+    - @3.0 NOTE E5 0.5 dyn=mf
+    - @3.5 NOTE D5 0.5 dyn=mf
+    - @4.0 NOTE B4 0.5 dyn=mf
+    - @4.5 NOTE D5 0.5 dyn=mf
+    - @5.0 NOTE E5 0.5 dyn=mf
+    - @5.5 NOTE G5 0.5 dyn=f
+    - @6.0 NOTE E5 0.5 dyn=mf
+    - @6.5 NOTE D5 0.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [G3,B3,D4,G4] 6.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+    - @4.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf
+    - @5.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE G2 1.5 dyn=mf
+    - @2.5 NOTE D3 1.5 dyn=mp
+    - @4.0 NOTE B2 1.5 dyn=mf
+    - @5.5 NOTE D3 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.0 DRUM shaker dyn=mp
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 26:
+  HARMONY: "D/F#"
+  Flute:
+    - @1.0 NOTE F#5 0.5 dyn=mf
+    - @1.5 NOTE A5 0.5 dyn=mf
+    - @2.0 NOTE D6 1.0 dyn=f
+    - @3.0 NOTE E6 0.5 dyn=f
+    - @3.5 NOTE D6 0.5 dyn=f
+    - @4.0 NOTE A5 0.5 dyn=mf
+    - @4.5 NOTE F#5 0.5 dyn=mf
+    - @5.0 NOTE E5 0.5 dyn=mf
+    - @5.5 NOTE F#5 1.0 dyn=mf
+    - @6.5 NOTE A5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE F#2 0.5 dyn=mf
+    - @1.5 NOTE A2 0.5 dyn=mp
+    - @2.0 NOTE D3 0.5 dyn=mp
+    - @2.5 NOTE F#3 0.5 dyn=mp
+    - @3.0 NOTE A3 0.5 dyn=mp
+    - @3.5 NOTE D4 0.5 dyn=mf
+    - @4.0 NOTE F#4 0.5 dyn=mp
+    - @4.5 NOTE A4 0.5 dyn=mp
+    - @5.0 NOTE D5 0.5 dyn=mf
+    - @5.5 NOTE A4 0.5 dyn=mp
+    - @6.0 NOTE F#4 0.5 dyn=mp
+    - @6.5 NOTE D4 0.5 dyn=mp
+  Xylophone:
+    - @1.0 NOTE F#5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE A5 0.5 dyn=mf art=staccato
+    - @4.0 NOTE D6 0.5 dyn=f art=staccato
+    - @5.5 NOTE F#6 0.5 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [F#2,A2,D3,F#3] 1.5 dyn=mf
+    - @2.5 CHORD [A2,D3,F#3,A3] 1.5 dyn=mp
+    - @4.0 CHORD [F#2,A2,D3,F#3] 1.5 dyn=mf
+    - @5.5 CHORD [A2,D3,F#3,A3] 1.5 dyn=mp
+  Fiddle:
+    - @1.0 NOTE A4 0.5 dyn=mf
+    - @1.5 NOTE D5 0.5 dyn=mf
+    - @2.0 NOTE F#5 0.5 dyn=mf
+    - @2.5 NOTE A5 0.5 dyn=f
+    - @3.0 NOTE F#5 0.5 dyn=mf
+    - @3.5 NOTE E5 0.5 dyn=mf
+    - @4.0 NOTE D5 0.5 dyn=mf
+    - @4.5 NOTE E5 0.5 dyn=mf
+    - @5.0 NOTE F#5 0.5 dyn=mf
+    - @5.5 NOTE A4 0.5 dyn=f
+    - @6.0 NOTE B4 0.5 dyn=f
+    - @6.5 NOTE A4 0.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [F#3,A3,D4,F#4] 6.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [A3,D4,F#4] 0.5 dyn=mp
+    - @4.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mf
+    - @5.5 CHORD [A3,D4,F#4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE F#2 1.5 dyn=mf
+    - @2.5 NOTE A2 1.5 dyn=mp
+    - @4.0 NOTE D3 1.5 dyn=mf
+    - @5.5 NOTE A2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.0 DRUM shaker dyn=mp
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 27:
+  HARMONY: "Em7"
+  Flute:
+    - @1.0 NOTE E5 0.5 dyn=mf
+    - @1.5 NOTE G5 0.5 dyn=mf
+    - @2.0 NOTE B5 0.5 dyn=mf
+    - @2.5 NOTE D6 0.5 dyn=f
+    - @3.0 NOTE E6 0.5 dyn=f
+    - @3.5 NOTE D6 0.5 dyn=f
+    - @4.0 NOTE B5 0.5 dyn=mf
+    - @4.5 NOTE G5 0.5 dyn=mf
+    - @5.0 NOTE E5 0.5 dyn=mf
+    - @5.5 NOTE F#5 0.5 dyn=mf
+    - @6.0 NOTE G5 0.5 dyn=mf
+    - @6.5 NOTE B5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE E3 0.5 dyn=mf
+    - @1.5 NOTE B3 0.5 dyn=mp
+    - @2.0 NOTE D4 0.5 dyn=mp
+    - @2.5 NOTE E4 0.5 dyn=mp
+    - @3.0 NOTE G4 0.5 dyn=mp
+    - @3.5 NOTE B4 0.5 dyn=mf
+    - @4.0 NOTE D5 0.5 dyn=mf
+    - @4.5 NOTE B4 0.5 dyn=mp
+    - @5.0 NOTE G4 0.5 dyn=mp
+    - @5.5 NOTE E4 0.5 dyn=mp
+    - @6.0 NOTE D4 0.5 dyn=mp
+    - @6.5 NOTE B3 0.5 dyn=mp
+  Xylophone:
+    - @1.0 NOTE E5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE B5 0.5 dyn=mf art=staccato
+    - @4.0 NOTE G5 0.5 dyn=mf art=staccato
+    - @5.5 NOTE D6 0.5 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [E2,B2,D3,G3] 1.5 dyn=mf
+    - @2.5 CHORD [B2,D3,G3,B3] 1.5 dyn=mp
+    - @4.0 CHORD [E2,B2,D3,G3] 1.5 dyn=mf
+    - @5.5 CHORD [B2,D3,G3,B3] 1.5 dyn=mp
+  Fiddle:
+    - @1.0 NOTE G4 0.5 dyn=mf
+    - @1.5 NOTE B4 0.5 dyn=mf
+    - @2.0 NOTE E5 0.5 dyn=mf
+    - @2.5 NOTE F#5 0.5 dyn=mf
+    - @3.0 NOTE G5 0.5 dyn=mf
+    - @3.5 NOTE B5 0.5 dyn=f
+    - @4.0 NOTE A5 0.5 dyn=mf
+    - @4.5 NOTE G5 0.5 dyn=mf
+    - @5.0 NOTE E5 0.5 dyn=mf
+    - @5.5 NOTE D5 0.5 dyn=mf
+    - @6.0 NOTE E5 0.5 dyn=mf
+    - @6.5 NOTE F#5 0.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [E3,B3,D4,G4] 6.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [E3,B3,D4,G4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [B3,D4,G4] 0.5 dyn=mp
+    - @4.0 CHORD [E3,B3,D4,G4] 0.75 dyn=mf
+    - @5.5 CHORD [B3,D4,G4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE E2 1.5 dyn=mf
+    - @2.5 NOTE B2 1.5 dyn=mp
+    - @4.0 NOTE D3 1.5 dyn=mf
+    - @5.5 NOTE B2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.0 DRUM shaker dyn=mp
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 28:
+  HARMONY @1.0: "Asus4"
+  HARMONY @4.0: "A"
+  Flute:
+    - @1.0 NOTE A5 0.5 dyn=f art=accent
+    - @1.5 NOTE B5 0.5 dyn=mf
+    - @2.0 NOTE D6 0.5 dyn=f
+    - @2.5 NOTE E6 0.5 dyn=f
+    - @3.0 NOTE F#6 0.5 dyn=f
+    - @3.5 NOTE E6 0.5 dyn=f
+    - @4.0 NOTE C#6 0.5 dyn=f
+    - @4.5 NOTE E6 0.5 dyn=f
+    - @5.0 NOTE A6 0.5 dyn=ff
+    - @5.5 NOTE G6 0.5 dyn=f
+    - @6.0 NOTE E6 0.5 dyn=f
+    - @6.5 NOTE C#6 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE A2 0.5 dyn=mf
+    - @1.5 NOTE E3 0.5 dyn=mp
+    - @2.0 NOTE A3 0.5 dyn=mp
+    - @2.5 NOTE D4 0.5 dyn=mf
+    - @3.0 NOTE E4 0.5 dyn=mp
+    - @3.5 NOTE A4 0.5 dyn=mf
+    - @4.0 NOTE C#5 0.5 dyn=mf
+    - @4.5 NOTE A4 0.5 dyn=mp
+    - @5.0 NOTE E4 0.5 dyn=mp
+    - @5.5 NOTE G4 0.5 dyn=mp
+    - @6.0 NOTE C#5 0.5 dyn=mf
+    - @6.5 NOTE E5 0.5 dyn=mf
+  Xylophone:
+    - @1.0 NOTE A5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE D6 0.5 dyn=f art=staccato
+    - @4.0 NOTE C#6 0.5 dyn=f art=staccato
+    - @5.5 NOTE E6 0.5 dyn=f art=staccato
+    - @6.5 NOTE A6 0.5 dyn=ff art=accent
+  Piano:
+    - @1.0 CHORD [A2,E3,A3,D4] 1.5 dyn=f
+    - @2.5 CHORD [E3,A3,D4,E4] 1.5 dyn=mf
+    - @4.0 CHORD [A2,E3,G3,C#4] 1.5 dyn=f
+    - @5.5 CHORD [E3,G3,C#4,E4] 1.5 dyn=mf
+  Bells:
+    - @1.0 NOTE A5 1.5 dyn=mf
+    - @2.5 NOTE D6 1.5 dyn=mf
+    - @4.0 NOTE C#6 1.5 dyn=f
+    - @5.5 NOTE E6 1.5 dyn=f
+  Fiddle:
+    - @1.0 NOTE D5 0.5 dyn=f
+    - @1.5 NOTE E5 0.5 dyn=mf
+    - @2.0 NOTE F#5 0.5 dyn=f
+    - @2.5 NOTE A5 0.5 dyn=f
+    - @3.0 NOTE B5 0.5 dyn=f
+    - @3.5 NOTE A5 0.5 dyn=f
+    - @4.0 NOTE G5 0.5 dyn=f
+    - @4.5 NOTE E5 0.5 dyn=mf
+    - @5.0 NOTE C#5 0.5 dyn=mf
+    - @5.5 NOTE E5 0.5 dyn=mf
+    - @6.0 NOTE A5 0.5 dyn=f
+    - @6.5 NOTE C#6 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [A3,D4,E4,A4] 3.0 dyn=f
+    - @4.0 CHORD [A3,C#4,E4,G4] 3.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [A2,E3,A3,D4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [E3,A3,D4] 0.5 dyn=mf
+    - @4.0 CHORD [A2,E3,G3,C#4] 0.75 dyn=f
+    - @5.5 CHORD [E3,G3,C#4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE A1 1.5 dyn=f
+    - @2.5 NOTE E2 1.5 dyn=mf
+    - @4.0 NOTE A2 1.5 dyn=f
+    - @5.5 NOTE E2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine,crash] dyn=ff
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.0 DRUM shaker dyn=mp
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM tom_low dyn=f
+    - @6.0 DRUM tom_mid dyn=f
+    - @6.5 DRUM [tom_high,crash] dyn=ff
+
+BAR 29:
+  KEY: B_minor
+  HARMONY: "Bm(add9)"
+  Flute:
+    - @1.0 MARK "V. Shadows beneath the Ancient Stones"
+    - @1.0 NOTE F#5 1.5 dyn=mp
+    - @2.5 NOTE E5 1.0 dyn=mp
+    - @3.5 NOTE D5 0.5 dyn=p
+    - @4.0 NOTE B4 1.5 dyn=mp
+    - @5.5 NOTE C#5 1.0 dyn=mp
+    - @6.5 NOTE D5 0.5 dyn=mp
+  Harp:
+    - @1.0 NOTE B2 0.5 dyn=p
+    - @1.5 NOTE F#3 0.5 dyn=p
+    - @2.0 NOTE B3 0.5 dyn=mp
+    - @2.5 NOTE C#4 0.5 dyn=p
+    - @3.0 NOTE D4 0.5 dyn=mp
+    - @3.5 NOTE F#4 0.5 dyn=mp
+    - @4.0 NOTE B4 0.5 dyn=mp
+    - @4.5 NOTE F#4 0.5 dyn=p
+    - @5.0 NOTE D4 0.5 dyn=p
+    - @5.5 NOTE C#4 0.5 dyn=p
+    - @6.0 NOTE D4 0.5 dyn=mp
+    - @6.5 NOTE F#4 0.5 dyn=mp
+  Piano:
+    - @1.0 CC 64 127
+    - @1.0 CHORD [B2,F#3,B3,C#4,D4] 6.0 dyn=p
+    - @6.75 CC 64 0
+  Bells:
+    - @1.0 NOTE B5 1.5 dyn=pp
+    - @4.0 NOTE F#6 1.5 dyn=p
+  Strings:
+    - @1.0 CHORD [B2,F#3,C#4,D4] 6.0 dyn=p
+  Bass:
+    - @1.0 NOTE B1 3.0 dyn=mp
+    - @4.0 NOTE F#2 3.0 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=mp
+    - @2.5 DRUM bodhran_high dyn=p
+    - @4.0 DRUM bodhran_low dyn=mp
+    - @5.5 DRUM bodhran_high dyn=p
+
+BAR 30:
+  HARMONY: "G"
+  Flute:
+    - @1.0 NOTE G5 1.0 dyn=mp
+    - @2.0 NOTE A5 0.5 dyn=mp
+    - @2.5 NOTE B5 1.0 dyn=mp
+    - @3.5 NOTE G5 0.5 dyn=mp
+    - @4.0 NOTE E5 1.0 dyn=mp
+    - @5.0 NOTE D5 0.5 dyn=p
+    - @5.5 NOTE E5 1.0 dyn=mp
+    - @6.5 NOTE G5 0.5 dyn=mp
+  Harp:
+    - @1.0 NOTE G2 0.5 dyn=p
+    - @1.5 NOTE D3 0.5 dyn=p
+    - @2.0 NOTE G3 0.5 dyn=mp
+    - @2.5 NOTE B3 0.5 dyn=mp
+    - @3.0 NOTE D4 0.5 dyn=mp
+    - @3.5 NOTE G4 0.5 dyn=mp
+    - @4.0 NOTE D5 0.5 dyn=mp
+    - @4.5 NOTE B4 0.5 dyn=p
+    - @5.0 NOTE G4 0.5 dyn=p
+    - @5.5 NOTE E4 0.5 dyn=p
+    - @6.0 NOTE D4 0.5 dyn=p
+    - @6.5 NOTE B3 0.5 dyn=p
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 3.0 dyn=mp
+    - @4.0 CHORD [G2,D3,G3,B3] 3.0 dyn=mp
+  Fiddle:
+    - @1.0 NOTE B4 1.5 dyn=p
+    - @2.5 NOTE D5 1.0 dyn=mp
+    - @3.5 NOTE B4 0.5 dyn=p
+    - @4.0 NOTE A4 1.0 dyn=mp
+    - @5.0 NOTE G4 0.5 dyn=p
+    - @5.5 NOTE B4 1.5 dyn=mp
+  Strings:
+    - @1.0 CHORD [G2,D3,G3,B3] 6.0 dyn=mp
+  Bass:
+    - @1.0 NOTE G1 3.0 dyn=mp
+    - @4.0 NOTE D2 3.0 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=mp
+    - @2.5 DRUM bodhran_high dyn=p
+    - @4.0 DRUM bodhran_low dyn=mp
+    - @5.5 DRUM [bodhran_high,shaker] dyn=mp
+
+BAR 31:
+  HARMONY: "D"
+  Flute:
+    - @1.0 NOTE A5 0.5 dyn=mp
+    - @1.5 NOTE F#5 0.5 dyn=mp
+    - @2.0 NOTE D5 1.0 dyn=mp
+    - @3.0 NOTE F#5 0.5 dyn=mp
+    - @3.5 NOTE A5 0.5 dyn=mf
+    - @4.0 NOTE B5 0.5 dyn=mf
+    - @4.5 NOTE A5 0.5 dyn=mp
+    - @5.0 NOTE F#5 0.5 dyn=mp
+    - @5.5 NOTE E5 1.0 dyn=mp
+    - @6.5 NOTE D5 0.5 dyn=mp
+  Harp:
+    - @1.0 NOTE D3 0.5 dyn=mp
+    - @1.5 NOTE A3 0.5 dyn=p
+    - @2.0 NOTE D4 0.5 dyn=mp
+    - @2.5 NOTE F#4 0.5 dyn=mp
+    - @3.0 NOTE A4 0.5 dyn=mp
+    - @3.5 NOTE D5 0.5 dyn=mp
+    - @4.0 NOTE A4 0.5 dyn=mp
+    - @4.5 NOTE F#4 0.5 dyn=p
+    - @5.0 NOTE D4 0.5 dyn=p
+    - @5.5 NOTE E4 0.5 dyn=p
+    - @6.0 NOTE F#4 0.5 dyn=mp
+    - @6.5 NOTE A4 0.5 dyn=mp
+  Piano:
+    - @1.0 CHORD [D2,A2,D3,F#3] 3.0 dyn=mp
+    - @4.0 CHORD [D2,A2,D3,F#3] 3.0 dyn=mp
+  Fiddle:
+    - @1.0 NOTE D5 0.5 dyn=mp
+    - @1.5 NOTE E5 0.5 dyn=mp
+    - @2.0 NOTE F#5 0.5 dyn=mp
+    - @2.5 NOTE A5 0.5 dyn=mf
+    - @3.0 NOTE F#5 0.5 dyn=mp
+    - @3.5 NOTE E5 0.5 dyn=mp
+    - @4.0 NOTE D5 1.0 dyn=mp
+    - @5.0 NOTE A4 0.5 dyn=p
+    - @5.5 NOTE D5 1.5 dyn=mp
+  Strings:
+    - @1.0 CHORD [D3,A3,D4,F#4] 6.0 dyn=mp
+  Guitar:
+    - @1.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mp
+    - @2.5 CHORD [A3,D4,F#4] 0.5 dyn=p
+    - @4.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=mp
+    - @5.5 CHORD [A3,D4,F#4] 0.5 dyn=p
+  Bass:
+    - @1.0 NOTE D2 1.5 dyn=mp
+    - @2.5 NOTE A2 1.5 dyn=p
+    - @4.0 NOTE F#2 1.5 dyn=mp
+    - @5.5 NOTE A2 1.5 dyn=p
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mp
+    - @4.0 DRUM bodhran_low dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mp
+
+BAR 32:
+  HARMONY: "A"
+  Flute:
+    - @1.0 NOTE E5 0.5 dyn=mp
+    - @1.5 NOTE A5 0.5 dyn=mf
+    - @2.0 NOTE C#6 0.5 dyn=mf
+    - @2.5 NOTE B5 0.5 dyn=mp
+    - @3.0 NOTE A5 0.5 dyn=mp
+    - @3.5 NOTE E5 0.5 dyn=mp
+    - @4.0 NOTE F#5 0.5 dyn=mf
+    - @4.5 NOTE E5 0.5 dyn=mp
+    - @5.0 NOTE C#5 0.5 dyn=mp
+    - @5.5 NOTE B4 0.5 dyn=p
+    - @6.0 NOTE C#5 0.5 dyn=mp
+    - @6.5 NOTE E5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE A2 0.5 dyn=mp
+    - @1.5 NOTE E3 0.5 dyn=p
+    - @2.0 NOTE A3 0.5 dyn=mp
+    - @2.5 NOTE C#4 0.5 dyn=mp
+    - @3.0 NOTE E4 0.5 dyn=mp
+    - @3.5 NOTE A4 0.5 dyn=mp
+    - @4.0 NOTE E5 0.5 dyn=mp
+    - @4.5 NOTE C#5 0.5 dyn=p
+    - @5.0 NOTE A4 0.5 dyn=p
+    - @5.5 NOTE E4 0.5 dyn=p
+    - @6.0 NOTE C#4 0.5 dyn=p
+    - @6.5 NOTE E4 0.5 dyn=mp
+  Piano:
+    - @1.0 CHORD [A2,E3,A3,C#4] 3.0 dyn=mp
+    - @4.0 CHORD [A2,E3,G3,C#4] 3.0 dyn=mf
+  Bells:
+    - @4.0 NOTE A5 1.5 dyn=p
+    - @5.5 NOTE E6 1.5 dyn=mp
+  Fiddle:
+    - @1.0 NOTE A4 0.5 dyn=mp
+    - @1.5 NOTE C#5 0.5 dyn=mp
+    - @2.0 NOTE E5 0.5 dyn=mp
+    - @2.5 NOTE F#5 0.5 dyn=mf
+    - @3.0 NOTE E5 0.5 dyn=mp
+    - @3.5 NOTE C#5 0.5 dyn=mp
+    - @4.0 NOTE B4 0.5 dyn=mp
+    - @4.5 NOTE C#5 0.5 dyn=mp
+    - @5.0 NOTE E5 0.5 dyn=mf
+    - @5.5 NOTE G5 0.5 dyn=mf
+    - @6.0 NOTE E5 0.5 dyn=mp
+    - @6.5 NOTE C#5 0.5 dyn=mp
+  Strings:
+    - @1.0 CHORD [A3,C#4,E4,A4] 3.0 dyn=mp
+    - @4.0 CHORD [A3,C#4,E4,G4] 3.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [A2,E3,A3,C#4] 0.75 dyn=mp
+    - @2.5 CHORD [E3,A3,C#4] 0.5 dyn=p
+    - @4.0 CHORD [A2,E3,G3,C#4] 0.75 dyn=mf
+    - @5.5 CHORD [E3,G3,C#4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE A1 1.5 dyn=mp
+    - @2.5 NOTE E2 1.5 dyn=p
+    - @4.0 NOTE G2 1.5 dyn=mf
+    - @5.5 NOTE E2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=mp
+    - @1.5 DRUM shaker dyn=p
+    - @2.5 DRUM bodhran_high dyn=mp
+    - @3.5 DRUM shaker dyn=p
+    - @4.0 DRUM bodhran_low dyn=mf
+    - @4.5 DRUM shaker dyn=mp
+    - @5.5 DRUM tom_low dyn=mp
+    - @6.0 DRUM tom_mid dyn=mf
+    - @6.5 DRUM tom_high dyn=mf
+
+BAR 33:
+  HARMONY: "Bm"
+  Flute:
+    - @1.0 NOTE B5 0.5 dyn=mf art=accent
+    - @1.5 NOTE C#6 0.5 dyn=mf
+    - @2.0 NOTE D6 0.5 dyn=f
+    - @2.5 NOTE F#6 0.5 dyn=f
+    - @3.0 NOTE E6 0.5 dyn=f
+    - @3.5 NOTE D6 0.5 dyn=mf
+    - @4.0 NOTE C#6 0.5 dyn=mf
+    - @4.5 NOTE B5 0.5 dyn=mf
+    - @5.0 NOTE A5 0.5 dyn=mf
+    - @5.5 NOTE F#5 0.5 dyn=mf
+    - @6.0 NOTE A5 0.5 dyn=mf
+    - @6.5 NOTE B5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE B2 0.5 dyn=mf
+    - @1.5 NOTE F#3 0.5 dyn=mp
+    - @2.0 NOTE B3 0.5 dyn=mp
+    - @2.5 NOTE D4 0.5 dyn=mf
+    - @3.0 NOTE F#4 0.5 dyn=mp
+    - @3.5 NOTE B4 0.5 dyn=mf
+    - @4.0 NOTE F#5 0.5 dyn=mf
+    - @4.5 NOTE D5 0.5 dyn=mp
+    - @5.0 NOTE B4 0.5 dyn=mp
+    - @5.5 NOTE A4 0.5 dyn=mp
+    - @6.0 NOTE F#4 0.5 dyn=mp
+    - @6.5 NOTE D4 0.5 dyn=mp
+  Xylophone:
+    - @1.0 NOTE B5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE F#6 0.5 dyn=f art=staccato
+    - @4.0 NOTE D6 0.5 dyn=mf art=staccato
+    - @5.5 NOTE A5 0.5 dyn=mf art=staccato
+  Piano:
+    - @1.0 CHORD [B2,F#3,B3,D4] 1.5 dyn=mf
+    - @2.5 CHORD [F#3,B3,D4,F#4] 1.5 dyn=mp
+    - @4.0 CHORD [B2,F#3,A3,D4] 1.5 dyn=mf
+    - @5.5 CHORD [F#3,A3,D4,F#4] 1.5 dyn=mp
+  Fiddle:
+    - @1.0 NOTE B4 0.5 dyn=mf art=accent
+    - @1.5 NOTE D5 0.5 dyn=mf
+    - @2.0 NOTE F#5 0.5 dyn=mf
+    - @2.5 NOTE B5 0.5 dyn=f
+    - @3.0 NOTE A5 0.5 dyn=mf
+    - @3.5 NOTE F#5 0.5 dyn=mf
+    - @4.0 NOTE E5 0.5 dyn=mf
+    - @4.5 NOTE F#5 0.5 dyn=mf
+    - @5.0 NOTE A5 0.5 dyn=f
+    - @5.5 NOTE F#5 0.5 dyn=mf
+    - @6.0 NOTE D5 0.5 dyn=mf
+    - @6.5 NOTE B4 0.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [B2,F#3,B3,D4] 6.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [B2,F#3,B3,D4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [F#3,B3,D4] 0.5 dyn=mp
+    - @4.0 CHORD [B2,F#3,A3,D4] 0.75 dyn=mf
+    - @5.5 CHORD [F#3,A3,D4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE B1 1.5 dyn=mf
+    - @2.5 NOTE F#2 1.5 dyn=mp
+    - @4.0 NOTE A2 1.5 dyn=mf
+    - @5.5 NOTE F#2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 34:
+  HARMONY: "G"
+  Flute:
+    - @1.0 NOTE G5 0.5 dyn=mf
+    - @1.5 NOTE B5 0.5 dyn=mf
+    - @2.0 NOTE D6 0.5 dyn=f
+    - @2.5 NOTE G6 0.5 dyn=f
+    - @3.0 NOTE F#6 0.5 dyn=f
+    - @3.5 NOTE E6 0.5 dyn=f
+    - @4.0 NOTE D6 0.5 dyn=mf
+    - @4.5 NOTE B5 0.5 dyn=mf
+    - @5.0 NOTE A5 0.5 dyn=mf
+    - @5.5 NOTE G5 0.5 dyn=mf
+    - @6.0 NOTE A5 0.5 dyn=mf
+    - @6.5 NOTE B5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE G2 0.5 dyn=mf
+    - @1.5 NOTE D3 0.5 dyn=mp
+    - @2.0 NOTE G3 0.5 dyn=mp
+    - @2.5 NOTE B3 0.5 dyn=mf
+    - @3.0 NOTE D4 0.5 dyn=mp
+    - @3.5 NOTE G4 0.5 dyn=mf
+    - @4.0 NOTE D5 0.5 dyn=mf
+    - @4.5 NOTE B4 0.5 dyn=mp
+    - @5.0 NOTE G4 0.5 dyn=mp
+    - @5.5 NOTE E4 0.5 dyn=mp
+    - @6.0 NOTE D4 0.5 dyn=mp
+    - @6.5 NOTE B3 0.5 dyn=mp
+  Xylophone:
+    - @1.0 NOTE G5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE D6 0.5 dyn=f art=staccato
+    - @4.0 NOTE B5 0.5 dyn=mf art=staccato
+    - @5.5 NOTE E6 0.5 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 1.5 dyn=mf
+    - @2.5 CHORD [D3,G3,B3,D4] 1.5 dyn=mp
+    - @4.0 CHORD [G2,D3,G3,B3] 1.5 dyn=mf
+    - @5.5 CHORD [D3,G3,B3,D4] 1.5 dyn=mp
+  Fiddle:
+    - @1.0 NOTE G4 0.5 dyn=mf art=accent
+    - @1.5 NOTE B4 0.5 dyn=mf
+    - @2.0 NOTE D5 0.5 dyn=mf
+    - @2.5 NOTE G5 0.5 dyn=f
+    - @3.0 NOTE F#5 0.5 dyn=mf
+    - @3.5 NOTE E5 0.5 dyn=mf
+    - @4.0 NOTE D5 0.5 dyn=mf
+    - @4.5 NOTE E5 0.5 dyn=mf
+    - @5.0 NOTE G5 0.5 dyn=f
+    - @5.5 NOTE B4 0.5 dyn=f
+    - @6.0 NOTE A4 0.5 dyn=mf
+    - @6.5 NOTE G4 0.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [G2,D3,G3,B3] 6.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+    - @4.0 CHORD [G3,B3,D4,G4] 0.75 dyn=mf
+    - @5.5 CHORD [D4,G4,B4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE G1 1.5 dyn=mf
+    - @2.5 NOTE D2 1.5 dyn=mp
+    - @4.0 NOTE B2 1.5 dyn=mf
+    - @5.5 NOTE D3 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=mf
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 35:
+  HARMONY: "Em7"
+  Flute:
+    - @1.0 NOTE E5 0.5 dyn=mf
+    - @1.5 NOTE G5 0.5 dyn=mf
+    - @2.0 NOTE B5 0.5 dyn=mf
+    - @2.5 NOTE E6 0.5 dyn=f
+    - @3.0 NOTE D6 0.5 dyn=f
+    - @3.5 NOTE B5 0.5 dyn=mf
+    - @4.0 NOTE G5 0.5 dyn=mf
+    - @4.5 NOTE E5 0.5 dyn=mf
+    - @5.0 NOTE F#5 0.5 dyn=mf
+    - @5.5 NOTE G5 0.5 dyn=mf
+    - @6.0 NOTE B5 0.5 dyn=mf
+    - @6.5 NOTE D6 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE E2 0.5 dyn=mf
+    - @1.5 NOTE B2 0.5 dyn=mp
+    - @2.0 NOTE E3 0.5 dyn=mp
+    - @2.5 NOTE G3 0.5 dyn=mf
+    - @3.0 NOTE B3 0.5 dyn=mp
+    - @3.5 NOTE D4 0.5 dyn=mf
+    - @4.0 NOTE G4 0.5 dyn=mf
+    - @4.5 NOTE B4 0.5 dyn=mp
+    - @5.0 NOTE D5 0.5 dyn=mf
+    - @5.5 NOTE B4 0.5 dyn=mp
+    - @6.0 NOTE G4 0.5 dyn=mp
+    - @6.5 NOTE E4 0.5 dyn=mp
+  Xylophone:
+    - @1.0 NOTE E5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE B5 0.5 dyn=f art=staccato
+    - @4.0 NOTE G5 0.5 dyn=mf art=staccato
+    - @5.5 NOTE D6 0.5 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [E2,B2,D3,G3] 1.5 dyn=mf
+    - @2.5 CHORD [B2,D3,G3,B3] 1.5 dyn=mp
+    - @4.0 CHORD [E2,B2,D3,G3] 1.5 dyn=mf
+    - @5.5 CHORD [B2,D3,G3,B3] 1.5 dyn=mp
+  Fiddle:
+    - @1.0 NOTE E4 0.5 dyn=mf art=accent
+    - @1.5 NOTE G4 0.5 dyn=mf
+    - @2.0 NOTE B4 0.5 dyn=mf
+    - @2.5 NOTE D5 0.5 dyn=f
+    - @3.0 NOTE E5 0.5 dyn=f
+    - @3.5 NOTE F#5 0.5 dyn=f
+    - @4.0 NOTE G5 0.5 dyn=f
+    - @4.5 NOTE F#5 0.5 dyn=mf
+    - @5.0 NOTE E5 0.5 dyn=mf
+    - @5.5 NOTE D5 0.5 dyn=mf
+    - @6.0 NOTE B4 0.5 dyn=mf
+    - @6.5 NOTE G4 0.5 dyn=mf
+  Strings:
+    - @1.0 CHORD [E3,B3,D4,G4] 6.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [E3,B3,D4,G4] 0.75 dyn=mf art=accent
+    - @2.5 CHORD [B3,D4,G4] 0.5 dyn=mp
+    - @4.0 CHORD [E3,B3,D4,G4] 0.75 dyn=mf
+    - @5.5 CHORD [B3,D4,G4] 0.5 dyn=mp
+  Bass:
+    - @1.0 NOTE E2 1.5 dyn=mf
+    - @2.5 NOTE B2 1.5 dyn=mp
+    - @4.0 NOTE D3 1.5 dyn=mf
+    - @5.5 NOTE B2 1.5 dyn=mp
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=mf
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=mf
+    - @6.5 DRUM shaker dyn=mp
+
+BAR 36:
+  HARMONY @1.0: "Asus4"
+  HARMONY @4.0: "A7"
+  Flute:
+    - @1.0 NOTE A5 0.5 dyn=f art=accent
+    - @1.5 NOTE D6 0.5 dyn=f
+    - @2.0 NOTE E6 0.5 dyn=f
+    - @2.5 NOTE F#6 0.5 dyn=f
+    - @3.0 NOTE E6 0.5 dyn=f
+    - @3.5 NOTE D6 0.5 dyn=f
+    - @4.0 NOTE C#6 0.5 dyn=f
+    - @4.5 NOTE B5 0.5 dyn=mf
+    - @5.0 NOTE A5 0.5 dyn=mf
+    - @5.5 NOTE G5 0.5 dyn=mf
+    - @6.0 NOTE E5 0.5 dyn=mf
+    - @6.5 NOTE C#5 0.5 dyn=mf
+  Harp:
+    - @1.0 NOTE A2 0.5 dyn=mf
+    - @1.5 NOTE E3 0.5 dyn=mp
+    - @2.0 NOTE A3 0.5 dyn=mp
+    - @2.5 NOTE D4 0.5 dyn=mf
+    - @3.0 NOTE E4 0.5 dyn=mp
+    - @3.5 NOTE A4 0.5 dyn=mf
+    - @4.0 NOTE C#5 0.5 dyn=mf
+    - @4.5 NOTE A4 0.5 dyn=mp
+    - @5.0 NOTE G4 0.5 dyn=mp
+    - @5.5 NOTE E4 0.5 dyn=mp
+    - @6.0 NOTE C#4 0.5 dyn=mp
+    - @6.5 NOTE E4 0.5 dyn=mf
+  Xylophone:
+    - @1.0 NOTE A5 0.5 dyn=mf art=staccato
+    - @2.5 NOTE D6 0.5 dyn=f art=staccato
+    - @4.0 NOTE C#6 0.5 dyn=f art=staccato
+    - @5.5 NOTE G6 0.5 dyn=f art=staccato
+    - @6.5 NOTE E6 0.5 dyn=f art=accent
+  Piano:
+    - @1.0 CHORD [A2,E3,A3,D4] 3.0 dyn=f
+    - @4.0 CHORD [A2,E3,G3,C#4] 3.0 dyn=f
+  Bells:
+    - @1.0 NOTE A5 1.5 dyn=mp
+    - @2.5 NOTE D6 1.5 dyn=mf
+    - @4.0 NOTE C#6 1.5 dyn=f
+    - @5.5 NOTE E6 1.5 dyn=f
+  Fiddle:
+    - @1.0 NOTE A4 0.5 dyn=f art=accent
+    - @1.5 NOTE B4 0.5 dyn=mf
+    - @2.0 NOTE D5 0.5 dyn=f
+    - @2.5 NOTE E5 0.5 dyn=f
+    - @3.0 NOTE F#5 0.5 dyn=f
+    - @3.5 NOTE E5 0.5 dyn=f
+    - @4.0 NOTE C#5 0.5 dyn=f
+    - @4.5 NOTE E5 0.5 dyn=f
+    - @5.0 NOTE G5 0.5 dyn=f
+    - @5.5 NOTE A5 0.5 dyn=f
+    - @6.0 NOTE G5 0.5 dyn=f
+    - @6.5 NOTE E5 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [A3,D4,E4,A4] 3.0 dyn=f
+    - @4.0 CHORD [A3,C#4,E4,G4] 3.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [A2,E3,A3,D4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [E3,A3,D4] 0.5 dyn=mf
+    - @4.0 CHORD [A2,E3,G3,C#4] 0.75 dyn=f
+    - @5.5 CHORD [E3,G3,C#4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE A1 1.5 dyn=f
+    - @2.5 NOTE E2 1.5 dyn=mf
+    - @4.0 NOTE G2 1.5 dyn=f
+    - @5.5 NOTE E2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine,crash] dyn=ff
+    - @1.5 DRUM shaker dyn=mp
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mp
+    - @4.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @4.5 DRUM shaker dyn=mp
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM tom_low dyn=f
+    - @6.0 DRUM tom_mid dyn=f
+    - @6.5 DRUM [tom_high,crash] dyn=ff
+
+BAR 37:
+  KEY: D_major
+  HARMONY: "D"
+  Flute:
+    - @1.0 MARK "VI. The Sunlit Chase"
+    - @1.0 NOTE D6 1.5 dyn=f art=accent
+    - @2.5 NOTE A5 1.5 dyn=mf
+    - @4.0 NOTE B5 1.0 dyn=f
+    - @5.0 NOTE A5 0.5 dyn=mf
+    - @5.5 NOTE F#5 1.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE D5 0.5 dyn=f art=staccato
+    - @2.5 NOTE A5 0.5 dyn=mf art=staccato
+    - @4.0 NOTE F#5 0.5 dyn=f art=staccato
+    - @5.5 NOTE A5 0.5 dyn=mf art=staccato
+  Piano:
+    - @1.0 CHORD [D2,A2,D3,F#3] 3.0 dyn=f
+    - @4.0 CHORD [D2,A2,D3,F#3] 3.0 dyn=f
+  Fiddle:
+    - @1.0 NOTE D5 0.5 dyn=f art=accent
+    - @1.5 NOTE F#5 0.5 dyn=f
+    - @2.0 NOTE A5 0.5 dyn=f
+    - @2.5 NOTE B5 0.5 dyn=ff
+    - @3.0 NOTE A5 0.5 dyn=f
+    - @3.5 NOTE F#5 0.5 dyn=f
+    - @4.0 NOTE E5 0.5 dyn=f
+    - @4.5 NOTE F#5 0.5 dyn=f
+    - @5.0 NOTE A5 0.5 dyn=f
+    - @5.5 NOTE F#5 0.5 dyn=f
+    - @6.0 NOTE E5 0.5 dyn=f
+    - @6.5 NOTE D5 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [D3,A3,D4,F#4] 6.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [A3,D4,F#4] 0.5 dyn=mf
+    - @4.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [A3,D4,F#4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE D2 1.5 dyn=f
+    - @2.5 NOTE A2 1.5 dyn=mf
+    - @4.0 NOTE D3 1.5 dyn=f
+    - @5.5 NOTE A2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine,crash] dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 38:
+  HARMONY: "Cadd9"
+  Flute:
+    - @1.0 NOTE G5 1.0 dyn=f
+    - @2.0 NOTE E5 0.5 dyn=mf
+    - @2.5 NOTE D5 1.5 dyn=f
+    - @4.0 NOTE E5 1.0 dyn=f
+    - @5.0 NOTE G5 0.5 dyn=f
+    - @5.5 NOTE A5 1.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE C5 0.5 dyn=f art=staccato
+    - @2.5 NOTE G5 0.5 dyn=mf art=staccato
+    - @4.0 NOTE E5 0.5 dyn=f art=staccato
+    - @5.5 NOTE D5 0.5 dyn=mf art=staccato
+  Piano:
+    - @1.0 CHORD [C2,G2,C3,D3,E3] 3.0 dyn=f
+    - @4.0 CHORD [C2,G2,C3,D3,E3] 3.0 dyn=f
+  Fiddle:
+    - @1.0 NOTE C5 0.5 dyn=f art=accent
+    - @1.5 NOTE E5 0.5 dyn=f
+    - @2.0 NOTE G5 0.5 dyn=f
+    - @2.5 NOTE A5 0.5 dyn=ff
+    - @3.0 NOTE G5 0.5 dyn=f
+    - @3.5 NOTE E5 0.5 dyn=f
+    - @4.0 NOTE D5 0.5 dyn=f
+    - @4.5 NOTE E5 0.5 dyn=f
+    - @5.0 NOTE G5 0.5 dyn=f
+    - @5.5 NOTE E5 0.5 dyn=f
+    - @6.0 NOTE D5 0.5 dyn=mf
+    - @6.5 NOTE C5 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [C3,G3,D4,E4] 6.0 dyn=mf
+  Guitar:
+    - @1.0 CHORD [C3,G3,C4,E4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [G3,C4,D4,E4] 0.5 dyn=mf
+    - @4.0 CHORD [C3,G3,D4,E4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [G3,C4,D4,E4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE C2 1.5 dyn=f
+    - @2.5 NOTE G2 1.5 dyn=mf
+    - @4.0 NOTE C3 1.5 dyn=f
+    - @5.5 NOTE G2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=f
+    - @1.5 DRUM shaker dyn=mf
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 39:
+  HARMONY: "G"
+  Flute:
+    - @1.0 NOTE B5 1.0 dyn=f
+    - @2.0 NOTE D6 0.5 dyn=ff
+    - @2.5 NOTE G6 1.5 dyn=ff
+    - @4.0 NOTE D6 1.0 dyn=f
+    - @5.0 NOTE B5 0.5 dyn=f
+    - @5.5 NOTE A5 1.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE G5 0.5 dyn=f art=staccato
+    - @2.5 NOTE D6 0.5 dyn=f art=staccato
+    - @4.0 NOTE B5 0.5 dyn=f art=staccato
+    - @5.5 NOTE G5 0.5 dyn=mf art=staccato
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 3.0 dyn=f
+    - @4.0 CHORD [G2,D3,G3,B3] 3.0 dyn=f
+  Fiddle:
+    - @1.0 NOTE G4 0.5 dyn=f art=accent
+    - @1.5 NOTE B4 0.5 dyn=f
+    - @2.0 NOTE D5 0.5 dyn=f
+    - @2.5 NOTE G5 0.5 dyn=ff
+    - @3.0 NOTE F#5 0.5 dyn=f
+    - @3.5 NOTE E5 0.5 dyn=f
+    - @4.0 NOTE D5 0.5 dyn=f
+    - @4.5 NOTE B4 0.5 dyn=f
+    - @5.0 NOTE G4 0.5 dyn=f
+    - @5.5 NOTE A4 0.5 dyn=f
+    - @6.0 NOTE B4 0.5 dyn=f
+    - @6.5 NOTE D5 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [G2,D3,G3,B3] 6.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.5 dyn=mf
+    - @4.0 CHORD [G3,B3,D4,G4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [D4,G4,B4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE G1 1.5 dyn=f
+    - @2.5 NOTE D2 1.5 dyn=mf
+    - @4.0 NOTE B2 1.5 dyn=f
+    - @5.5 NOTE D3 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 40:
+  HARMONY: "D"
+  Flute:
+    - @1.0 NOTE A5 0.5 dyn=f
+    - @1.5 NOTE F#5 0.5 dyn=f
+    - @2.0 NOTE D5 0.5 dyn=mf
+    - @2.5 NOTE F#5 1.5 dyn=f
+    - @4.0 NOTE A5 1.0 dyn=f
+    - @5.0 NOTE D6 0.5 dyn=ff
+    - @5.5 NOTE F#6 1.5 dyn=ff
+  Xylophone:
+    - @1.0 NOTE D5 0.5 dyn=f art=staccato
+    - @2.5 NOTE F#5 0.5 dyn=f art=staccato
+    - @4.0 NOTE A5 0.5 dyn=f art=staccato
+    - @5.5 NOTE D6 0.5 dyn=ff art=accent
+  Piano:
+    - @1.0 CHORD [D2,A2,D3,F#3] 3.0 dyn=f
+    - @4.0 CHORD [D2,A2,D3,F#3] 3.0 dyn=f
+  Bells:
+    - @4.0 NOTE D6 1.5 dyn=mf
+    - @5.5 NOTE A6 1.5 dyn=f
+  Fiddle:
+    - @1.0 NOTE A4 0.5 dyn=f art=accent
+    - @1.5 NOTE D5 0.5 dyn=f
+    - @2.0 NOTE F#5 0.5 dyn=f
+    - @2.5 NOTE A5 0.5 dyn=ff
+    - @3.0 NOTE F#5 0.5 dyn=f
+    - @3.5 NOTE E5 0.5 dyn=f
+    - @4.0 NOTE D5 0.5 dyn=f
+    - @4.5 NOTE E5 0.5 dyn=f
+    - @5.0 NOTE F#5 0.5 dyn=f
+    - @5.5 NOTE A5 0.5 dyn=ff
+    - @6.0 NOTE B5 0.5 dyn=ff
+    - @6.5 NOTE A5 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [D3,A3,D4,F#4] 6.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [A3,D4,F#4] 0.5 dyn=mf
+    - @4.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [A3,D4,F#4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE D2 1.5 dyn=f
+    - @2.5 NOTE A2 1.5 dyn=mf
+    - @4.0 NOTE F#2 1.5 dyn=f
+    - @5.5 NOTE A2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM tom_low dyn=f
+    - @6.0 DRUM tom_mid dyn=f
+    - @6.5 DRUM [tom_high,crash] dyn=ff
+
+BAR 41:
+  HARMONY: "Bm"
+  Flute:
+    - @1.0 NOTE B5 1.0 dyn=f
+    - @2.0 NOTE F#5 0.5 dyn=mf
+    - @2.5 NOTE D6 1.5 dyn=f
+    - @4.0 NOTE C#6 1.0 dyn=f
+    - @5.0 NOTE B5 0.5 dyn=mf
+    - @5.5 NOTE A5 1.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE B4 0.5 dyn=f art=staccato
+    - @2.5 NOTE F#5 0.5 dyn=f art=staccato
+    - @4.0 NOTE D5 0.5 dyn=f art=staccato
+    - @5.5 NOTE A5 0.5 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [B2,F#3,B3,D4] 3.0 dyn=f
+    - @4.0 CHORD [B2,F#3,A3,D4] 3.0 dyn=f
+  Fiddle:
+    - @1.0 NOTE B4 0.5 dyn=f art=accent
+    - @1.5 NOTE D5 0.5 dyn=f
+    - @2.0 NOTE F#5 0.5 dyn=f
+    - @2.5 NOTE B5 0.5 dyn=ff
+    - @3.0 NOTE A5 0.5 dyn=f
+    - @3.5 NOTE F#5 0.5 dyn=f
+    - @4.0 NOTE E5 0.5 dyn=f
+    - @4.5 NOTE F#5 0.5 dyn=f
+    - @5.0 NOTE A5 0.5 dyn=f
+    - @5.5 NOTE F#5 0.5 dyn=f
+    - @6.0 NOTE D5 0.5 dyn=f
+    - @6.5 NOTE B4 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [B2,F#3,B3,D4] 6.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [B2,F#3,B3,D4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [F#3,B3,D4] 0.5 dyn=mf
+    - @4.0 CHORD [B2,F#3,A3,D4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [F#3,A3,D4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE B1 1.5 dyn=f
+    - @2.5 NOTE F#2 1.5 dyn=mf
+    - @4.0 NOTE A2 1.5 dyn=f
+    - @5.5 NOTE F#2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 42:
+  HARMONY: "G"
+  Flute:
+    - @1.0 NOTE G5 0.5 dyn=f
+    - @1.5 NOTE B5 0.5 dyn=f
+    - @2.0 NOTE D6 0.5 dyn=ff
+    - @2.5 NOTE E6 1.5 dyn=ff
+    - @4.0 NOTE D6 1.0 dyn=f
+    - @5.0 NOTE B5 0.5 dyn=f
+    - @5.5 NOTE G5 1.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE G5 0.5 dyn=f art=staccato
+    - @2.5 NOTE B5 0.5 dyn=f art=staccato
+    - @4.0 NOTE D6 0.5 dyn=f art=staccato
+    - @5.5 NOTE G6 0.5 dyn=ff art=accent
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 3.0 dyn=f
+    - @4.0 CHORD [G2,D3,G3,B3] 3.0 dyn=f
+  Fiddle:
+    - @1.0 NOTE G4 0.5 dyn=f art=accent
+    - @1.5 NOTE B4 0.5 dyn=f
+    - @2.0 NOTE D5 0.5 dyn=f
+    - @2.5 NOTE G5 0.5 dyn=ff
+    - @3.0 NOTE F#5 0.5 dyn=f
+    - @3.5 NOTE E5 0.5 dyn=f
+    - @4.0 NOTE D5 0.5 dyn=f
+    - @4.5 NOTE E5 0.5 dyn=f
+    - @5.0 NOTE G5 0.5 dyn=f
+    - @5.5 NOTE B5 0.5 dyn=ff
+    - @6.0 NOTE A5 0.5 dyn=f
+    - @6.5 NOTE G5 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [G2,D3,G3,B3] 6.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.5 dyn=mf
+    - @4.0 CHORD [G3,B3,D4,G4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [D4,G4,B4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE G1 1.5 dyn=f
+    - @2.5 NOTE D2 1.5 dyn=mf
+    - @4.0 NOTE B2 1.5 dyn=f
+    - @5.5 NOTE D3 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 43:
+  HARMONY: "D/A"
+  Flute:
+    - @1.0 NOTE A5 0.5 dyn=f
+    - @1.5 NOTE D6 0.5 dyn=f
+    - @2.0 NOTE F#6 0.5 dyn=ff
+    - @2.5 NOTE E6 1.0 dyn=f
+    - @3.5 NOTE D6 0.5 dyn=f
+    - @4.0 NOTE A5 0.5 dyn=f
+    - @4.5 NOTE B5 0.5 dyn=f
+    - @5.0 NOTE A5 0.5 dyn=f
+    - @5.5 NOTE F#5 1.0 dyn=f
+    - @6.5 NOTE A5 0.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE A5 0.5 dyn=f art=staccato
+    - @2.5 NOTE F#6 0.5 dyn=ff art=accent
+    - @4.0 NOTE D6 0.5 dyn=f art=staccato
+    - @5.5 NOTE A5 0.5 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [A2,D3,F#3,A3] 3.0 dyn=f
+    - @4.0 CHORD [A2,D3,F#3,A3] 3.0 dyn=f
+  Fiddle:
+    - @1.0 NOTE A4 0.5 dyn=f art=accent
+    - @1.5 NOTE D5 0.5 dyn=f
+    - @2.0 NOTE F#5 0.5 dyn=f
+    - @2.5 NOTE A5 0.5 dyn=ff
+    - @3.0 NOTE B5 0.5 dyn=ff
+    - @3.5 NOTE A5 0.5 dyn=f
+    - @4.0 NOTE F#5 0.5 dyn=f
+    - @4.5 NOTE E5 0.5 dyn=f
+    - @5.0 NOTE D5 0.5 dyn=f
+    - @5.5 NOTE F#5 0.5 dyn=f
+    - @6.0 NOTE A5 0.5 dyn=f
+    - @6.5 NOTE B5 0.5 dyn=ff
+  Strings:
+    - @1.0 CHORD [A3,D4,F#4,A4] 6.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [A2,D3,A3,F#4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [D3,A3,D4,F#4] 0.5 dyn=mf
+    - @4.0 CHORD [A2,D3,A3,F#4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [D3,A3,D4,F#4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE A1 1.5 dyn=f
+    - @2.5 NOTE D2 1.5 dyn=mf
+    - @4.0 NOTE F#2 1.5 dyn=f
+    - @5.5 NOTE A2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 44:
+  HARMONY @1.0: "Asus4"
+  HARMONY @4.0: "A"
+  Flute:
+    - @1.0 NOTE A5 0.5 dyn=f art=accent
+    - @1.5 NOTE B5 0.5 dyn=f
+    - @2.0 NOTE D6 0.5 dyn=f
+    - @2.5 NOTE E6 0.5 dyn=ff
+    - @3.0 NOTE F#6 0.5 dyn=ff
+    - @3.5 NOTE E6 0.5 dyn=f
+    - @4.0 NOTE C#6 0.5 dyn=f
+    - @4.5 NOTE E6 0.5 dyn=ff
+    - @5.0 NOTE A6 0.5 dyn=ff
+    - @5.5 NOTE G6 0.5 dyn=ff
+    - @6.0 NOTE E6 0.5 dyn=f
+    - @6.5 NOTE C#6 0.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE A5 0.5 dyn=f art=staccato
+    - @2.5 NOTE D6 0.5 dyn=f art=staccato
+    - @4.0 NOTE C#6 0.5 dyn=f art=staccato
+    - @5.5 NOTE E6 0.5 dyn=ff art=accent
+  Piano:
+    - @1.0 CHORD [A2,E3,A3,D4] 3.0 dyn=f
+    - @4.0 CHORD [A2,E3,G3,C#4] 3.0 dyn=ff
+  Bells:
+    - @1.0 NOTE A5 1.5 dyn=mf
+    - @2.5 NOTE D6 1.5 dyn=f
+    - @4.0 NOTE C#6 1.5 dyn=f
+    - @5.5 NOTE E6 1.5 dyn=ff
+  Fiddle:
+    - @1.0 NOTE D5 0.5 dyn=f art=accent
+    - @1.5 NOTE E5 0.5 dyn=f
+    - @2.0 NOTE F#5 0.5 dyn=f
+    - @2.5 NOTE A5 0.5 dyn=ff
+    - @3.0 NOTE B5 0.5 dyn=ff
+    - @3.5 NOTE A5 0.5 dyn=f
+    - @4.0 NOTE G5 0.5 dyn=f
+    - @4.5 NOTE E5 0.5 dyn=f
+    - @5.0 NOTE C#5 0.5 dyn=f
+    - @5.5 NOTE E5 0.5 dyn=f
+    - @6.0 NOTE A5 0.5 dyn=ff
+    - @6.5 NOTE C#6 0.5 dyn=ff
+  Strings:
+    - @1.0 CHORD [A3,D4,E4,A4] 3.0 dyn=f
+    - @4.0 CHORD [A3,C#4,E4,G4] 3.0 dyn=ff
+  Guitar:
+    - @1.0 CHORD [A2,E3,A3,D4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [E3,A3,D4] 0.5 dyn=mf
+    - @4.0 CHORD [A2,E3,G3,C#4] 0.75 dyn=ff art=accent
+    - @5.5 CHORD [E3,G3,C#4] 0.5 dyn=f
+  Bass:
+    - @1.0 NOTE A1 1.5 dyn=f
+    - @2.5 NOTE E2 1.5 dyn=mf
+    - @4.0 NOTE G2 1.5 dyn=f
+    - @5.5 NOTE E2 1.5 dyn=f
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine,crash] dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.0 DRUM shaker dyn=mp
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM [bodhran_low,tambourine] dyn=ff
+    - @4.5 DRUM shaker dyn=mf
+    - @5.0 DRUM shaker dyn=mp
+    - @5.5 DRUM tom_low dyn=f
+    - @6.0 DRUM tom_mid dyn=ff
+    - @6.5 DRUM [tom_high,crash] dyn=ff
+
+BAR 45:
+  HARMONY: "D"
+  Flute:
+    - @1.0 MARK "VII. All Roads Become One"
+    - @1.0 NOTE F#5 0.5 dyn=f art=accent
+    - @1.5 NOTE A5 0.5 dyn=f
+    - @2.0 NOTE B5 0.5 dyn=f
+    - @2.5 NOTE A5 1.0 dyn=f
+    - @3.5 NOTE G5 0.25 dyn=mf
+    - @3.75 NOTE F#5 0.25 dyn=f
+    - @4.0 NOTE E5 0.5 dyn=f
+    - @4.5 NOTE D5 0.5 dyn=f
+    - @5.0 NOTE E5 0.5 dyn=f
+    - @5.5 NOTE F#5 1.0 dyn=f
+    - @6.5 NOTE A5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE D3 1.5 dyn=mf
+    - @2.5 NOTE F#4 1.5 dyn=mf
+    - @4.0 NOTE A4 1.5 dyn=mf
+    - @5.5 NOTE D5 1.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE D5 0.5 dyn=f art=staccato
+    - @2.5 NOTE F#5 0.5 dyn=mf art=staccato
+    - @4.0 NOTE A5 0.5 dyn=f art=staccato
+    - @5.5 NOTE D6 0.5 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [D2,A2,D3,F#3] 3.0 dyn=f
+    - @4.0 CHORD [D2,A2,D3,F#3] 3.0 dyn=f
+  Fiddle:
+    - @1.0 NOTE D5 0.5 dyn=f
+    - @1.5 NOTE F#5 0.5 dyn=f
+    - @2.0 NOTE A5 1.0 dyn=f
+    - @3.0 NOTE F#5 0.5 dyn=mf
+    - @3.5 NOTE E5 0.5 dyn=mf
+    - @4.0 NOTE D5 1.0 dyn=f
+    - @5.0 NOTE A4 0.5 dyn=mf
+    - @5.5 NOTE D5 1.5 dyn=f
+  Strings:
+    - @1.0 CHORD [D3,A3,D4,F#4] 6.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [A3,D4,F#4] 0.5 dyn=mf
+    - @4.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [A3,D4,F#4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE D2 1.5 dyn=f
+    - @2.5 NOTE A2 1.5 dyn=mf
+    - @4.0 NOTE D3 1.5 dyn=f
+    - @5.5 NOTE A2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine,crash] dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 46:
+  HARMONY: "G"
+  Flute:
+    - @1.0 NOTE B5 0.5 dyn=f
+    - @1.5 NOTE A5 0.5 dyn=f
+    - @2.0 NOTE G5 0.5 dyn=f
+    - @2.5 NOTE D5 1.0 dyn=mf
+    - @3.5 NOTE G5 0.5 dyn=f
+    - @4.0 NOTE A5 0.5 dyn=f
+    - @4.5 NOTE B5 0.5 dyn=f
+    - @5.0 NOTE D6 0.5 dyn=ff
+    - @5.5 NOTE B5 1.0 dyn=f
+    - @6.5 NOTE G5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE G3 1.5 dyn=mf
+    - @2.5 NOTE B4 1.5 dyn=mf
+    - @4.0 NOTE D5 1.5 dyn=mf
+    - @5.5 NOTE G5 1.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE G5 0.5 dyn=f art=staccato
+    - @2.5 NOTE B5 0.5 dyn=mf art=staccato
+    - @4.0 NOTE D6 0.5 dyn=f art=staccato
+    - @5.5 NOTE G6 0.5 dyn=ff art=accent
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 3.0 dyn=f
+    - @4.0 CHORD [G2,D3,G3,B3] 3.0 dyn=f
+  Fiddle:
+    - @1.0 NOTE G4 0.5 dyn=f
+    - @1.5 NOTE B4 0.5 dyn=f
+    - @2.0 NOTE D5 1.0 dyn=f
+    - @3.0 NOTE B4 0.5 dyn=mf
+    - @3.5 NOTE A4 0.5 dyn=mf
+    - @4.0 NOTE G4 1.0 dyn=f
+    - @5.0 NOTE D5 0.5 dyn=mf
+    - @5.5 NOTE G5 1.5 dyn=f
+  Strings:
+    - @1.0 CHORD [G2,D3,G3,B3] 6.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.5 dyn=mf
+    - @4.0 CHORD [G3,B3,D4,G4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [D4,G4,B4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE G1 1.5 dyn=f
+    - @2.5 NOTE D2 1.5 dyn=mf
+    - @4.0 NOTE G2 1.5 dyn=f
+    - @5.5 NOTE B2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 47:
+  HARMONY: "Bm7"
+  Flute:
+    - @1.0 NOTE F#5 0.5 dyn=f
+    - @1.5 NOTE B5 0.5 dyn=f
+    - @2.0 NOTE D6 0.5 dyn=ff
+    - @2.5 NOTE C#6 0.5 dyn=f
+    - @3.0 NOTE B5 0.5 dyn=f
+    - @3.5 NOTE A5 0.5 dyn=f
+    - @4.0 NOTE F#5 0.5 dyn=f
+    - @4.5 NOTE E5 0.5 dyn=mf
+    - @5.0 NOTE D5 0.5 dyn=mf
+    - @5.5 NOTE E5 0.5 dyn=f
+    - @6.0 NOTE F#5 0.5 dyn=f
+    - @6.5 NOTE A5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE B2 1.5 dyn=mf
+    - @2.5 NOTE D4 1.5 dyn=mf
+    - @4.0 NOTE F#4 1.5 dyn=mf
+    - @5.5 NOTE A4 1.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE B4 0.5 dyn=f art=staccato
+    - @2.5 NOTE D5 0.5 dyn=mf art=staccato
+    - @4.0 NOTE F#5 0.5 dyn=f art=staccato
+    - @5.5 NOTE A5 0.5 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [B2,F#3,B3,D4] 3.0 dyn=f
+    - @4.0 CHORD [B2,F#3,A3,D4] 3.0 dyn=f
+  Fiddle:
+    - @1.0 NOTE B4 0.5 dyn=f
+    - @1.5 NOTE D5 0.5 dyn=f
+    - @2.0 NOTE F#5 1.0 dyn=f
+    - @3.0 NOTE E5 0.5 dyn=mf
+    - @3.5 NOTE D5 0.5 dyn=mf
+    - @4.0 NOTE C#5 1.0 dyn=f
+    - @5.0 NOTE D5 0.5 dyn=mf
+    - @5.5 NOTE F#5 1.5 dyn=f
+  Strings:
+    - @1.0 CHORD [B2,F#3,A3,D4] 6.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [B2,F#3,B3,D4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [F#3,B3,D4] 0.5 dyn=mf
+    - @4.0 CHORD [B2,F#3,A3,D4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [F#3,A3,D4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE B1 1.5 dyn=f
+    - @2.5 NOTE F#2 1.5 dyn=mf
+    - @4.0 NOTE A2 1.5 dyn=f
+    - @5.5 NOTE F#2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 48:
+  HARMONY @1.0: "Asus4"
+  HARMONY @4.0: "A"
+  Flute:
+    - @1.0 NOTE A5 0.5 dyn=f
+    - @1.5 NOTE E6 0.5 dyn=ff
+    - @2.0 NOTE C#6 0.5 dyn=f
+    - @2.5 NOTE A5 1.0 dyn=f
+    - @3.5 NOTE E5 0.5 dyn=mf
+    - @4.0 NOTE F#5 0.5 dyn=f
+    - @4.5 NOTE E5 0.5 dyn=f
+    - @5.0 NOTE C#5 0.5 dyn=mf
+    - @5.5 NOTE B4 0.5 dyn=mf
+    - @6.0 NOTE C#5 0.5 dyn=f
+    - @6.5 NOTE E5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE A2 1.5 dyn=mf
+    - @2.5 NOTE D4 1.5 dyn=mf
+    - @4.0 NOTE C#4 1.5 dyn=mf
+    - @5.5 NOTE E4 1.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE A5 0.5 dyn=f art=staccato
+    - @2.5 NOTE D6 0.5 dyn=f art=staccato
+    - @4.0 NOTE C#6 0.5 dyn=f art=staccato
+    - @5.5 NOTE E6 0.5 dyn=ff art=accent
+  Piano:
+    - @1.0 CHORD [A2,E3,A3,D4] 3.0 dyn=f
+    - @4.0 CHORD [A2,E3,G3,C#4] 3.0 dyn=f
+  Bells:
+    - @1.0 NOTE A5 1.5 dyn=mf
+    - @2.5 NOTE D6 1.5 dyn=f
+    - @4.0 NOTE C#6 1.5 dyn=f
+    - @5.5 NOTE E6 1.5 dyn=ff
+  Fiddle:
+    - @1.0 NOTE A4 0.5 dyn=f
+    - @1.5 NOTE D5 0.5 dyn=f
+    - @2.0 NOTE E5 1.0 dyn=f
+    - @3.0 NOTE D5 0.5 dyn=mf
+    - @3.5 NOTE B4 0.5 dyn=mf
+    - @4.0 NOTE C#5 1.0 dyn=f
+    - @5.0 NOTE E5 0.5 dyn=f
+    - @5.5 NOTE A5 1.5 dyn=ff
+  Strings:
+    - @1.0 CHORD [A3,D4,E4,A4] 3.0 dyn=f
+    - @4.0 CHORD [A3,C#4,E4,G4] 3.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [A2,E3,A3,D4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [E3,A3,D4] 0.5 dyn=mf
+    - @4.0 CHORD [A2,E3,G3,C#4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [E3,G3,C#4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE A1 1.5 dyn=f
+    - @2.5 NOTE E2 1.5 dyn=mf
+    - @4.0 NOTE G2 1.5 dyn=f
+    - @5.5 NOTE E2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine,crash] dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.5 DRUM tom_low dyn=f
+    - @6.0 DRUM tom_mid dyn=f
+    - @6.5 DRUM [tom_high,crash] dyn=ff
+
+BAR 49:
+  HARMONY: "D/F#"
+  Flute:
+    - @1.0 NOTE F#5 0.5 dyn=f art=accent
+    - @1.5 NOTE A5 0.5 dyn=f
+    - @2.0 NOTE D6 0.5 dyn=ff
+    - @2.5 NOTE C#6 0.5 dyn=f
+    - @3.0 NOTE B5 0.5 dyn=f
+    - @3.5 NOTE A5 0.5 dyn=f
+    - @4.0 NOTE F#5 0.5 dyn=f
+    - @4.5 NOTE A5 0.5 dyn=f
+    - @5.0 NOTE B5 0.5 dyn=f
+    - @5.5 NOTE A5 1.0 dyn=f
+    - @6.5 NOTE F#5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE F#3 1.5 dyn=mf
+    - @2.5 NOTE D4 1.5 dyn=mf
+    - @4.0 NOTE A4 1.5 dyn=mf
+    - @5.5 NOTE D5 1.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE F#5 0.5 dyn=f art=staccato
+    - @2.5 NOTE D6 0.5 dyn=f art=staccato
+    - @4.0 NOTE A5 0.5 dyn=f art=staccato
+    - @5.5 NOTE F#6 0.5 dyn=ff art=accent
+  Piano:
+    - @1.0 CHORD [F#2,A2,D3,F#3] 3.0 dyn=f
+    - @4.0 CHORD [F#2,A2,D3,F#3] 3.0 dyn=f
+  Fiddle:
+    - @1.0 NOTE D5 0.5 dyn=f
+    - @1.5 NOTE F#5 0.5 dyn=f
+    - @2.0 NOTE A5 1.0 dyn=f
+    - @3.0 NOTE B5 0.5 dyn=f
+    - @3.5 NOTE A5 0.5 dyn=f
+    - @4.0 NOTE F#5 1.0 dyn=f
+    - @5.0 NOTE E5 0.5 dyn=mf
+    - @5.5 NOTE D5 1.5 dyn=f
+  Strings:
+    - @1.0 CHORD [F#3,A3,D4,F#4] 6.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [A3,D4,F#4] 0.5 dyn=mf
+    - @4.0 CHORD [D3,A3,D4,F#4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [A3,D4,F#4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE F#2 1.5 dyn=f
+    - @2.5 NOTE A2 1.5 dyn=mf
+    - @4.0 NOTE D3 1.5 dyn=f
+    - @5.5 NOTE A2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 50:
+  HARMONY: "G"
+  Flute:
+    - @1.0 NOTE G5 0.5 dyn=f
+    - @1.5 NOTE B5 0.5 dyn=f
+    - @2.0 NOTE D6 0.5 dyn=ff
+    - @2.5 NOTE B5 1.0 dyn=f
+    - @3.5 NOTE G5 0.5 dyn=f
+    - @4.0 NOTE A5 0.5 dyn=f
+    - @4.5 NOTE G5 0.5 dyn=f
+    - @5.0 NOTE E5 0.5 dyn=mf
+    - @5.5 NOTE D5 1.0 dyn=f
+    - @6.5 NOTE G5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE G3 1.5 dyn=mf
+    - @2.5 NOTE B4 1.5 dyn=mf
+    - @4.0 NOTE D5 1.5 dyn=mf
+    - @5.5 NOTE G5 1.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE G5 0.5 dyn=f art=staccato
+    - @2.5 NOTE B5 0.5 dyn=f art=staccato
+    - @4.0 NOTE D6 0.5 dyn=f art=staccato
+    - @5.5 NOTE G6 0.5 dyn=ff art=accent
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 3.0 dyn=f
+    - @4.0 CHORD [G2,D3,G3,B3] 3.0 dyn=f
+  Fiddle:
+    - @1.0 NOTE B4 0.5 dyn=f
+    - @1.5 NOTE D5 0.5 dyn=f
+    - @2.0 NOTE G5 1.0 dyn=f
+    - @3.0 NOTE F#5 0.5 dyn=f
+    - @3.5 NOTE E5 0.5 dyn=mf
+    - @4.0 NOTE D5 1.0 dyn=f
+    - @5.0 NOTE B4 0.5 dyn=mf
+    - @5.5 NOTE G4 1.5 dyn=f
+  Strings:
+    - @1.0 CHORD [G2,D3,G3,B3] 6.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.5 dyn=mf
+    - @4.0 CHORD [G3,B3,D4,G4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [D4,G4,B4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE G1 1.5 dyn=f
+    - @2.5 NOTE D2 1.5 dyn=mf
+    - @4.0 NOTE B2 1.5 dyn=f
+    - @5.5 NOTE D3 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 51:
+  HARMONY: "Em7"
+  Flute:
+    - @1.0 NOTE E5 0.5 dyn=f
+    - @1.5 NOTE G5 0.5 dyn=f
+    - @2.0 NOTE B5 0.5 dyn=f
+    - @2.5 NOTE D6 0.5 dyn=ff
+    - @3.0 NOTE B5 0.5 dyn=f
+    - @3.5 NOTE G5 0.5 dyn=f
+    - @4.0 NOTE F#5 0.5 dyn=f
+    - @4.5 NOTE E5 0.5 dyn=f
+    - @5.0 NOTE D5 0.5 dyn=mf
+    - @5.5 NOTE E5 0.5 dyn=f
+    - @6.0 NOTE F#5 0.5 dyn=f
+    - @6.5 NOTE G5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE E3 1.5 dyn=mf
+    - @2.5 NOTE G4 1.5 dyn=mf
+    - @4.0 NOTE B4 1.5 dyn=mf
+    - @5.5 NOTE D5 1.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE E5 0.5 dyn=f art=staccato
+    - @2.5 NOTE G5 0.5 dyn=f art=staccato
+    - @4.0 NOTE B5 0.5 dyn=f art=staccato
+    - @5.5 NOTE D6 0.5 dyn=ff art=accent
+  Piano:
+    - @1.0 CHORD [E2,B2,D3,G3] 3.0 dyn=f
+    - @4.0 CHORD [E2,B2,D3,G3] 3.0 dyn=f
+  Fiddle:
+    - @1.0 NOTE E4 0.5 dyn=f
+    - @1.5 NOTE G4 0.5 dyn=f
+    - @2.0 NOTE B4 1.0 dyn=f
+    - @3.0 NOTE D5 0.5 dyn=f
+    - @3.5 NOTE E5 0.5 dyn=f
+    - @4.0 NOTE B4 1.0 dyn=f
+    - @5.0 NOTE F#5 0.5 dyn=f
+    - @5.5 NOTE E5 1.5 dyn=f
+  Strings:
+    - @1.0 CHORD [E3,B3,D4,G4] 6.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [E3,B3,D4,G4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [B3,D4,G4] 0.5 dyn=mf
+    - @4.0 CHORD [E3,B3,D4,G4] 0.75 dyn=f art=accent
+    - @5.5 CHORD [B3,D4,G4] 0.5 dyn=mf
+  Bass:
+    - @1.0 NOTE E2 1.5 dyn=f
+    - @2.5 NOTE B2 1.5 dyn=mf
+    - @4.0 NOTE D3 1.5 dyn=f
+    - @5.5 NOTE B2 1.5 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM shaker dyn=mf
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 52:
+  HARMONY @1.0: "Asus4"
+  HARMONY @4.0: "A"
+  Flute:
+    - @1.0 NOTE A5 0.5 dyn=f
+    - @1.5 NOTE D6 0.5 dyn=f
+    - @2.0 NOTE E6 0.5 dyn=ff
+    - @2.5 NOTE D6 0.5 dyn=f
+    - @3.0 NOTE B5 0.5 dyn=f
+    - @3.5 NOTE A5 0.5 dyn=f
+    - @4.0 NOTE C#6 0.5 dyn=f
+    - @4.5 NOTE B5 0.5 dyn=f
+    - @5.0 NOTE A5 0.5 dyn=f
+    - @5.5 NOTE E5 0.5 dyn=mf
+    - @6.0 NOTE F#5 0.5 dyn=f
+    - @6.5 NOTE A5 0.5 dyn=ff
+  Harp:
+    - @1.0 NOTE A2 1.5 dyn=mf
+    - @2.5 NOTE D4 1.5 dyn=f
+    - @4.0 NOTE C#4 1.5 dyn=f
+    - @5.5 NOTE E4 1.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE A5 0.5 dyn=f art=staccato
+    - @2.5 NOTE D6 0.5 dyn=f art=staccato
+    - @4.0 NOTE C#6 0.5 dyn=f art=staccato
+    - @5.5 NOTE E6 0.5 dyn=ff art=accent
+    - @6.5 NOTE A6 0.5 dyn=ff art=accent
+  Piano:
+    - @1.0 CHORD [A2,E3,A3,D4] 3.0 dyn=f
+    - @4.0 CHORD [A2,E3,G3,C#4] 3.0 dyn=ff
+  Bells:
+    - @1.0 NOTE A5 1.5 dyn=f
+    - @2.5 NOTE D6 1.5 dyn=f
+    - @4.0 NOTE C#6 1.5 dyn=f
+    - @5.5 NOTE E6 1.5 dyn=ff
+  Fiddle:
+    - @1.0 NOTE A4 0.5 dyn=f
+    - @1.5 NOTE B4 0.5 dyn=f
+    - @2.0 NOTE D5 1.0 dyn=f
+    - @3.0 NOTE E5 0.5 dyn=f
+    - @3.5 NOTE F#5 0.5 dyn=f
+    - @4.0 NOTE E5 1.0 dyn=f
+    - @5.0 NOTE C#5 0.5 dyn=f
+    - @5.5 NOTE A4 1.5 dyn=ff
+  Strings:
+    - @1.0 CHORD [A3,D4,E4,A4] 3.0 dyn=f
+    - @4.0 CHORD [A3,C#4,E4,G4] 3.0 dyn=ff
+  Guitar:
+    - @1.0 CHORD [A2,E3,A3,D4] 0.75 dyn=f art=accent
+    - @2.5 CHORD [E3,A3,D4] 0.5 dyn=mf
+    - @4.0 CHORD [A2,E3,G3,C#4] 0.75 dyn=ff art=accent
+    - @5.5 CHORD [E3,G3,C#4] 0.5 dyn=f
+  Bass:
+    - @1.0 NOTE A1 1.5 dyn=f
+    - @2.5 NOTE E2 1.5 dyn=mf
+    - @4.0 NOTE G2 1.5 dyn=f
+    - @5.5 NOTE E2 1.5 dyn=f
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine,crash] dyn=ff
+    - @1.5 DRUM shaker dyn=mf
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM [bodhran_low,tambourine] dyn=ff
+    - @4.5 DRUM shaker dyn=mf
+    - @5.5 DRUM tom_low dyn=f
+    - @6.0 DRUM tom_mid dyn=ff
+    - @6.5 DRUM [tom_high,crash] dyn=ff
+
+BAR 53:
+  HARMONY: "D"
+  Flute:
+    - @1.0 MARK "VIII. Beyond the Dawn Gate"
+    - @1.0 NOTE F#5 0.5 dyn=f art=accent
+    - @1.5 NOTE A5 0.5 dyn=f
+    - @2.0 NOTE B5 0.5 dyn=f
+    - @2.5 NOTE A5 1.0 dyn=f art=tenuto
+    - @3.5 NOTE G5 0.25 dyn=mf
+    - @3.75 NOTE F#5 0.25 dyn=f
+    - @4.0 NOTE E5 0.5 dyn=f art=accent
+    - @4.5 NOTE D5 0.5 dyn=f
+    - @5.0 NOTE E5 0.5 dyn=f
+    - @5.5 NOTE F#5 1.0 dyn=f art=tenuto
+    - @6.5 NOTE A5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE D3 0.5 dyn=f
+    - @1.5 NOTE A3 0.5 dyn=mf
+    - @2.0 NOTE D4 0.5 dyn=mf
+    - @2.5 NOTE F#4 0.5 dyn=f
+    - @3.0 NOTE A4 0.5 dyn=f
+    - @3.5 NOTE D5 0.5 dyn=f
+    - @4.0 NOTE D5 0.5 dyn=f
+    - @4.5 NOTE A4 0.5 dyn=f
+    - @5.0 NOTE F#4 0.5 dyn=mf
+    - @5.5 NOTE D4 0.5 dyn=mf
+    - @6.0 NOTE A3 0.5 dyn=mf
+    - @6.5 NOTE D3 0.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE D5 0.25 dyn=f art=staccato
+    - @2.5 NOTE A5 0.25 dyn=f art=staccato
+    - @4.0 NOTE D6 0.25 dyn=f art=staccato
+    - @5.5 NOTE A5 0.25 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [D2,A2,D3,F#3] 0.75 dyn=f art=accent
+    - @2.5 CHORD [A2,D3,F#3] 0.5 dyn=mf
+    - @4.0 CHORD [D2,A2,D3,F#3] 0.75 dyn=f art=accent
+    - @5.5 CHORD [A2,D3,F#3] 0.5 dyn=mf
+  Bells:
+    - @1.0 NOTE D6 1.5 dyn=mp
+    - @5.5 NOTE A6 1.5 dyn=f
+  Fiddle:
+    - @1.0 NOTE D4 0.5 dyn=f art=accent
+    - @1.5 NOTE F#4 0.5 dyn=f
+    - @2.0 NOTE A4 0.5 dyn=f
+    - @2.5 NOTE D5 1.0 dyn=f art=tenuto
+    - @3.5 NOTE A4 0.25 dyn=mf
+    - @3.75 NOTE F#4 0.25 dyn=f
+    - @4.0 NOTE F#4 0.5 dyn=f art=accent
+    - @4.5 NOTE E4 0.5 dyn=f
+    - @5.0 NOTE D4 0.5 dyn=f
+    - @5.5 NOTE A3 1.0 dyn=f art=tenuto
+    - @6.5 NOTE D4 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [D3,A3,D4,F#4] 3.0 dyn=f
+    - @4.0 CHORD [D3,A3,D4,F#4] 3.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [D3,A3,D4,F#4] 0.5 dyn=f art=accent
+    - @2.5 CHORD [A3,D4,F#4] 0.25 dyn=f art=staccato
+    - @4.0 CHORD [D3,A3,D4,F#4] 0.5 dyn=f art=accent
+    - @5.5 CHORD [A3,D4,F#4] 0.25 dyn=f art=staccato
+  Bass:
+    - @1.0 NOTE D2 1.0 dyn=f art=accent
+    - @2.5 NOTE A2 1.0 dyn=mf
+    - @4.0 NOTE D2 1.0 dyn=f art=accent
+    - @5.5 NOTE A2 1.0 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,crash] dyn=ff
+    - @1.5 DRUM bodhran_high dyn=mp
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM [bodhran_low,tambourine] dyn=f
+    - @4.5 DRUM bodhran_high dyn=mp
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 54:
+  HARMONY: "G"
+  Flute:
+    - @1.0 NOTE B5 0.5 dyn=f art=accent
+    - @1.5 NOTE A5 0.5 dyn=f
+    - @2.0 NOTE G5 0.5 dyn=f
+    - @2.5 NOTE D5 1.0 dyn=f art=tenuto
+    - @3.5 NOTE G5 0.5 dyn=f
+    - @4.0 NOTE A5 0.5 dyn=f art=accent
+    - @4.5 NOTE B5 0.5 dyn=f
+    - @5.0 NOTE D6 0.5 dyn=ff
+    - @5.5 NOTE B5 1.0 dyn=f art=tenuto
+    - @6.5 NOTE G5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE G2 0.5 dyn=f
+    - @1.5 NOTE D3 0.5 dyn=mf
+    - @2.0 NOTE G3 0.5 dyn=mf
+    - @2.5 NOTE B3 0.5 dyn=f
+    - @3.0 NOTE D4 0.5 dyn=f
+    - @3.5 NOTE G4 0.5 dyn=f
+    - @4.0 NOTE G4 0.5 dyn=f
+    - @4.5 NOTE D4 0.5 dyn=f
+    - @5.0 NOTE B3 0.5 dyn=mf
+    - @5.5 NOTE G3 0.5 dyn=mf
+    - @6.0 NOTE D3 0.5 dyn=mf
+    - @6.5 NOTE G2 0.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE G5 0.25 dyn=f art=staccato
+    - @2.5 NOTE D6 0.25 dyn=f art=staccato
+    - @4.0 NOTE G6 0.25 dyn=f art=staccato
+    - @5.5 NOTE D6 0.25 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 0.75 dyn=f art=accent
+    - @2.5 CHORD [D3,G3,B3] 0.5 dyn=mf
+    - @4.0 CHORD [G2,D3,G3,B3] 0.75 dyn=f art=accent
+    - @5.5 CHORD [D3,G3,B3] 0.5 dyn=mf
+  Fiddle:
+    - @1.0 NOTE G4 0.5 dyn=f art=accent
+    - @1.5 NOTE B4 0.5 dyn=f
+    - @2.0 NOTE D5 0.5 dyn=f
+    - @2.5 NOTE B4 0.5 dyn=f
+    - @3.0 NOTE A4 0.5 dyn=f
+    - @3.5 NOTE G4 0.5 dyn=f
+    - @4.0 NOTE D4 0.5 dyn=f art=accent
+    - @4.5 NOTE G4 0.5 dyn=f
+    - @5.0 NOTE A4 0.5 dyn=f
+    - @5.5 NOTE G4 1.0 dyn=f art=tenuto
+    - @6.5 NOTE D4 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [G3,B3,D4,G4] 3.0 dyn=f
+    - @4.0 CHORD [G3,B3,D4,G4] 3.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.5 dyn=f art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.25 dyn=f art=staccato
+    - @4.0 CHORD [G3,B3,D4,G4] 0.5 dyn=f art=accent
+    - @5.5 CHORD [D4,G4,B4] 0.25 dyn=f art=staccato
+  Bass:
+    - @1.0 NOTE G2 1.0 dyn=f art=accent
+    - @2.5 NOTE D3 1.0 dyn=mf
+    - @4.0 NOTE G2 1.0 dyn=f art=accent
+    - @5.5 NOTE D3 1.0 dyn=mf
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=ff
+    - @1.5 DRUM bodhran_high dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=f
+    - @4.5 DRUM bodhran_high dyn=mp
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 55:
+  HARMONY @1.0: "Bm7"
+  HARMONY @4.0: "Cadd9"
+  Flute:
+    - @1.0 NOTE F#5 0.5 dyn=f art=accent
+    - @1.5 NOTE B5 0.5 dyn=f
+    - @2.0 NOTE D6 0.5 dyn=ff
+    - @2.5 NOTE C#6 0.5 dyn=f
+    - @3.0 NOTE B5 0.5 dyn=f
+    - @3.5 NOTE A5 0.5 dyn=f
+    - @4.0 NOTE G5 0.5 dyn=f art=accent
+    - @4.5 NOTE F#5 0.5 dyn=f
+    - @5.0 NOTE E5 0.5 dyn=f
+    - @5.5 NOTE D5 0.5 dyn=f
+    - @6.0 NOTE E5 0.5 dyn=f
+    - @6.5 NOTE F#5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE B2 0.5 dyn=f
+    - @1.5 NOTE F#3 0.5 dyn=mf
+    - @2.0 NOTE A3 0.5 dyn=mf
+    - @2.5 NOTE B3 0.5 dyn=f
+    - @3.0 NOTE D4 0.5 dyn=f
+    - @3.5 NOTE F#4 0.5 dyn=f
+    - @4.0 NOTE G4 0.5 dyn=f
+    - @4.5 NOTE E4 0.5 dyn=f
+    - @5.0 NOTE D4 0.5 dyn=mf
+    - @5.5 NOTE C4 0.5 dyn=mf
+    - @6.0 NOTE G3 0.5 dyn=mf
+    - @6.5 NOTE C3 0.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE B5 0.25 dyn=f art=staccato
+    - @2.5 NOTE F#6 0.25 dyn=f art=staccato
+    - @4.0 NOTE C6 0.25 dyn=f art=staccato
+    - @5.5 NOTE G6 0.25 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [B2,F#3,A3,D4] 3.0 dyn=f art=accent
+    - @4.0 CHORD [C2,G2,C3,D3,E3] 3.0 dyn=f art=accent
+  Bells:
+    - @4.0 NOTE C6 1.5 dyn=mp
+    - @5.5 NOTE G6 1.5 dyn=f
+  Fiddle:
+    - @1.0 NOTE D4 0.5 dyn=f art=accent
+    - @1.5 NOTE F#4 0.5 dyn=f
+    - @2.0 NOTE B4 0.5 dyn=f
+    - @2.5 NOTE A4 0.5 dyn=f
+    - @3.0 NOTE G4 0.5 dyn=f
+    - @3.5 NOTE F#4 0.5 dyn=f
+    - @4.0 NOTE E4 0.5 dyn=f art=accent
+    - @4.5 NOTE D4 0.5 dyn=f
+    - @5.0 NOTE C4 0.5 dyn=f
+    - @5.5 NOTE B3 0.5 dyn=f
+    - @6.0 NOTE C4 0.5 dyn=f
+    - @6.5 NOTE D4 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [B2,F#3,A3,D4] 3.0 dyn=f
+    - @4.0 CHORD [C3,G3,D4,E4] 3.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [B2,F#3,A3,D4] 0.5 dyn=f art=accent
+    - @2.5 CHORD [F#3,A3,D4] 0.25 dyn=f art=staccato
+    - @4.0 CHORD [C3,G3,C4,D4,E4] 0.5 dyn=f art=accent
+    - @5.5 CHORD [C4,D4,E4] 0.25 dyn=f art=staccato
+  Bass:
+    - @1.0 NOTE B1 1.0 dyn=f art=accent
+    - @2.5 NOTE F#2 1.0 dyn=mf
+    - @4.0 NOTE C2 1.0 dyn=f art=accent
+    - @5.5 NOTE G2 1.0 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=ff
+    - @1.5 DRUM bodhran_high dyn=mp
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=ff
+    - @4.5 DRUM bodhran_high dyn=mp
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 56:
+  HARMONY @1.0: "G"
+  HARMONY @4.0: "A"
+  Flute:
+    - @1.0 NOTE G5 0.5 dyn=f art=accent
+    - @1.5 NOTE B5 0.5 dyn=f
+    - @2.0 NOTE D6 0.5 dyn=ff
+    - @2.5 NOTE E6 0.5 dyn=f
+    - @3.0 NOTE D6 0.5 dyn=f
+    - @3.5 NOTE B5 0.5 dyn=f
+    - @4.0 NOTE A5 0.5 dyn=f art=accent
+    - @4.5 NOTE C#6 0.5 dyn=f
+    - @5.0 NOTE E6 0.5 dyn=ff
+    - @5.5 NOTE D6 0.5 dyn=f
+    - @6.0 NOTE B5 0.5 dyn=f
+    - @6.5 NOTE A5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE G2 0.5 dyn=f
+    - @1.5 NOTE D3 0.5 dyn=mf
+    - @2.0 NOTE G3 0.5 dyn=mf
+    - @2.5 NOTE B3 0.5 dyn=f
+    - @3.0 NOTE D4 0.5 dyn=f
+    - @3.5 NOTE G4 0.5 dyn=f
+    - @4.0 NOTE A4 0.5 dyn=f
+    - @4.5 NOTE E4 0.5 dyn=f
+    - @5.0 NOTE C#4 0.5 dyn=mf
+    - @5.5 NOTE A3 0.5 dyn=mf
+    - @6.0 NOTE E3 0.5 dyn=mf
+    - @6.5 NOTE A2 0.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE G5 0.25 dyn=f art=staccato
+    - @2.5 NOTE D6 0.25 dyn=f art=staccato
+    - @4.0 NOTE A5 0.25 dyn=f art=staccato
+    - @5.5 NOTE E6 0.25 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 3.0 dyn=f art=accent
+    - @4.0 CHORD [A2,E3,A3,C#4] 3.0 dyn=f art=accent
+  Bells:
+    - @1.0 NOTE G5 1.5 dyn=mp
+    - @4.0 NOTE A5 1.5 dyn=f
+    - @5.5 NOTE E6 1.5 dyn=f
+  Fiddle:
+    - @1.0 NOTE B3 0.5 dyn=f art=accent
+    - @1.5 NOTE D4 0.5 dyn=f
+    - @2.0 NOTE G4 0.5 dyn=f
+    - @2.5 NOTE B4 0.5 dyn=f
+    - @3.0 NOTE A4 0.5 dyn=f
+    - @3.5 NOTE G4 0.5 dyn=f
+    - @4.0 NOTE E4 0.5 dyn=f art=accent
+    - @4.5 NOTE A4 0.5 dyn=f
+    - @5.0 NOTE C#5 0.5 dyn=f
+    - @5.5 NOTE B4 0.5 dyn=f
+    - @6.0 NOTE G4 0.5 dyn=f
+    - @6.5 NOTE E4 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [G3,B3,D4,G4] 3.0 dyn=f
+    - @4.0 CHORD [A3,C#4,E4,A4] 3.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.5 dyn=f art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.25 dyn=f art=staccato
+    - @4.0 CHORD [A2,E3,A3,C#4] 0.5 dyn=f art=accent
+    - @5.5 CHORD [E3,A3,C#4] 0.25 dyn=f art=staccato
+  Bass:
+    - @1.0 NOTE G2 1.0 dyn=f art=accent
+    - @2.5 NOTE D3 1.0 dyn=mf
+    - @4.0 NOTE A1 1.0 dyn=f art=accent
+    - @5.5 NOTE E2 1.0 dyn=mf
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=ff
+    - @1.5 DRUM bodhran_high dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=ff
+    - @4.5 DRUM bodhran_high dyn=mp
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM [shaker,tom_high] dyn=mf
+
+BAR 57:
+  HARMONY @1.0: "D"
+  HARMONY @4.0: "Cadd9"
+  Flute:
+    - @1.0 NOTE D5 0.5 dyn=f art=accent
+    - @1.5 NOTE F#5 0.5 dyn=f
+    - @2.0 NOTE A5 0.5 dyn=f
+    - @2.5 NOTE D6 0.5 dyn=ff
+    - @3.0 NOTE C#6 0.5 dyn=f
+    - @3.5 NOTE A5 0.5 dyn=f
+    - @4.0 NOTE E5 0.5 dyn=f art=accent
+    - @4.5 NOTE G5 0.5 dyn=f
+    - @5.0 NOTE C6 0.5 dyn=ff
+    - @5.5 NOTE D6 0.5 dyn=ff
+    - @6.0 NOTE C6 0.5 dyn=f
+    - @6.5 NOTE A5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE D3 0.5 dyn=f
+    - @1.5 NOTE A3 0.5 dyn=mf
+    - @2.0 NOTE D4 0.5 dyn=mf
+    - @2.5 NOTE F#4 0.5 dyn=f
+    - @3.0 NOTE A4 0.5 dyn=f
+    - @3.5 NOTE D5 0.5 dyn=f
+    - @4.0 NOTE G4 0.5 dyn=f
+    - @4.5 NOTE E4 0.5 dyn=f
+    - @5.0 NOTE D4 0.5 dyn=mf
+    - @5.5 NOTE C4 0.5 dyn=mf
+    - @6.0 NOTE G3 0.5 dyn=mf
+    - @6.5 NOTE C3 0.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE D5 0.25 dyn=f art=staccato
+    - @2.5 NOTE A5 0.25 dyn=f art=staccato
+    - @4.0 NOTE C6 0.25 dyn=f art=staccato
+    - @5.5 NOTE G6 0.25 dyn=ff art=accent
+  Piano:
+    - @1.0 CHORD [D2,A2,D3,F#3] 3.0 dyn=f art=accent
+    - @4.0 CHORD [C2,G2,C3,D3,E3] 3.0 dyn=f art=accent
+  Fiddle:
+    - @1.0 NOTE F#4 0.5 dyn=f art=accent
+    - @1.5 NOTE A4 0.5 dyn=f
+    - @2.0 NOTE D5 0.5 dyn=f
+    - @2.5 NOTE F#5 0.5 dyn=f
+    - @3.0 NOTE E5 0.5 dyn=f
+    - @3.5 NOTE D5 0.5 dyn=f
+    - @4.0 NOTE C5 0.5 dyn=f art=accent
+    - @4.5 NOTE E5 0.5 dyn=f
+    - @5.0 NOTE G5 0.5 dyn=f
+    - @5.5 NOTE A5 0.5 dyn=f
+    - @6.0 NOTE G5 0.5 dyn=f
+    - @6.5 NOTE E5 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [D3,A3,D4,F#4] 3.0 dyn=f
+    - @4.0 CHORD [C3,G3,D4,E4] 3.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [D3,A3,D4,F#4] 0.5 dyn=f art=accent
+    - @2.5 CHORD [A3,D4,F#4] 0.25 dyn=f art=staccato
+    - @4.0 CHORD [C3,G3,C4,D4,E4] 0.5 dyn=f art=accent
+    - @5.5 CHORD [C4,D4,E4] 0.25 dyn=f art=staccato
+  Bass:
+    - @1.0 NOTE D2 1.0 dyn=f art=accent
+    - @2.5 NOTE A2 1.0 dyn=mf
+    - @4.0 NOTE C2 1.0 dyn=f art=accent
+    - @5.5 NOTE G2 1.0 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=ff
+    - @1.5 DRUM bodhran_high dyn=mp
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=ff
+    - @4.5 DRUM bodhran_high dyn=mp
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 58:
+  HARMONY @1.0: "G"
+  HARMONY @4.0: "D/F#"
+  Flute:
+    - @1.0 NOTE G5 0.5 dyn=f art=accent
+    - @1.5 NOTE B5 0.5 dyn=f
+    - @2.0 NOTE D6 0.5 dyn=ff
+    - @2.5 NOTE G6 0.5 dyn=ff
+    - @3.0 NOTE F#6 0.5 dyn=ff
+    - @3.5 NOTE E6 0.5 dyn=f
+    - @4.0 NOTE D6 0.5 dyn=f art=accent
+    - @4.5 NOTE A5 0.5 dyn=f
+    - @5.0 NOTE F#5 0.5 dyn=f
+    - @5.5 NOTE D5 0.5 dyn=f
+    - @6.0 NOTE F#5 0.5 dyn=f
+    - @6.5 NOTE A5 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE G2 0.5 dyn=f
+    - @1.5 NOTE D3 0.5 dyn=mf
+    - @2.0 NOTE G3 0.5 dyn=mf
+    - @2.5 NOTE B3 0.5 dyn=f
+    - @3.0 NOTE D4 0.5 dyn=f
+    - @3.5 NOTE G4 0.5 dyn=f
+    - @4.0 NOTE F#4 0.5 dyn=f
+    - @4.5 NOTE D4 0.5 dyn=f
+    - @5.0 NOTE A3 0.5 dyn=mf
+    - @5.5 NOTE F#3 0.5 dyn=mf
+    - @6.0 NOTE D3 0.5 dyn=mf
+    - @6.5 NOTE F#2 0.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE G5 0.25 dyn=f art=staccato
+    - @2.5 NOTE D6 0.25 dyn=f art=staccato
+    - @4.0 NOTE D6 0.25 dyn=f art=staccato
+    - @5.5 NOTE A5 0.25 dyn=f art=staccato
+  Piano:
+    - @1.0 CHORD [G2,D3,G3,B3] 3.0 dyn=f art=accent
+    - @4.0 CHORD [F#2,A2,D3,F#3] 3.0 dyn=f art=accent
+  Bells:
+    - @1.0 NOTE G5 1.5 dyn=mp
+    - @4.0 NOTE D6 1.5 dyn=f
+  Fiddle:
+    - @1.0 NOTE D5 0.5 dyn=f art=accent
+    - @1.5 NOTE G4 0.5 dyn=f
+    - @2.0 NOTE B4 0.5 dyn=f
+    - @2.5 NOTE D5 0.5 dyn=f
+    - @3.0 NOTE B4 0.5 dyn=f
+    - @3.5 NOTE G4 0.5 dyn=f
+    - @4.0 NOTE A4 0.5 dyn=f art=accent
+    - @4.5 NOTE F#4 0.5 dyn=f
+    - @5.0 NOTE D4 0.5 dyn=f
+    - @5.5 NOTE F#4 0.5 dyn=f
+    - @6.0 NOTE A4 0.5 dyn=f
+    - @6.5 NOTE D5 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [G3,B3,D4,G4] 3.0 dyn=f
+    - @4.0 CHORD [F#3,A3,D4,F#4] 3.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [G3,B3,D4,G4] 0.5 dyn=f art=accent
+    - @2.5 CHORD [D4,G4,B4] 0.25 dyn=f art=staccato
+    - @4.0 CHORD [F#3,A3,D4,F#4] 0.5 dyn=f art=accent
+    - @5.5 CHORD [A3,D4,F#4] 0.25 dyn=f art=staccato
+  Bass:
+    - @1.0 NOTE G2 1.0 dyn=f art=accent
+    - @2.5 NOTE D3 1.0 dyn=mf
+    - @4.0 NOTE F#2 1.0 dyn=f art=accent
+    - @5.5 NOTE A2 1.0 dyn=mf
+  Drums:
+    - @1.0 DRUM bodhran_low dyn=ff
+    - @1.5 DRUM bodhran_high dyn=mp
+    - @2.5 DRUM [bodhran_high,tambourine] dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM bodhran_low dyn=ff
+    - @4.5 DRUM bodhran_high dyn=mp
+    - @5.5 DRUM bodhran_high dyn=f
+    - @6.5 DRUM shaker dyn=mf
+
+BAR 59:
+  HARMONY @1.0: "Em7"
+  HARMONY @4.0: "A7sus4"
+  Flute:
+    - @1.0 NOTE E5 0.5 dyn=f art=accent
+    - @1.5 NOTE G5 0.5 dyn=f
+    - @2.0 NOTE B5 0.5 dyn=f
+    - @2.5 NOTE E6 0.5 dyn=ff
+    - @3.0 NOTE D6 0.5 dyn=f
+    - @3.5 NOTE B5 0.5 dyn=f
+    - @4.0 NOTE A5 0.5 dyn=f art=accent
+    - @4.5 NOTE D6 0.5 dyn=f
+    - @5.0 NOTE E6 0.5 dyn=ff
+    - @5.5 NOTE F#6 0.5 dyn=ff
+    - @6.0 NOTE E6 0.5 dyn=f
+    - @6.5 NOTE D6 0.5 dyn=f
+  Harp:
+    - @1.0 NOTE E2 0.5 dyn=f
+    - @1.5 NOTE B2 0.5 dyn=mf
+    - @2.0 NOTE D3 0.5 dyn=mf
+    - @2.5 NOTE E3 0.5 dyn=f
+    - @3.0 NOTE G3 0.5 dyn=f
+    - @3.5 NOTE B3 0.5 dyn=f
+    - @4.0 NOTE A4 0.5 dyn=f
+    - @4.5 NOTE E4 0.5 dyn=f
+    - @5.0 NOTE D4 0.5 dyn=mf
+    - @5.5 NOTE G3 0.5 dyn=mf
+    - @6.0 NOTE E3 0.5 dyn=mf
+    - @6.5 NOTE A2 0.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE E5 0.25 dyn=f art=staccato
+    - @2.5 NOTE B5 0.25 dyn=f art=staccato
+    - @4.0 NOTE A5 0.25 dyn=f art=staccato
+    - @5.5 NOTE E6 0.25 dyn=ff art=accent
+  Piano:
+    - @1.0 CHORD [E2,B2,D3,G3] 3.0 dyn=f art=accent
+    - @4.0 CHORD [A2,E3,G3,D4] 3.0 dyn=f art=accent
+  Bells:
+    - @1.0 NOTE E5 1.5 dyn=mp
+    - @4.0 NOTE A5 1.5 dyn=f
+    - @5.5 NOTE E6 1.5 dyn=ff
+  Fiddle:
+    - @1.0 NOTE B4 0.5 dyn=f art=accent
+    - @1.5 NOTE E4 0.5 dyn=f
+    - @2.0 NOTE G4 0.5 dyn=f
+    - @2.5 NOTE B4 0.5 dyn=f
+    - @3.0 NOTE G4 0.5 dyn=f
+    - @3.5 NOTE E4 0.5 dyn=f
+    - @4.0 NOTE E4 0.5 dyn=f art=accent
+    - @4.5 NOTE A4 0.5 dyn=f
+    - @5.0 NOTE B4 0.5 dyn=f
+    - @5.5 NOTE D5 0.5 dyn=f
+    - @6.0 NOTE B4 0.5 dyn=f
+    - @6.5 NOTE G4 0.5 dyn=f
+  Strings:
+    - @1.0 CHORD [E3,B3,D4,G4] 3.0 dyn=f
+    - @4.0 CHORD [A3,D4,E4,G4] 3.0 dyn=f
+  Guitar:
+    - @1.0 CHORD [E3,B3,D4,G4] 0.5 dyn=f art=accent
+    - @2.5 CHORD [B3,D4,G4] 0.25 dyn=f art=staccato
+    - @4.0 CHORD [A2,E3,G3,D4] 0.5 dyn=f art=accent
+    - @5.5 CHORD [E3,G3,D4] 0.25 dyn=f art=staccato
+  Bass:
+    - @1.0 NOTE E2 1.0 dyn=f art=accent
+    - @2.5 NOTE B2 1.0 dyn=mf
+    - @4.0 NOTE A1 1.0 dyn=f art=accent
+    - @5.5 NOTE E2 1.0 dyn=mf
+  Drums:
+    - @1.0 DRUM [bodhran_low,tambourine] dyn=ff
+    - @1.5 DRUM bodhran_high dyn=mp
+    - @2.5 DRUM bodhran_high dyn=f
+    - @3.5 DRUM shaker dyn=mf
+    - @4.0 DRUM [bodhran_low,crash] dyn=ff
+    - @4.5 DRUM bodhran_high dyn=mp
+    - @5.5 DRUM tom_low dyn=f
+    - @6.0 DRUM tom_mid dyn=f
+    - @6.5 DRUM tom_high dyn=ff
+
+BAR 60:
+  HARMONY: "Dadd6"
+  Flute:
+    - @1.0 NOTE F#5 0.5 dyn=ff art=accent
+    - @1.5 NOTE A5 0.5 dyn=ff
+    - @2.0 NOTE D6 0.5 dyn=ff
+    - @2.5 NOTE F#6 0.5 dyn=ff
+    - @3.0 NOTE E6 0.5 dyn=ff
+    - @3.5 NOTE D6 0.5 dyn=ff
+    - @4.0 NOTE A5 0.5 dyn=ff art=accent
+    - @4.5 NOTE B5 0.5 dyn=ff
+    - @5.0 NOTE D6 2.0 dyn=ff art=tenuto
+  Harp:
+    - @1.0 NOTE D3 0.5 dyn=f
+    - @1.5 NOTE A3 0.5 dyn=f
+    - @2.0 NOTE B3 0.5 dyn=f
+    - @2.5 NOTE D4 0.5 dyn=f
+    - @3.0 NOTE F#4 0.5 dyn=f
+    - @3.5 NOTE A4 0.5 dyn=f
+    - @4.0 NOTE D5 0.5 dyn=ff
+    - @4.5 NOTE A4 0.5 dyn=f
+    - @5.0 NOTE F#4 0.5 dyn=f
+    - @5.5 NOTE D4 0.5 dyn=f
+    - @6.0 NOTE B3 0.5 dyn=f
+    - @6.5 NOTE D3 0.5 dyn=f
+  Xylophone:
+    - @1.0 NOTE D6 0.25 dyn=f art=staccato
+    - @2.5 NOTE A6 0.25 dyn=f art=staccato
+    - @4.0 NOTE D6 0.25 dyn=f art=staccato
+    - @5.5 NOTE B6 0.25 dyn=ff art=accent
+  Piano:
+    - @1.0 CHORD [D2,A2,B2,D3,F#3] 3.0 dyn=f art=accent
+    - @4.0 CHORD [D2,A2,B2,D3,F#3] 3.0 dyn=ff art=accent
+  Bells:
+    - @1.0 NOTE D6 1.5 dyn=f
+    - @4.0 NOTE A6 1.0 dyn=f
+    - @5.0 NOTE D7 2.0 dyn=ff art=fermata
+  Fiddle:
+    - @1.0 NOTE D4 0.5 dyn=f art=accent
+    - @1.5 NOTE F#4 0.5 dyn=f
+    - @2.0 NOTE A4 0.5 dyn=f
+    - @2.5 NOTE D5 0.5 dyn=f
+    - @3.0 NOTE C#5 0.5 dyn=f
+    - @3.5 NOTE B4 0.5 dyn=f
+    - @4.0 NOTE F#4 0.5 dyn=f art=accent
+    - @4.5 NOTE A4 0.5 dyn=f
+    - @5.0 NOTE D5 2.0 dyn=ff art=tenuto
+  Strings:
+    - @1.0 CHORD [D3,A3,B3,F#4] 3.0 dyn=f
+    - @4.0 CHORD [D3,A3,B3,F#4] 3.0 dyn=ff
+  Guitar:
+    - @1.0 CHORD [D3,A3,B3,D4,F#4] 0.5 dyn=f art=accent
+    - @2.5 CHORD [B3,D4,F#4] 0.25 dyn=f art=staccato
+    - @4.0 CHORD [D3,A3,B3,D4,F#4] 0.5 dyn=ff art=accent
+    - @5.5 CHORD [B3,D4,F#4] 0.25 dyn=f art=staccato
+  Bass:
+    - @1.0 NOTE D2 1.0 dyn=f art=accent
+    - @2.5 NOTE A2 1.0 dyn=mf
+    - @4.0 NOTE D2 1.0 dyn=ff art=accent
+    - @5.5 NOTE A2 1.0 dyn=f
+  Drums:
+    - @1.0 DRUM [bodhran_low,crash] dyn=ff
+    - @2.5 DRUM bodhran_high dyn=f
+    - @4.0 DRUM [bodhran_low,tambourine] dyn=ff
+    - @5.0 DRUM tom_low dyn=f
+    - @5.5 DRUM tom_mid dyn=f
+    - @6.0 DRUM tom_high dyn=ff
+    - @6.5 DRUM [bodhran_low,triangle,crash] dyn=ff

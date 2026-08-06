@@ -1,0 +1,3327 @@
+META:
+  title: "在魔王城说晚安 OP"
+  bpm: 141
+  key: C_minor
+  sig: 4/4
+
+TRACKS:
+  - id: Lead Sax | type: pitched | program: 65 | channel: 1
+  - id: Music Box | type: pitched | program: 10 | channel: 2
+  - id: String Ensemble | type: pitched | program: 48 | channel: 3
+  - id: Tubular Bells | type: pitched | program: 14 | channel: 4
+  - id: Harpsichord | type: pitched | program: 6 | channel: 5
+  - id: Pick Bass | type: pitched | program: 34 | channel: 6
+  - id: Accordion | type: pitched | program: 21 | channel: 7
+  - id: Saw Lead | type: pitched | program: 81 | channel: 8
+  - id: Finger Bass | type: pitched | program: 33 | channel: 9
+  - id: Electronic Drums | type: percussion | program: 24 | channel: 10
+  - id: Bright Piano | type: pitched | program: 1 | channel: 11
+  - id: Vibraphone | type: pitched | program: 11 | channel: 12
+  - id: Orchestral Harp | type: pitched | program: 46 | channel: 13
+  - id: Seashore FX | type: pitched | program: 122 | channel: 16
+
+DRUM_MAP:
+  snare_electric: 40
+  china_cymbal: 52
+  tambourine: 54
+  crash_2: 57
+  triangle_open: 81
+  bell_tree: 84
+  percussion_fx: 95
+
+BAR 1:
+  Lead Sax:
+    - @1.0 CC 10 64
+    - @1.0 CC 7 127
+  Music Box:
+    - @1.0 CC 10 64
+    - @1.0 CC 7 87
+  String Ensemble:
+    - @1.0 CC 10 56
+    - @1.0 CC 7 15
+  Tubular Bells:
+    - @1.0 CC 10 64
+    - @1.0 CC 7 81
+  Harpsichord:
+    - @1.0 CC 10 87
+    - @1.0 CC 7 88
+  Pick Bass:
+    - @1.0 CC 10 17
+    - @1.0 CC 7 100
+  Accordion:
+    - @1.0 CC 10 64
+    - @1.0 CC 7 100
+  Saw Lead:
+    - @1.0 CC 10 85
+    - @1.0 CC 7 70
+  Finger Bass:
+    - @1.0 CC 10 112
+    - @1.0 CC 7 100
+  Electronic Drums:
+    - @1.0 CC 101 0
+    - @1.0 CC 100 0
+    - @1.0 CC 6 12
+    - @1.0 CC 10 64
+    - @1.0 CC 7 100
+  Bright Piano:
+    - @1.0 CC 10 47
+    - @1.0 CC 7 110
+  Vibraphone:
+    - @1.0 CC 10 104
+    - @1.0 CC 7 82
+  Orchestral Harp:
+    - @1.0 CC 10 85
+    - @1.0 CC 7 100
+  Seashore FX:
+    - @1.0 CC 10 64
+    - @1.0 CC 7 100
+
+BAR 2:
+  HARMONY: "Bdim7"
+  Music Box:
+    - @1.0 MARK "Intro"
+    - @3.0 CHORD [B5,B6] 0.5 dyn=100
+    - @4.375 CHORD [F5,F6] 0.5 dyn=100
+
+BAR 3:
+  HARMONY: "Bdim7"
+  Music Box:
+    - @1.75 CHORD [Ab5,Ab6] 0.5 dyn=100
+    - @3.125 CHORD [D5,D6] 0.5 dyn=100
+    - @4.75 NOTE D6 0.25 dyn=100 tie=next
+    - @4.875 NOTE F6 0.125 dyn=100 voice=2 tie=next
+  String Ensemble:
+    - @4.510416666667 CC 7 16
+    - @4.552083333333 CC 7 17
+    - @4.604166666667 CC 7 18
+    - @4.65625 CC 7 19
+    - @4.708333333333 CC 7 20
+    - @4.760416666667 CC 7 21
+    - @4.8125 CC 7 22
+    - @4.864583333333 CC 7 23
+    - @4.916666666667 CC 7 24
+    - @4.96875 CC 7 25
+
+BAR 4:
+  HARMONY: "Bb"
+  HARMONY @4.5: "Eb"
+  Lead Sax:
+    - @4.5 NOTE Bb3 0.5 dyn=127 tie=next
+  Music Box:
+    - @1.0 NOTE D6 0.25 dyn=100
+    - @1.0 NOTE F6 0.375 dyn=100 voice=2
+    - @1.0 CHORD [D5,F5,Bb5,Bb6] 0.5 dyn=100 voice=3
+    - @4.5 NOTE Bb5 0.5 dyn=92 tie=next
+  String Ensemble:
+    - @1.0 NOTE Bb6 3.875 dyn=100
+    - @1.010416666667 CC 7 26
+    - @1.083333333333 CC 7 27
+    - @1.135416666667 CC 7 28
+    - @1.197916666667 CC 7 29
+    - @1.25 CC 7 30
+    - @1.302083333333 CC 7 31
+    - @1.364583333333 CC 7 32
+    - @1.416666666667 CC 7 33
+    - @1.46875 CC 7 34
+    - @1.53125 CC 7 35
+    - @1.583333333333 CC 7 36
+    - @1.635416666667 CC 7 37
+    - @1.6875 CC 7 38
+    - @1.75 CC 7 39
+    - @1.791666666667 CC 7 40
+    - @1.854166666667 CC 7 41
+    - @1.895833333333 CC 7 42
+    - @1.96875 CC 7 43
+    - @2.020833333333 CC 7 44
+    - @2.104166666667 CC 7 45
+    - @2.145833333333 CC 7 46
+    - @2.197916666667 CC 7 47
+    - @2.260416666667 CC 7 48
+    - @2.3125 CC 7 49
+    - @2.364583333333 CC 7 50
+    - @2.40625 CC 7 51
+    - @2.46875 CC 7 52
+    - @2.53125 CC 7 53
+    - @2.572916666667 CC 7 54
+    - @2.625 CC 7 55
+    - @2.677083333333 CC 7 56
+    - @2.729166666667 CC 7 57
+    - @2.791666666667 CC 7 58
+    - @2.833333333333 CC 7 59
+    - @2.875 CC 7 60
+    - @2.9375 CC 7 61
+    - @2.989583333333 CC 7 62
+    - @3.03125 CC 7 63
+    - @3.104166666667 CC 7 64
+    - @3.135416666667 CC 7 65
+    - @3.1875 CC 7 66
+    - @3.25 CC 7 67
+    - @3.291666666667 CC 7 68
+    - @3.354166666667 CC 7 69
+    - @3.40625 CC 7 70
+    - @3.46875 CC 7 71
+    - @3.510416666667 CC 7 72
+    - @3.5625 CC 7 73
+    - @3.59375 CC 7 74
+    - @3.65625 CC 7 75
+    - @3.6875 CC 7 76
+    - @3.739583333333 CC 7 77
+    - @3.791666666667 CC 7 78
+    - @3.833333333333 CC 7 79
+    - @3.885416666667 CC 7 80
+    - @3.927083333333 CC 7 81
+    - @3.96875 CC 7 82
+    - @4.010416666667 CC 7 83
+    - @4.041666666667 CC 7 84
+    - @4.09375 CC 7 85
+    - @4.135416666667 CC 7 86
+    - @4.166666666667 CC 7 87
+    - @4.208333333333 CC 7 88
+    - @4.260416666667 CC 7 89
+    - @4.291666666667 CC 7 90
+    - @4.34375 CC 7 91
+    - @4.385416666667 CC 7 92
+    - @4.427083333333 CC 7 93
+    - @4.479166666667 CC 7 94
+    - @4.5 CHORD [Eb4,G4,Bb4,Eb5] 0.5 dyn=85 voice=2 tie=next
+    - @4.510416666667 CC 7 95
+    - @4.552083333333 CC 7 96
+    - @4.583333333333 CC 7 97
+    - @4.614583333333 CC 7 98
+    - @4.65625 CC 7 99
+    - @4.6875 CC 7 100
+    - @4.729166666667 CC 7 101
+    - @4.770833333333 CC 7 102
+    - @4.802083333333 CC 7 103
+    - @4.833333333333 CC 7 104
+    - @4.875 CC 7 105
+    - @4.895833333333 CC 7 106
+    - @4.9375 CC 7 107
+  Pick Bass:
+    - @4.5 NOTE Eb2 0.5 dyn=100 tie=next
+  Saw Lead:
+    - @4.5 CHORD [Eb3,G3,Bb3,Eb4] 0.5 dyn=85 tie=next
+  Finger Bass:
+    - @4.5 NOTE Eb2 0.5 dyn=100 tie=next
+  Electronic Drums:
+    - @4.5 DRUM kick 0.125 dyn=114
+  Bright Piano:
+    - @4.5 CHORD [Eb2,Bb3,Eb4,G4] 0.5 dyn=85 tie=next
+
+BAR 5:
+  HARMONY: "Eb"
+  HARMONY @4.5: "G7"
+  Lead Sax:
+    - @1.0 MARK "Main Theme"
+    - @1.0 NOTE Bb3 0.5 dyn=127
+    - @1.5 NOTE Eb4 0.25 dyn=127
+    - @2.0 NOTE Eb4 0.5 dyn=127
+    - @2.5 NOTE F4 0.25 dyn=127
+    - @3.0 NOTE F4 0.75 dyn=127
+    - @3.75 NOTE G4 0.5 dyn=127
+    - @4.5 NOTE B3 0.5 dyn=127 tie=next
+  Music Box:
+    - @1.0 NOTE Bb5 0.5 dyn=92
+    - @1.5 NOTE Eb6 0.25 dyn=92
+    - @2.0 NOTE Eb6 0.5 dyn=92
+    - @2.5 NOTE F6 0.25 dyn=92
+    - @3.0 NOTE F6 0.75 dyn=92
+    - @3.75 NOTE G6 0.5 dyn=92
+    - @4.5 NOTE B5 0.5 dyn=92 tie=next
+  String Ensemble:
+    - @1.0 CHORD [Eb4,G4,Bb4,Eb5] 3.5 dyn=85 voice=2
+    - @4.5 CHORD [D4,G4,B4,D5,F5] 0.5 dyn=85 tie=next
+  Pick Bass:
+    - @1.0 NOTE Eb2 3.5 dyn=100
+    - @4.5 NOTE G2 0.5 dyn=100 tie=next
+  Saw Lead:
+    - @1.0 CHORD [Eb3,G3,Bb3,Eb4] 3.5 dyn=85
+    - @4.5 CHORD [D3,G3,B3,D4,F4] 0.5 dyn=85 tie=next
+  Finger Bass:
+    - @1.0 NOTE Eb2 3.5 dyn=100
+    - @4.5 NOTE G2 0.5 dyn=100 tie=next
+  Electronic Drums:
+    - @4.5 DRUM kick 0.125 dyn=114
+  Bright Piano:
+    - @1.0 CHORD [Eb2,Bb3,Eb4,G4] 3.375 dyn=85
+    - @4.5 CHORD [G2,G3,B3,D4,F4] 0.5 dyn=85 tie=next
+
+BAR 6:
+  HARMONY: "G7"
+  HARMONY @4.5: "Cm"
+  Lead Sax:
+    - @1.0 NOTE B3 0.25 dyn=127
+    - @1.5 NOTE Eb4 0.25 dyn=127
+    - @2.0 NOTE Eb4 0.5 dyn=127
+    - @2.5 NOTE F4 0.25 dyn=127
+    - @3.0 NOTE F4 0.75 dyn=127
+    - @3.75 NOTE G4 0.5 dyn=127
+    - @4.5 NOTE G4 0.5 dyn=127 tie=next
+  Music Box:
+    - @1.0 NOTE B5 0.25 dyn=92
+    - @1.5 NOTE Eb6 0.25 dyn=92
+    - @2.0 NOTE Eb6 0.5 dyn=92
+    - @2.5 NOTE F6 0.25 dyn=92
+    - @3.0 NOTE F6 0.75 dyn=92
+    - @3.75 NOTE G6 0.5 dyn=92
+    - @4.5 NOTE G6 0.5 dyn=92 tie=next
+  String Ensemble:
+    - @1.0 CHORD [D4,G4,B4,D5,F5] 3.5 dyn=85
+    - @4.5 CHORD [Eb4,G4,C5,Eb5] 0.5 dyn=85 tie=next
+  Pick Bass:
+    - @1.0 NOTE G2 3.5 dyn=100
+    - @4.5 NOTE C2 0.5 dyn=100 tie=next
+  Saw Lead:
+    - @1.0 CHORD [D3,G3,B3,D4,F4] 3.5 dyn=85
+    - @4.5 CHORD [Eb3,G3,C4,Eb4] 0.5 dyn=85 tie=next
+  Finger Bass:
+    - @1.0 NOTE G2 3.5 dyn=100
+    - @4.5 NOTE C2 0.5 dyn=100 tie=next
+  Electronic Drums:
+    - @4.5 DRUM kick 0.125 dyn=114
+  Bright Piano:
+    - @1.0 CHORD [G2,G3,B3,D4,F4] 3.375 dyn=85
+    - @4.5 CHORD [C2,Eb3,G3,C4,Eb4] 0.5 dyn=85 tie=next
+
+BAR 7:
+  HARMONY: "Cm"
+  Lead Sax:
+    - @1.0 NOTE G4 0.5 dyn=127
+    - @1.5 NOTE F4 0.5 dyn=127
+    - @2.0 NOTE G4 0.5 dyn=127
+    - @2.5 NOTE F4 0.5 dyn=127
+    - @3.0 NOTE G4 0.5 dyn=127
+    - @3.5 NOTE F4 0.5 dyn=127
+    - @4.0 NOTE G4 0.5 dyn=127
+    - @4.5 NOTE C5 0.5 dyn=127
+  Music Box:
+    - @1.0 NOTE G6 0.5 dyn=92
+    - @1.5 NOTE F6 0.5 dyn=92
+    - @2.0 NOTE G6 0.5 dyn=92
+    - @2.5 NOTE F6 0.5 dyn=92
+    - @3.0 NOTE G6 0.5 dyn=92
+    - @3.5 NOTE F6 0.5 dyn=92
+    - @4.0 NOTE G6 0.5 dyn=92
+    - @4.5 NOTE C7 0.5 dyn=92
+  String Ensemble:
+    - @1.0 CHORD [Eb4,G4,C5,Eb5] 4.0 dyn=85
+  Pick Bass:
+    - @1.0 NOTE C2 3.5 dyn=100
+  Saw Lead:
+    - @1.0 CHORD [Eb3,G3,C4,Eb4] 4.0 dyn=85
+  Finger Bass:
+    - @1.0 NOTE C2 3.5 dyn=100
+  Bright Piano:
+    - @1.0 CHORD [C2,Eb3,G3,C4,Eb4] 3.5 dyn=85
+  Vibraphone:
+    - @4.0 NOTE C4 0.25 dyn=117
+    - @4.25 NOTE Eb4 0.25 dyn=117
+    - @4.5 NOTE G4 0.25 dyn=117
+    - @4.75 NOTE C5 0.25 dyn=117
+
+BAR 8:
+  HARMONY: "Bbm"
+  HARMONY @3.0: "Eb"
+  Lead Sax:
+    - @1.0 NOTE Bb4 2.0 dyn=127
+    - @4.5 NOTE Eb4 0.25 dyn=127
+    - @4.75 NOTE Eb4 0.25 dyn=127
+  Music Box:
+    - @1.0 NOTE Bb6 2.0 dyn=92
+  String Ensemble:
+    - @1.0 CHORD [Db4,F4,Bb4,Db5] 2.0 dyn=85
+    - @3.0 CHORD [Eb4,G4,Bb4,Eb5] 2.0 dyn=85
+  Pick Bass:
+    - @1.0 NOTE Bb1 0.875 dyn=100
+    - @2.0 NOTE Bb1 0.875 dyn=100
+    - @3.0 NOTE Eb2 0.875 dyn=100
+    - @4.0 NOTE Eb2 0.875 dyn=100
+  Accordion:
+    - @1.0 NOTE Db4 1.0 dyn=80
+    - @2.0 NOTE Eb4 1.0 dyn=80
+    - @3.0 NOTE F4 1.0 dyn=80
+    - @4.0 NOTE G4 1.0 dyn=80
+  Saw Lead:
+    - @1.0 CHORD [Db3,F3,Bb3,Db4] 2.0 dyn=85
+    - @3.0 CHORD [Eb3,G3,Bb3,Eb4] 2.0 dyn=85
+  Finger Bass:
+    - @1.0 NOTE Bb1 0.875 dyn=100
+    - @2.0 NOTE Bb1 0.875 dyn=100
+    - @3.0 NOTE Eb2 0.875 dyn=100
+    - @4.0 NOTE Eb2 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM kick 0.125 dyn=114
+    - @2.0 DRUM kick 0.125 dyn=114
+    - @3.0 DRUM kick 0.125 dyn=114
+    - @3.0 DRUM snare 0.125 dyn=36
+    - @3.25 DRUM snare 0.125 dyn=46
+    - @3.5 DRUM snare 0.125 dyn=56
+    - @3.75 DRUM snare 0.125 dyn=71
+    - @4.0 DRUM snare 0.125 dyn=83
+    - @4.0 DRUM kick 0.125 dyn=114
+    - @4.25 DRUM snare 0.125 dyn=91
+    - @4.5 DRUM snare 0.125 dyn=105
+    - @4.75 DRUM snare 0.125 dyn=121
+  Bright Piano:
+    - @1.0 CHORD [Bb1,Db3,F3,Bb3] 2.0 dyn=85
+    - @3.0 CHORD [Eb2,Eb3,G3,Bb3] 2.0 dyn=85
+  Vibraphone:
+    - @1.0 NOTE Db4 1.0 dyn=117
+    - @2.0 NOTE Eb4 1.0 dyn=117
+    - @3.0 NOTE F4 1.0 dyn=117
+    - @4.0 NOTE G4 1.0 dyn=117
+
+BAR 9:
+  HARMONY: "Ab"
+  HARMONY @3.0: "Bb"
+  Lead Sax:
+    - @1.0 MARK "Theme Extension"
+    - @1.0 NOTE Eb4 0.75 dyn=127
+    - @2.0 NOTE Ab4 0.5 dyn=127
+    - @2.5 NOTE Bb4 0.5 dyn=127
+    - @3.0 NOTE Ab4 0.5 dyn=127
+    - @3.5 NOTE G4 0.5 dyn=127
+    - @4.0 NOTE Ab4 0.5 dyn=127
+    - @4.5 NOTE Bb4 0.5 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [Eb3,Ab3,C4,Eb4] 2.0 dyn=73
+    - @3.0 CHORD [F3,Bb3,D4,F4] 2.0 dyn=73
+  Harpsichord:
+    - @1.5 CHORD [Eb3,Ab3,C4,Eb4] 0.375 dyn=85
+    - @2.5 CHORD [Eb3,Ab3,C4,Eb4] 0.375 dyn=85
+    - @3.5 CHORD [F3,Bb3,D4,F4] 0.375 dyn=85
+    - @4.5 CHORD [F3,Bb3,D4,F4] 0.375 dyn=85
+  Pick Bass:
+    - @1.0 NOTE Ab2 0.875 dyn=100
+    - @2.0 NOTE Ab2 0.875 dyn=100
+    - @3.0 NOTE Bb2 0.875 dyn=100
+    - @4.0 NOTE Bb2 0.875 dyn=100
+  Saw Lead:
+    - @1.0 CHORD [Eb3,Ab3,C4,Eb4] 2.0 dyn=73
+    - @3.0 CHORD [F3,Bb3,D4,F4] 2.0 dyn=73
+  Finger Bass:
+    - @1.0 NOTE Ab2 0.875 dyn=100
+    - @2.0 NOTE Ab2 0.875 dyn=100
+    - @3.0 NOTE Bb2 0.875 dyn=100
+    - @4.0 NOTE Bb2 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=91
+    - @1.0 DRUM crash_2 0.125 dyn=127
+    - @1.0 DRUM kick 0.125 dyn=114
+    - @1.5 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM kick 0.125 dyn=114
+    - @2.0 DRUM tambourine 0.125 dyn=123
+    - @2.5 DRUM hihat_c 0.125 dyn=91
+    - @3.0 DRUM hihat_c 0.125 dyn=91
+    - @3.0 DRUM crash 0.125 dyn=127
+    - @3.0 DRUM kick 0.125 dyn=114
+    - @3.5 DRUM hihat_c 0.125 dyn=91
+    - @4.0 DRUM hihat_c 0.125 dyn=91
+    - @4.0 DRUM kick 0.125 dyn=114
+    - @4.0 DRUM tambourine 0.125 dyn=123
+    - @4.5 DRUM hihat_c 0.125 dyn=91
+  Bright Piano:
+    - @1.0 NOTE Ab2 0.5 dyn=85
+    - @1.5 CHORD [Ab3,C4,Eb4] 0.25 dyn=85
+    - @2.0 NOTE Ab2 0.5 dyn=85
+    - @2.5 CHORD [Ab3,C4,Eb4] 0.25 dyn=85
+    - @3.0 NOTE Bb2 0.5 dyn=85
+    - @3.5 CHORD [Bb3,D4,F4] 0.25 dyn=85
+    - @4.0 NOTE Bb2 0.5 dyn=85
+    - @4.5 CHORD [Bb3,D4,F4] 0.25 dyn=85
+  Vibraphone:
+    - @1.0 NOTE Eb6 1.0 dyn=117
+    - @2.0 NOTE Bb5 1.0 dyn=117
+    - @3.0 NOTE F6 1.0 dyn=117
+    - @4.0 NOTE Bb5 1.0 dyn=117
+
+BAR 10:
+  HARMONY: "G/B"
+  HARMONY @3.0: "Cm"
+  Lead Sax:
+    - @1.0 NOTE B4 0.5 dyn=127
+    - @2.0 NOTE G4 0.5 dyn=127
+    - @2.5 NOTE F4 0.5 dyn=127
+    - @3.0 NOTE Eb4 1.0 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [G3,B3,D4,G4] 2.0 dyn=73
+    - @3.0 CHORD [G3,C4,Eb4,G4] 2.0 dyn=73
+  Harpsichord:
+    - @1.5 CHORD [G3,B3,D4,G4] 0.375 dyn=85
+    - @2.5 CHORD [G3,B3,D4,G4] 0.375 dyn=85
+    - @3.5 CHORD [G3,C4,Eb4,G4] 0.375 dyn=85
+    - @4.5 CHORD [G3,C4,Eb4,G4] 0.375 dyn=85
+  Pick Bass:
+    - @1.0 NOTE B2 0.875 dyn=100
+    - @2.0 NOTE B2 0.875 dyn=100
+    - @3.0 NOTE C3 0.875 dyn=100
+    - @4.0 NOTE C3 0.875 dyn=100
+  Accordion:
+    - @1.0 NOTE G4 1.0 dyn=80
+    - @2.0 NOTE F4 1.0 dyn=80
+    - @3.0 NOTE Eb4 1.0 dyn=80
+    - @4.0 NOTE G3 0.25 dyn=80
+    - @4.25 NOTE Ab3 0.25 dyn=80
+    - @4.5 NOTE Bb3 0.25 dyn=80
+    - @4.75 NOTE B3 0.25 dyn=80
+  Saw Lead:
+    - @1.0 CHORD [G3,B3,D4,G4] 2.0 dyn=73
+    - @3.0 CHORD [G3,C4,Eb4,G4] 2.0 dyn=73
+  Finger Bass:
+    - @1.0 NOTE B2 0.875 dyn=100
+    - @2.0 NOTE B2 0.875 dyn=100
+    - @3.0 NOTE C3 0.875 dyn=100
+    - @4.0 NOTE C3 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=91
+    - @1.0 DRUM kick 0.125 dyn=114
+    - @1.0 DRUM crash_2 0.125 dyn=127
+    - @1.5 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM tambourine 0.125 dyn=123
+    - @2.0 DRUM kick 0.125 dyn=114
+    - @2.0 DRUM hihat_c 0.125 dyn=91
+    - @2.5 DRUM hihat_c 0.125 dyn=91
+    - @3.0 DRUM kick 0.125 dyn=114
+    - @3.0 DRUM crash 0.125 dyn=127
+    - @3.0 DRUM hihat_c 0.125 dyn=91
+    - @3.5 DRUM hihat_c 0.125 dyn=91
+    - @4.0 DRUM tambourine 0.125 dyn=123
+    - @4.0 DRUM kick 0.125 dyn=114
+    - @4.0 DRUM hihat_c 0.125 dyn=91
+    - @4.5 DRUM hihat_c 0.125 dyn=91
+  Bright Piano:
+    - @1.0 NOTE B2 0.5 dyn=85
+    - @1.5 CHORD [B3,D4,G4] 0.25 dyn=85
+    - @2.0 NOTE B2 0.5 dyn=85
+    - @2.5 CHORD [B3,D4,G4] 0.25 dyn=85
+    - @3.0 NOTE C3 0.5 dyn=85
+    - @3.5 CHORD [C4,Eb4,G4] 0.25 dyn=85
+    - @4.0 NOTE C3 0.5 dyn=85
+    - @4.5 CHORD [C4,Eb4,G4] 0.25 dyn=85
+  Vibraphone:
+    - @1.0 NOTE F6 1.0 dyn=117
+    - @2.0 NOTE D6 1.0 dyn=117
+    - @3.0 NOTE G6 1.0 dyn=117
+    - @4.0 NOTE C6 1.0 dyn=117
+
+BAR 11:
+  HARMONY: "Fm7"
+  Lead Sax:
+    - @1.0 NOTE C4 2.0 dyn=127
+    - @3.5 NOTE C4 0.25 dyn=127
+    - @4.0 NOTE C4 0.5 dyn=127
+    - @4.5 NOTE Eb4 0.5 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [Eb3,Ab3,C4,Eb4] 4.0 dyn=73
+  Pick Bass:
+    - @1.0 NOTE F2 4.0 dyn=100
+  Accordion:
+    - @1.0 NOTE C4 4.0 dyn=80
+  Saw Lead:
+    - @1.0 CHORD [Eb3,Ab3,C4,Eb4] 4.0 dyn=73
+  Finger Bass:
+    - @1.0 NOTE F2 4.0 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM crash_2 0.125 dyn=127
+    - @1.0 DRUM kick 0.125 dyn=114
+    - @1.0 DRUM hihat_c 0.125 dyn=91
+  Bright Piano:
+    - @1.0 CHORD [F2,C3,Eb3,Ab3,C4] 4.0 dyn=85
+    - @3.5 NOTE Eb4 1.5 dyn=85 voice=2
+  Vibraphone:
+    - @1.0 NOTE C7 0.125 dyn=97
+    - @1.125 NOTE F6 0.125 dyn=95
+    - @1.25 NOTE C7 0.125 dyn=94
+    - @1.375 NOTE F6 0.125 dyn=93
+    - @1.5 NOTE C7 0.125 dyn=89
+    - @1.625 NOTE F6 0.125 dyn=89
+    - @1.75 NOTE C7 0.125 dyn=88
+    - @1.875 NOTE F6 0.125 dyn=86
+    - @2.0 NOTE C7 0.125 dyn=82
+    - @2.125 NOTE F6 0.125 dyn=81
+    - @2.25 NOTE C7 0.125 dyn=79
+    - @2.375 NOTE F6 0.125 dyn=77
+    - @2.5 NOTE C7 0.125 dyn=75
+    - @2.625 NOTE F6 0.125 dyn=73
+    - @2.75 NOTE C7 0.125 dyn=71
+    - @2.875 NOTE F6 0.125 dyn=70
+    - @3.0 NOTE C7 0.125 dyn=68
+    - @3.125 NOTE F6 0.125 dyn=65
+    - @3.25 NOTE C7 0.125 dyn=63
+    - @3.375 NOTE F6 0.125 dyn=62
+    - @3.5 NOTE C7 0.125 dyn=60
+    - @3.625 NOTE F6 0.125 dyn=58
+    - @3.75 NOTE C7 0.125 dyn=57
+    - @3.875 NOTE F6 0.125 dyn=55
+    - @4.0 NOTE C7 0.125 dyn=53
+    - @4.125 NOTE F6 0.125 dyn=50
+    - @4.25 NOTE C7 0.125 dyn=49
+    - @4.375 NOTE F6 0.125 dyn=47
+    - @4.5 NOTE C7 0.125 dyn=45
+    - @4.625 NOTE F6 0.125 dyn=44
+    - @4.75 NOTE C7 0.125 dyn=43
+    - @4.875 NOTE F6 0.125 dyn=41
+
+BAR 12:
+  HARMONY: "Bbsus4"
+  Lead Sax:
+    - @1.0 NOTE Bb4 0.75 dyn=127
+    - @2.0 NOTE Eb4 0.875 dyn=127
+    - @3.0 NOTE Eb4 0.875 dyn=127
+    - @4.0 NOTE F4 0.875 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [F3,Bb3,F4,Bb4] 4.0 dyn=73
+  Pick Bass:
+    - @1.0 NOTE Bb2 4.0 dyn=100
+  Accordion:
+    - @1.0 NOTE Eb4 2.0 dyn=80
+    - @3.0 NOTE F4 2.0 dyn=80
+  Saw Lead:
+    - @1.0 CHORD [F3,Bb3,F4,Bb4] 4.0 dyn=73
+  Finger Bass:
+    - @1.0 NOTE Bb2 4.0 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM crash 0.125 dyn=127
+    - @3.0 DRUM china_cymbal 2.0 dyn=127
+  Bright Piano:
+    - @1.0 CHORD [Bb3,Eb4,F4,Bb4,Eb5] 2.0 dyn=85
+    - @3.0 NOTE F5 2.0 dyn=85
+  Vibraphone:
+    - @1.0 NOTE Eb7 0.125 dyn=89
+    - @1.125 NOTE Bb6 0.125 dyn=86
+    - @1.25 NOTE Eb7 0.125 dyn=84
+    - @1.375 NOTE Bb6 0.125 dyn=81
+    - @1.5 NOTE Eb7 0.125 dyn=78
+    - @1.625 NOTE Bb6 0.125 dyn=73
+    - @1.75 NOTE Eb7 0.125 dyn=68
+    - @1.875 NOTE Bb6 0.125 dyn=65
+    - @2.0 NOTE Eb7 0.125 dyn=63
+    - @2.125 NOTE Bb6 0.125 dyn=59
+    - @2.25 NOTE Eb7 0.125 dyn=54
+    - @2.375 NOTE Bb6 0.125 dyn=50
+    - @2.5 NOTE Eb7 0.125 dyn=47
+    - @2.625 NOTE Bb6 0.125 dyn=44
+    - @2.75 NOTE Eb7 0.125 dyn=41
+    - @2.875 NOTE Bb6 0.125 dyn=41
+    - @3.0 NOTE F7 0.125 dyn=89
+    - @3.125 NOTE Bb6 0.125 dyn=87
+    - @3.25 NOTE F7 0.125 dyn=85
+    - @3.375 NOTE Bb6 0.125 dyn=82
+    - @3.5 NOTE F7 0.125 dyn=80
+    - @3.625 NOTE Bb6 0.125 dyn=78
+    - @3.75 NOTE F7 0.125 dyn=76
+    - @3.875 NOTE Bb6 0.125 dyn=73
+    - @4.0 NOTE F7 0.125 dyn=71
+    - @4.125 NOTE Bb6 0.125 dyn=68
+    - @4.25 NOTE F7 0.125 dyn=65
+    - @4.375 NOTE Bb6 0.125 dyn=62
+    - @4.5 NOTE F7 0.125 dyn=60
+    - @4.625 NOTE Bb6 0.125 dyn=57
+    - @4.75 NOTE F7 0.125 dyn=55
+    - @4.875 NOTE Bb6 0.125 dyn=51
+
+BAR 13:
+  HARMONY: "Cm"
+  Lead Sax:
+    - @1.0 NOTE Eb4 1.5 dyn=127
+  String Ensemble:
+    - @1.0 MARK "Instrumental Break"
+    - @1.5 CHORD [G3,Eb4,G4] 0.375 dyn=63
+    - @2.5 CHORD [G3,Eb4,G4] 0.375 dyn=63
+    - @3.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=63
+    - @4.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=63
+  Tubular Bells:
+    - @1.0 NOTE G5 0.875 dyn=100
+    - @3.0 NOTE Ab5 0.875 dyn=100
+  Harpsichord:
+    - @1.5 CHORD [G3,Eb4,G4] 0.375 dyn=100
+    - @2.5 CHORD [G3,Eb4,G4] 0.375 dyn=100
+    - @3.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=100
+    - @4.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE C3 0.875 dyn=100
+    - @2.0 NOTE C3 0.875 dyn=100
+    - @3.0 NOTE C3 0.875 dyn=100
+    - @4.0 NOTE C3 0.875 dyn=100
+  Saw Lead:
+    - @1.0 NOTE C3 0.875 dyn=85
+    - @1.5 NOTE C4 0.375 dyn=85 voice=2
+    - @2.0 NOTE C3 0.875 dyn=85
+    - @2.5 NOTE C4 0.375 dyn=85 voice=2
+    - @3.0 NOTE C3 0.875 dyn=85
+    - @3.5 NOTE C4 0.375 dyn=85 voice=2
+    - @4.0 NOTE C3 0.875 dyn=85
+    - @4.5 NOTE C4 0.375 dyn=85 voice=2
+  Finger Bass:
+    - @1.0 NOTE C3 0.875 dyn=100
+    - @2.0 NOTE C3 0.875 dyn=100
+    - @3.0 NOTE C3 0.875 dyn=100
+    - @4.0 NOTE C3 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=91
+    - @1.0 DRUM crash_2 0.125 dyn=127
+    - @1.0 DRUM kick 0.125 dyn=114
+    - @1.5 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM snare_electric 0.125 dyn=100
+    - @2.0 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM kick 0.125 dyn=114
+    - @2.0 DRUM tambourine 0.125 dyn=123
+    - @2.5 DRUM hihat_c 0.125 dyn=91
+    - @3.0 DRUM hihat_c 0.125 dyn=91
+    - @3.0 DRUM kick 0.125 dyn=114
+    - @3.5 DRUM hihat_c 0.125 dyn=91
+    - @3.5 DRUM snare 0.125 dyn=100
+    - @3.625 DRUM snare 0.125 dyn=100
+    - @3.75 DRUM snare 0.125 dyn=100
+    - @3.875 DRUM snare 0.125 dyn=100
+    - @4.0 DRUM hihat_c 0.125 dyn=91
+    - @4.0 DRUM kick 0.125 dyn=114
+    - @4.0 DRUM tambourine 0.125 dyn=123
+    - @4.0 DRUM snare_electric 0.125 dyn=100
+    - @4.5 DRUM hihat_c 0.125 dyn=91
+  Bright Piano:
+    - @1.5 CHORD [Eb4,G4] 0.375 dyn=59
+    - @2.5 CHORD [Eb4,G4] 0.375 dyn=81
+    - @3.5 CHORD [Eb4,Ab4] 0.375 dyn=81
+    - @4.5 CHORD [Eb4,Ab4] 0.375 dyn=81
+
+BAR 14:
+  HARMONY: "Cm"
+  String Ensemble:
+    - @1.5 CHORD [A3,Eb4,A4] 0.375 dyn=63
+    - @2.5 CHORD [A3,Eb4,A4] 0.375 dyn=63
+    - @3.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=63
+    - @4.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=63
+  Tubular Bells:
+    - @1.0 NOTE A5 0.875 dyn=100
+    - @3.0 NOTE Ab5 0.875 dyn=100
+  Harpsichord:
+    - @1.5 CHORD [A3,Eb4,A4] 0.375 dyn=100
+    - @2.5 CHORD [A3,Eb4,A4] 0.375 dyn=100
+    - @3.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=100
+    - @4.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE C3 0.875 dyn=100
+    - @2.0 NOTE C3 0.875 dyn=100
+    - @3.0 NOTE C3 0.5 dyn=100
+    - @3.5 NOTE G2 0.5 dyn=100
+    - @4.0 NOTE C3 0.5 dyn=100
+  Saw Lead:
+    - @1.0 NOTE C3 0.875 dyn=85
+    - @1.5 NOTE C4 0.375 dyn=85 voice=2
+    - @2.0 NOTE C3 0.875 dyn=85
+    - @2.5 NOTE C4 0.375 dyn=85 voice=2
+    - @3.0 NOTE C3 0.5 dyn=85
+    - @3.5 NOTE G2 0.5 dyn=85
+    - @4.0 NOTE C3 0.875 dyn=85
+    - @4.5 NOTE C4 0.375 dyn=85 voice=2
+  Finger Bass:
+    - @1.0 NOTE C3 0.875 dyn=100
+    - @2.0 NOTE C3 0.875 dyn=100
+    - @3.0 NOTE C3 0.5 dyn=100
+    - @3.5 NOTE G2 0.5 dyn=100
+    - @4.0 NOTE C3 0.5 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM kick 0.125 dyn=114
+    - @1.0 DRUM hihat_c 0.125 dyn=91
+    - @1.5 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM snare_electric 0.125 dyn=100
+    - @2.0 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM kick 0.125 dyn=114
+    - @2.0 DRUM tambourine 0.125 dyn=123
+    - @2.5 DRUM hihat_c 0.125 dyn=91
+    - @3.0 DRUM kick 0.125 dyn=114
+    - @3.0 DRUM hihat_c 0.125 dyn=91
+    - @3.5 DRUM hihat_c 0.125 dyn=91
+    - @3.5 DRUM snare 0.125 dyn=100
+    - @3.625 DRUM snare 0.125 dyn=100
+    - @3.75 DRUM snare 0.125 dyn=100
+    - @3.875 DRUM snare 0.125 dyn=100
+    - @4.0 DRUM snare_electric 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=123
+    - @4.0 DRUM kick 0.125 dyn=114
+    - @4.0 DRUM hihat_c 0.125 dyn=91
+    - @4.5 DRUM hihat_c 0.125 dyn=91
+  Bright Piano:
+    - @1.5 CHORD [Eb4,A4] 0.375 dyn=81
+    - @2.5 CHORD [Eb4,A4] 0.375 dyn=81
+    - @3.5 NOTE C5 0.25 dyn=122
+    - @3.5 CHORD [Eb4,Ab4] 0.375 dyn=81 voice=2
+    - @3.75 NOTE D5 0.25 dyn=122
+    - @4.0 NOTE Eb5 0.25 dyn=122
+    - @4.5 CHORD [Eb4,Ab4] 0.375 dyn=81
+    - @4.5 NOTE C5 0.25 dyn=122 voice=2
+
+BAR 15:
+  HARMONY: "Cm"
+  String Ensemble:
+    - @1.5 CHORD [G3,Eb4,G4] 0.375 dyn=63
+    - @2.5 CHORD [G3,Eb4,G4] 0.375 dyn=63
+    - @3.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=63
+    - @4.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=63
+  Tubular Bells:
+    - @1.0 NOTE G5 0.875 dyn=100
+    - @3.0 NOTE Ab5 0.875 dyn=100
+  Harpsichord:
+    - @1.5 CHORD [G3,Eb4,G4] 0.375 dyn=100
+    - @2.5 CHORD [G3,Eb4,G4] 0.375 dyn=100
+    - @3.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=100
+    - @4.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE C3 0.875 dyn=100
+    - @2.0 NOTE C3 0.875 dyn=100
+    - @3.0 NOTE C3 0.875 dyn=100
+    - @4.0 NOTE C3 0.875 dyn=100
+  Saw Lead:
+    - @1.0 NOTE C3 0.875 dyn=85
+    - @1.5 NOTE C4 0.375 dyn=85 voice=2
+    - @2.0 NOTE C3 0.875 dyn=85
+    - @2.5 NOTE C4 0.375 dyn=85 voice=2
+    - @3.0 NOTE C3 0.875 dyn=85
+    - @3.5 NOTE C4 0.375 dyn=85 voice=2
+    - @4.0 NOTE C3 0.875 dyn=85
+    - @4.5 NOTE C4 0.375 dyn=85 voice=2
+  Finger Bass:
+    - @1.0 NOTE C3 0.875 dyn=100
+    - @2.0 NOTE C3 0.875 dyn=100
+    - @3.0 NOTE C3 0.875 dyn=100
+    - @4.0 NOTE C3 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM kick 0.125 dyn=114
+    - @1.0 DRUM crash_2 0.125 dyn=127
+    - @1.0 DRUM hihat_c 0.125 dyn=91
+    - @1.5 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM snare_electric 0.125 dyn=100
+    - @2.0 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM kick 0.125 dyn=114
+    - @2.0 DRUM tambourine 0.125 dyn=123
+    - @2.5 DRUM hihat_c 0.125 dyn=91
+    - @3.0 DRUM kick 0.125 dyn=114
+    - @3.0 DRUM hihat_c 0.125 dyn=91
+    - @3.5 DRUM hihat_c 0.125 dyn=91
+    - @3.5 DRUM snare 0.125 dyn=100
+    - @3.625 DRUM snare 0.125 dyn=100
+    - @3.75 DRUM snare 0.125 dyn=100
+    - @3.875 DRUM snare 0.125 dyn=100
+    - @4.0 DRUM hihat_c 0.125 dyn=91
+    - @4.0 DRUM kick 0.125 dyn=114
+    - @4.0 DRUM tambourine 0.125 dyn=123
+    - @4.0 DRUM snare_electric 0.125 dyn=100
+    - @4.5 DRUM hihat_c 0.125 dyn=91
+  Bright Piano:
+    - @1.5 CHORD [Eb4,G4] 0.375 dyn=81
+    - @2.5 CHORD [Eb4,G4] 0.375 dyn=81
+    - @3.5 CHORD [Eb4,Ab4] 0.375 dyn=81
+    - @4.5 CHORD [Eb4,Ab4] 0.375 dyn=81
+
+BAR 16:
+  HARMONY: "Cm"
+  String Ensemble:
+    - @1.5 CHORD [A3,Eb4,A4] 0.375 dyn=63
+    - @2.5 CHORD [A3,Eb4,A4] 0.375 dyn=63
+    - @3.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=63
+    - @4.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=63
+  Tubular Bells:
+    - @1.0 NOTE A5 0.875 dyn=100
+    - @3.0 NOTE Ab5 0.875 dyn=100
+  Harpsichord:
+    - @1.5 CHORD [A3,Eb4,A4] 0.375 dyn=100
+    - @2.5 CHORD [A3,Eb4,A4] 0.375 dyn=100
+    - @3.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=100
+    - @4.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE C3 0.875 dyn=100
+    - @2.0 NOTE C3 0.875 dyn=100
+    - @3.0 NOTE C3 0.5 dyn=100
+    - @3.5 NOTE G2 0.5 dyn=100
+    - @4.0 NOTE C3 0.5 dyn=100
+  Saw Lead:
+    - @1.0 NOTE C3 0.875 dyn=85
+    - @1.5 NOTE C4 0.375 dyn=85 voice=2
+    - @2.0 NOTE C3 0.875 dyn=85
+    - @2.5 NOTE C4 0.375 dyn=85 voice=2
+    - @3.0 NOTE C3 0.5 dyn=85
+    - @3.5 NOTE G2 0.5 dyn=85
+    - @4.0 NOTE C3 0.875 dyn=85
+    - @4.5 NOTE C4 0.375 dyn=85 voice=2
+  Finger Bass:
+    - @1.0 NOTE C3 0.875 dyn=100
+    - @2.0 NOTE C3 0.875 dyn=100
+    - @3.0 NOTE C3 0.5 dyn=100
+    - @3.5 NOTE G2 0.5 dyn=100
+    - @4.0 NOTE C3 0.5 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=91
+    - @1.0 DRUM kick 0.125 dyn=114
+    - @1.5 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM tambourine 0.125 dyn=123
+    - @2.0 DRUM kick 0.125 dyn=114
+    - @2.0 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM snare_electric 0.125 dyn=100
+    - @2.5 DRUM hihat_c 0.125 dyn=91
+    - @3.0 DRUM hihat_c 0.125 dyn=91
+    - @3.0 DRUM kick 0.125 dyn=114
+    - @3.5 DRUM hihat_c 0.125 dyn=91
+    - @3.5 DRUM snare 0.125 dyn=100
+    - @3.625 DRUM snare 0.125 dyn=100
+    - @3.75 DRUM snare 0.125 dyn=100
+    - @3.875 DRUM snare 0.125 dyn=100
+    - @4.0 DRUM hihat_c 0.125 dyn=91
+    - @4.0 DRUM kick 0.125 dyn=114
+    - @4.0 DRUM tambourine 0.125 dyn=123
+    - @4.0 DRUM snare_electric 0.125 dyn=100
+    - @4.5 DRUM hihat_c 0.125 dyn=91
+  Bright Piano:
+    - @1.5 CHORD [Eb4,A4] 0.375 dyn=81
+    - @2.5 CHORD [Eb4,A4] 0.375 dyn=81
+    - @3.5 NOTE C5 0.25 dyn=122
+    - @3.5 CHORD [Eb4,Ab4] 0.375 dyn=81 voice=2
+    - @3.75 NOTE F5 0.25 dyn=122
+    - @4.0 NOTE Eb5 0.25 dyn=122
+    - @4.5 CHORD [Eb4,Ab4] 0.375 dyn=81
+    - @4.5 NOTE D5 0.25 dyn=122 voice=2
+
+BAR 17:
+  HARMONY: "Eb"
+  HARMONY @3.0: "D"
+  Lead Sax:
+    - @1.0 MARK "Verse"
+    - @2.0 NOTE C4 0.375 dyn=127
+    - @2.5 NOTE G4 0.375 dyn=127
+    - @3.0 NOTE F#4 0.875 dyn=127
+    - @4.0 NOTE D4 0.5 dyn=127
+    - @4.5 NOTE D4 0.125 dyn=127
+    - @4.75 NOTE E4 0.125 dyn=127
+  Harpsichord:
+    - @1.0 CHORD [Eb4,G4,Bb4] 0.5 dyn=114
+    - @1.5 NOTE Bb3 0.5 dyn=114
+    - @2.0 NOTE Eb4 0.5 dyn=114
+    - @2.5 NOTE Bb3 0.5 dyn=114
+    - @3.0 CHORD [D4,F#4,A4] 0.5 dyn=114
+    - @3.5 CHORD [A3,D4] 0.5 dyn=114
+    - @4.0 NOTE F#4 0.5 dyn=114
+    - @4.5 NOTE D4 0.5 dyn=114
+  Electronic Drums:
+    - @1.0 BEND -8069
+    - @1.0 DRUM crash_2 0.125 dyn=127
+    - @1.0 DRUM snare 0.125 dyn=91
+    - @2.0 DRUM snare 0.125 dyn=91
+    - @3.0 DRUM snare_electric 0.125 dyn=91
+    - @4.5 DRUM snare 0.125 dyn=91
+    - @4.75 DRUM snare 0.125 dyn=91
+  Bright Piano:
+    - @1.0 CHORD [Eb3,G3,Bb3] 0.5 dyn=80
+    - @1.5 NOTE Bb2 0.5 dyn=80
+    - @2.0 NOTE Eb3 0.5 dyn=80
+    - @2.5 NOTE Bb2 0.5 dyn=80
+    - @3.0 CHORD [D3,F#3,A3] 0.5 dyn=80
+    - @3.5 CHORD [A2,D3] 0.5 dyn=80
+    - @4.0 NOTE F#3 0.5 dyn=80
+    - @4.5 NOTE D3 0.5 dyn=80
+  Seashore FX:
+    - @1.0 NOTE F2 4.0 dyn=100 tie=next
+
+BAR 18:
+  HARMONY: "G7"
+  HARMONY @3.0: "Cm"
+  Lead Sax:
+    - @1.0 NOTE F4 0.5 dyn=127
+    - @1.5 NOTE Eb4 0.5 dyn=127
+    - @2.0 NOTE D4 0.375 dyn=127
+    - @2.5 NOTE Eb4 0.5 dyn=127
+    - @3.0 NOTE C4 1.375 dyn=127
+  Harpsichord:
+    - @1.0 CHORD [F4,G4,B4] 0.5 dyn=114
+    - @1.5 NOTE D4 0.5 dyn=114
+    - @2.0 NOTE F4 0.5 dyn=114
+    - @2.5 NOTE D4 0.5 dyn=114
+    - @3.0 CHORD [C4,Eb4,G4] 0.5 dyn=114
+    - @3.5 NOTE Eb4 0.125 dyn=114
+    - @3.625 NOTE G4 0.125 dyn=114
+    - @3.75 NOTE Eb4 0.125 dyn=114
+    - @3.875 NOTE G4 0.125 dyn=114
+    - @4.0 NOTE Eb4 0.5 dyn=114
+    - @4.5 NOTE Bb3 0.5 dyn=114
+  Electronic Drums:
+    - @1.0 DRUM snare 0.125 dyn=91
+    - @2.5 DRUM snare 0.125 dyn=91
+    - @3.0 DRUM snare_electric 0.125 dyn=91
+  Bright Piano:
+    - @1.0 CHORD [F3,G3,B3] 0.5 dyn=80
+    - @1.5 NOTE D3 0.5 dyn=80
+    - @2.0 NOTE F3 0.5 dyn=80
+    - @2.5 NOTE D3 0.5 dyn=80
+    - @3.0 CHORD [C3,Eb3,G3] 0.5 dyn=80
+    - @3.5 NOTE Eb3 0.125 dyn=80
+    - @3.625 NOTE G3 0.125 dyn=80
+    - @3.75 NOTE Eb3 0.125 dyn=80
+    - @3.875 NOTE G3 0.125 dyn=80
+    - @4.0 NOTE Eb3 0.5 dyn=80
+    - @4.5 NOTE Bb2 0.5 dyn=80
+  Seashore FX:
+    - @1.0 NOTE F2 3.875 dyn=100
+
+BAR 19:
+  HARMONY: "Ab"
+  HARMONY @3.0: "Db"
+  Lead Sax:
+    - @1.0 NOTE Eb4 1.0 dyn=127
+    - @2.0 NOTE F4 0.5 dyn=127
+    - @2.5 NOTE G4 0.5 dyn=127
+    - @3.0 NOTE F4 0.75 dyn=127
+    - @4.0 NOTE Eb4 0.5 dyn=127
+    - @4.5 NOTE F4 0.25 dyn=127
+  Harpsichord:
+    - @1.0 CHORD [Ab3,C4,Eb4] 0.5 dyn=114
+    - @1.5 NOTE Ab3 0.5 dyn=114
+    - @2.0 NOTE C4 0.5 dyn=114
+    - @2.5 NOTE Ab3 0.5 dyn=114
+    - @3.0 CHORD [Db4,F4,Ab4] 0.5 dyn=114
+    - @3.5 NOTE Db4 0.5 dyn=114
+    - @4.0 NOTE F4 0.5 dyn=114
+    - @4.5 NOTE Db4 0.5 dyn=114
+  Electronic Drums:
+    - @1.0 DRUM ride 2.0 dyn=124
+    - @1.0 DRUM snare 0.125 dyn=91
+    - @1.0 DRUM china_cymbal 2.5 dyn=97
+    - @2.0 DRUM snare 0.125 dyn=91
+    - @3.0 DRUM snare_electric 0.125 dyn=91
+    - @3.5 DRUM china_cymbal 1.5 dyn=110 tie=next
+    - @4.5 DRUM snare 0.125 dyn=91
+    - @4.75 DRUM snare 0.125 dyn=91
+  Bright Piano:
+    - @1.0 CHORD [Ab2,C3,Eb3] 0.5 dyn=80
+    - @1.5 NOTE Ab2 0.5 dyn=80
+    - @2.0 NOTE C3 0.5 dyn=80
+    - @2.5 NOTE Ab2 0.5 dyn=80
+    - @3.0 CHORD [Db3,F3,Ab3] 0.5 dyn=80
+    - @3.5 NOTE Db3 0.5 dyn=80
+    - @4.0 NOTE F3 0.5 dyn=80
+    - @4.5 NOTE Db3 0.5 dyn=80
+  Seashore FX:
+    - @1.0 NOTE Bb2 4.0 dyn=100 tie=next
+
+BAR 20:
+  HARMONY: "F"
+  HARMONY @3.0: "G"
+  Lead Sax:
+    - @1.0 NOTE F4 1.0 dyn=127
+    - @2.0 NOTE Eb4 0.5 dyn=127
+    - @2.5 NOTE F4 0.25 dyn=127
+    - @3.0 NOTE G4 1.5 dyn=127
+  Harpsichord:
+    - @1.0 CHORD [F4,A4,C5] 0.5 dyn=114
+    - @1.5 NOTE D4 0.5 dyn=114
+    - @2.0 NOTE F4 0.5 dyn=114
+    - @2.5 NOTE D4 0.5 dyn=114
+    - @3.0 CHORD [B3,D4,G4] 0.5 dyn=114
+    - @3.5 NOTE C4 0.5 dyn=114
+    - @4.0 NOTE G4 0.5 dyn=114
+    - @4.5 NOTE D4 0.375 dyn=114
+  Electronic Drums:
+    - @1.0 DRUM china_cymbal 1.0 dyn=110
+    - @1.0 DRUM snare 0.125 dyn=91
+    - @1.0 DRUM crash 2.0 dyn=76
+    - @2.0 DRUM china_cymbal 2.0 dyn=124
+    - @2.5 DRUM snare 0.125 dyn=91
+    - @3.0 DRUM snare_electric 0.125 dyn=91
+    - @4.0 BEND 0
+    - @4.0 DRUM snare_electric 0.125 dyn=127
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM china_cymbal 1.0 dyn=124
+  Bright Piano:
+    - @1.0 CHORD [F3,A3,C4] 0.5 dyn=80
+    - @1.5 NOTE D3 0.5 dyn=80
+    - @2.0 NOTE F3 0.5 dyn=80
+    - @2.5 NOTE D3 0.5 dyn=80
+    - @3.0 CHORD [B2,D3,G3] 0.5 dyn=80
+    - @3.5 NOTE C3 0.5 dyn=80
+    - @4.0 NOTE G3 0.5 dyn=80
+    - @4.5 NOTE D3 0.5 dyn=80
+  Seashore FX:
+    - @1.0 NOTE Bb2 2.25 dyn=100
+    - @3.0 NOTE F#4 2.0 dyn=100 voice=2
+
+BAR 21:
+  HARMONY: "Cm"
+  HARMONY @3.0: "D"
+  Lead Sax:
+    - @1.0 MARK "Full Ensemble"
+    - @2.0 NOTE C4 0.375 dyn=127
+    - @2.5 NOTE G4 0.5 dyn=127
+    - @3.0 NOTE F#4 1.0 dyn=127
+    - @4.0 NOTE D4 0.375 dyn=127
+    - @4.5 NOTE D4 0.25 dyn=127
+    - @4.75 NOTE Eb4 0.25 dyn=127
+  Music Box:
+    - @2.0 NOTE C6 0.375 dyn=92
+    - @2.5 NOTE G6 0.5 dyn=92
+    - @3.0 NOTE F#6 1.0 dyn=92
+    - @4.0 NOTE D6 0.375 dyn=92
+    - @4.5 NOTE D6 0.25 dyn=92
+    - @4.75 NOTE Eb6 0.25 dyn=92
+  String Ensemble:
+    - @1.5 CHORD [G3,Eb4,G4] 0.25 dyn=100
+    - @2.5 CHORD [G3,Eb4,G4] 0.25 dyn=100
+    - @3.5 CHORD [F#3,D4,F#4] 0.25 dyn=100
+    - @4.5 CHORD [F#3,D4,F#4] 0.25 dyn=100
+  Harpsichord:
+    - @1.5 CHORD [G3,Eb4,G4] 0.25 dyn=100
+    - @2.5 CHORD [G3,Eb4,G4] 0.25 dyn=100
+    - @3.5 CHORD [F#3,D4,F#4] 0.25 dyn=100
+    - @4.5 CHORD [F#3,D4,F#4] 0.25 dyn=100
+  Pick Bass:
+    - @1.0 NOTE C2 0.75 dyn=100
+    - @2.0 NOTE C2 0.75 dyn=100
+    - @3.0 NOTE D2 0.75 dyn=100
+    - @4.0 NOTE D2 0.75 dyn=100
+  Saw Lead:
+    - @1.0 NOTE C3 0.5 dyn=100
+    - @1.5 CHORD [G3,Eb4,G4] 0.375 dyn=100
+    - @2.0 NOTE C3 0.5 dyn=100
+    - @2.5 CHORD [G3,Eb4,G4] 0.375 dyn=100
+    - @3.0 NOTE D3 0.5 dyn=100
+    - @3.5 CHORD [F#3,D4,F#4] 0.375 dyn=100
+    - @4.0 NOTE D3 0.5 dyn=100
+    - @4.5 CHORD [F#3,D4,F#4] 0.375 dyn=100
+  Finger Bass:
+    - @1.0 NOTE C2 0.75 dyn=100
+    - @2.0 NOTE C2 0.75 dyn=100
+    - @3.0 NOTE D2 0.75 dyn=100
+    - @4.0 NOTE D2 0.75 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM crash 0.125 dyn=127
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.0 DRUM snare_electric 0.125 dyn=122
+    - @2.0 DRUM [hihat_c,tambourine] 0.125 dyn=100
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM [hihat_c,tambourine] 0.125 dyn=100
+    - @4.0 DRUM snare_electric 0.125 dyn=122
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+  Bright Piano:
+    - @1.0 NOTE C3 0.5 dyn=100
+    - @1.5 CHORD [G3,Eb4,G4] 0.25 dyn=100
+    - @2.0 NOTE C3 0.5 dyn=100
+    - @2.5 CHORD [G3,Eb4,G4] 0.25 dyn=100
+    - @3.0 NOTE D3 0.5 dyn=100
+    - @3.5 CHORD [F#3,D4,F#4] 0.25 dyn=100
+    - @4.0 NOTE D3 0.5 dyn=100
+    - @4.5 CHORD [F#3,D4,F#4] 0.25 dyn=100
+
+BAR 22:
+  HARMONY: "G/B"
+  HARMONY @3.0: "Cm"
+  Lead Sax:
+    - @1.0 NOTE F4 0.5 dyn=127
+    - @1.5 NOTE Eb4 0.25 dyn=127
+    - @2.0 NOTE D4 0.5 dyn=127
+    - @2.5 NOTE Eb4 0.25 dyn=127
+    - @3.0 NOTE C4 1.0 dyn=127
+    - @4.5 NOTE C4 0.25 dyn=127
+    - @4.75 NOTE D4 0.25 dyn=127
+  Music Box:
+    - @1.0 NOTE F6 0.5 dyn=92
+    - @1.5 NOTE Eb6 0.25 dyn=92
+    - @2.0 NOTE D6 0.5 dyn=92
+    - @2.5 NOTE Eb6 0.25 dyn=92
+    - @3.0 NOTE C6 1.0 dyn=92
+    - @4.5 NOTE C6 0.25 dyn=92
+    - @4.75 NOTE D6 0.25 dyn=92
+  String Ensemble:
+    - @1.5 CHORD [B3,Eb4,G4,B4] 0.25 dyn=100
+    - @2.5 CHORD [B3,Eb4,G4,B4] 0.25 dyn=100
+    - @3.5 CHORD [C4,Eb4,G4] 0.25 dyn=100
+    - @4.5 CHORD [C4,Eb4,G4] 0.25 dyn=100
+  Harpsichord:
+    - @1.5 CHORD [B3,Eb4,G4,B4] 0.25 dyn=100
+    - @2.5 CHORD [B3,Eb4,G4,B4] 0.25 dyn=100
+    - @3.5 CHORD [C4,Eb4,G4] 0.25 dyn=100
+    - @4.5 CHORD [C4,Eb4,G4] 0.25 dyn=100
+  Pick Bass:
+    - @1.0 NOTE G1 0.75 dyn=100
+    - @2.0 NOTE G1 0.75 dyn=100
+    - @3.0 NOTE C2 0.75 dyn=100
+    - @4.0 NOTE C2 0.75 dyn=100
+  Saw Lead:
+    - @1.0 NOTE G2 0.5 dyn=100
+    - @1.5 CHORD [B2,G3,B3,Eb4] 0.375 dyn=100
+    - @2.0 NOTE G2 0.5 dyn=100
+    - @2.5 CHORD [B2,G3,B3,Eb4] 0.375 dyn=100
+    - @3.0 NOTE C3 0.5 dyn=100
+    - @3.5 CHORD [G3,C4,Eb4,G4] 0.375 dyn=100
+    - @4.0 NOTE C3 0.5 dyn=100
+    - @4.5 CHORD [G3,C4,Eb4,G4] 0.375 dyn=100
+  Finger Bass:
+    - @1.0 NOTE G1 0.75 dyn=100
+    - @2.0 NOTE G1 0.75 dyn=100
+    - @3.0 NOTE C2 0.75 dyn=100
+    - @4.0 NOTE C2 0.75 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.0 DRUM snare_electric 0.125 dyn=122
+    - @2.0 DRUM [hihat_c,tambourine] 0.125 dyn=100
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM [hihat_c,tambourine] 0.125 dyn=100
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM snare_electric 0.125 dyn=122
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+  Bright Piano:
+    - @1.0 NOTE G2 0.5 dyn=100
+    - @1.5 CHORD [G3,B3,Eb4] 0.25 dyn=100
+    - @1.5 NOTE B2 0.375 dyn=100 voice=2
+    - @2.0 NOTE G2 0.5 dyn=100
+    - @2.5 CHORD [G3,B3,Eb4] 0.25 dyn=100
+    - @2.5 NOTE B2 0.375 dyn=100 voice=2
+    - @3.0 NOTE C3 0.5 dyn=100
+    - @3.5 CHORD [G3,C4,Eb4,G4] 0.25 dyn=100
+    - @4.0 NOTE C3 0.5 dyn=100
+    - @4.5 CHORD [G3,C4,Eb4,G4] 0.25 dyn=100
+
+BAR 23:
+  HARMONY: "Ab"
+  HARMONY @3.0: "Bb"
+  Lead Sax:
+    - @1.0 NOTE Eb4 0.75 dyn=127
+    - @2.0 NOTE F4 0.5 dyn=127
+    - @2.5 NOTE G4 0.375 dyn=127
+    - @3.0 NOTE F4 0.5 dyn=127
+    - @3.5 NOTE Eb4 0.5 dyn=127
+    - @4.0 NOTE D4 0.5 dyn=127
+    - @4.5 NOTE Eb4 0.25 dyn=127
+  Music Box:
+    - @1.0 NOTE Eb6 0.75 dyn=92
+    - @2.0 NOTE F6 0.5 dyn=92
+    - @2.5 NOTE G6 0.375 dyn=92
+    - @3.0 NOTE F6 0.5 dyn=92
+    - @3.5 NOTE Eb6 0.5 dyn=92
+    - @4.0 NOTE D6 0.5 dyn=92
+    - @4.5 NOTE Eb6 0.25 dyn=92
+  String Ensemble:
+    - @1.5 CHORD [Eb3,Ab3,C4,Eb4] 0.25 dyn=100
+    - @2.5 CHORD [Eb3,Ab3,C4,Eb4] 0.25 dyn=100
+    - @3.5 CHORD [F3,Bb3,D4,F4] 0.25 dyn=100
+    - @4.5 CHORD [F3,Bb3,D4,F4] 0.25 dyn=100
+  Tubular Bells:
+    - @1.0 NOTE Eb5 0.875 dyn=100
+    - @3.0 NOTE F5 0.875 dyn=100
+  Harpsichord:
+    - @1.5 CHORD [Eb3,Ab3,C4,Eb4] 0.25 dyn=100
+    - @2.5 CHORD [Eb3,Ab3,C4,Eb4] 0.25 dyn=100
+    - @3.5 CHORD [F3,Bb3,D4,F4] 0.25 dyn=100
+    - @4.5 CHORD [F3,Bb3,D4,F4] 0.25 dyn=100
+  Pick Bass:
+    - @1.0 NOTE Ab1 0.75 dyn=100
+    - @2.0 NOTE Ab1 0.75 dyn=100
+    - @3.0 NOTE Bb1 0.75 dyn=100
+    - @4.0 NOTE Bb1 0.75 dyn=100
+  Saw Lead:
+    - @1.0 NOTE Ab2 0.5 dyn=100
+    - @1.5 CHORD [Eb3,Ab3,C4,Eb4] 0.375 dyn=100
+    - @2.0 NOTE Ab2 0.5 dyn=100
+    - @2.5 CHORD [Eb3,Ab3,C4,Eb4] 0.375 dyn=100
+    - @3.0 NOTE Bb2 0.5 dyn=100
+    - @3.5 CHORD [F3,Bb3,D4,F4] 0.375 dyn=100
+    - @4.0 NOTE Bb2 0.5 dyn=100
+    - @4.5 CHORD [F3,Bb3,D4,F4] 0.375 dyn=100
+  Finger Bass:
+    - @1.0 NOTE Ab1 0.75 dyn=100
+    - @2.0 NOTE Ab1 0.75 dyn=100
+    - @3.0 NOTE Bb1 0.75 dyn=100
+    - @4.0 NOTE Bb1 0.75 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM [hihat_c,tambourine] 0.125 dyn=100
+    - @2.0 DRUM snare_electric 0.125 dyn=122
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM [hihat_c,tambourine] 0.125 dyn=100
+    - @4.0 DRUM snare_electric 0.125 dyn=122
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+  Bright Piano:
+    - @1.0 NOTE Ab2 0.5 dyn=100
+    - @1.5 CHORD [Eb3,Ab3,C4,Eb4] 0.25 dyn=100
+    - @2.0 NOTE Ab2 0.5 dyn=100
+    - @2.5 CHORD [Eb3,Ab3,C4,Eb4] 0.25 dyn=100
+    - @3.0 NOTE Bb2 0.5 dyn=100
+    - @3.5 CHORD [F3,Bb3,D4,F4] 0.25 dyn=100
+    - @4.0 NOTE Bb2 0.5 dyn=100
+    - @4.5 CHORD [F3,Bb3,D4,F4] 0.25 dyn=100
+
+BAR 24:
+  HARMONY: "Cm"
+  Lead Sax:
+    - @1.0 NOTE C4 0.5 dyn=127
+    - @1.5 NOTE F4 0.5 dyn=127
+    - @2.0 NOTE G4 0.25 dyn=127
+    - @2.5 NOTE Bb4 0.5 dyn=127
+    - @3.0 NOTE C5 0.5 dyn=127
+  Music Box:
+    - @1.0 NOTE C6 0.5 dyn=92
+    - @1.5 NOTE F6 0.5 dyn=92
+    - @2.0 NOTE G6 0.25 dyn=92
+    - @2.5 NOTE Bb6 0.5 dyn=92
+    - @3.0 NOTE C7 0.5 dyn=92
+  Pick Bass:
+    - @1.0 NOTE C2 0.75 dyn=100
+    - @2.0 NOTE C2 0.5 dyn=100
+    - @2.5 NOTE G2 0.5 dyn=100
+    - @3.0 NOTE C2 0.875 dyn=100
+  Saw Lead:
+    - @1.5 NOTE C3 0.5 dyn=100
+    - @2.5 NOTE G3 0.5 dyn=100
+    - @3.0 NOTE C3 0.625 dyn=100
+  Finger Bass:
+    - @1.0 NOTE C2 0.75 dyn=100
+    - @2.0 NOTE C2 0.5 dyn=100
+    - @2.5 NOTE G2 0.5 dyn=100
+    - @3.0 NOTE C2 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM [hihat_c,tambourine] 0.125 dyn=100
+    - @1.5 DRUM tambourine 0.125 dyn=55
+    - @1.5 DRUM hihat_c 0.125 dyn=100
+    - @2.0 DRUM [hihat_c,tambourine] 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM tambourine 0.125 dyn=55
+    - @2.5 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM snare_electric 0.125 dyn=122
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM triangle_open 0.125 dyn=122
+    - @4.0 DRUM ride 0.125 dyn=127
+  Bright Piano:
+    - @1.0 CHORD [C4,C5] 0.375 dyn=100
+    - @1.5 CHORD [F4,F5] 0.375 dyn=100
+    - @2.0 CHORD [G4,G5] 0.375 dyn=100
+    - @2.5 CHORD [Bb4,Bb5] 0.375 dyn=100
+    - @3.0 CHORD [C5,C6] 0.375 dyn=100
+
+BAR 25:
+  HARMONY: "Fmaj7"
+  Lead Sax:
+    - @1.0 MARK "Chromatic Bridge"
+    - @1.0 NOTE E4 0.75 dyn=127
+    - @1.75 NOTE D4 0.75 dyn=127
+    - @2.5 NOTE C4 0.5 dyn=127
+    - @3.0 NOTE E4 0.75 dyn=127
+    - @4.5 NOTE C4 0.25 dyn=127
+    - @4.75 NOTE C4 0.25 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [C4,E4,A4,C5] 4.0 dyn=85
+  Pick Bass:
+    - @1.0 NOTE F2 1.5 dyn=100
+    - @2.5 NOTE F2 0.375 dyn=100
+    - @3.5 NOTE C2 0.5 dyn=100
+    - @4.0 NOTE F2 0.5 dyn=100
+    - @4.5 NOTE C2 0.5 dyn=100
+  Saw Lead:
+    - @1.0 NOTE C5 0.25 dyn=127
+    - @1.5 NOTE E4 0.25 dyn=127
+    - @2.0 NOTE A4 0.25 dyn=127
+    - @2.5 NOTE E4 0.25 dyn=127
+    - @3.0 NOTE C5 0.25 dyn=127
+    - @3.5 NOTE E4 0.25 dyn=127
+    - @4.0 NOTE A4 0.25 dyn=127
+    - @4.5 NOTE E4 0.25 dyn=127
+  Finger Bass:
+    - @1.0 NOTE F2 1.5 dyn=100
+    - @2.5 NOTE F2 0.375 dyn=100
+    - @3.5 NOTE C2 0.5 dyn=100
+    - @4.0 NOTE F2 0.5 dyn=100
+    - @4.5 NOTE C2 0.5 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=114
+    - @1.0 DRUM bell_tree 0.25 dyn=127
+    - @1.0 DRUM snare 0.125 dyn=105
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM crash 0.125 dyn=127
+    - @1.125 DRUM snare 0.125 dyn=100
+    - @1.25 DRUM hihat_c 0.125 dyn=85
+    - @1.25 DRUM snare 0.125 dyn=93
+    - @1.375 DRUM snare 0.125 dyn=83
+    - @1.5 DRUM snare 0.125 dyn=77
+    - @1.5 DRUM hihat_c 0.125 dyn=85
+    - @1.625 DRUM snare 0.125 dyn=74
+    - @1.75 DRUM hihat_c 0.125 dyn=85
+    - @1.75 DRUM snare 0.125 dyn=70
+    - @1.875 DRUM snare 0.125 dyn=67
+    - @2.0 DRUM hihat_c 0.125 dyn=114
+    - @2.0 DRUM bell_tree 0.25 dyn=94
+    - @2.0 DRUM snare 0.125 dyn=66
+    - @2.125 DRUM snare 0.125 dyn=69
+    - @2.25 DRUM snare 0.125 dyn=75
+    - @2.25 DRUM hihat_c 0.125 dyn=85
+    - @2.375 DRUM snare 0.125 dyn=82
+    - @2.5 DRUM hihat_c 0.125 dyn=85
+    - @2.5 DRUM snare 0.125 dyn=116
+    - @2.5 DRUM kick 0.125 dyn=108
+    - @2.75 DRUM hihat_c 0.125 dyn=85
+    - @3.0 DRUM bell_tree 0.25 dyn=61
+    - @3.0 DRUM hihat_c 0.125 dyn=114
+    - @3.25 DRUM hihat_c 0.125 dyn=85
+    - @3.5 DRUM hihat_c 0.125 dyn=85
+    - @3.5 DRUM snare_electric 0.125 dyn=62
+    - @3.75 DRUM [snare_electric,hihat_c] 0.125 dyn=85
+    - @4.0 DRUM bell_tree 0.25 dyn=43
+    - @4.0 DRUM hihat_c 0.125 dyn=114
+    - @4.0 DRUM snare_electric 0.125 dyn=116
+    - @4.25 DRUM hihat_c 0.125 dyn=85
+    - @4.5 DRUM hihat_c 0.125 dyn=85
+    - @4.5 DRUM kick 0.125 dyn=108
+    - @4.75 DRUM hihat_c 0.125 dyn=85
+  Bright Piano:
+    - @1.0 CHORD [E4,A4,C5] 1.875 dyn=127
+    - @3.0 NOTE C5 0.75 dyn=127
+    - @3.75 NOTE A4 0.625 dyn=127
+    - @4.5 NOTE E4 0.5 dyn=127
+
+BAR 26:
+  HARMONY: "Fm(maj7)"
+  Lead Sax:
+    - @1.0 NOTE D4 0.75 dyn=127
+    - @1.75 NOTE C4 0.75 dyn=127
+    - @2.5 NOTE B3 0.5 dyn=127
+    - @3.0 NOTE D4 1.0 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [C4,E4,Ab4,C5] 4.0 dyn=85
+  Pick Bass:
+    - @1.0 NOTE F2 1.5 dyn=100
+    - @2.5 NOTE F2 0.375 dyn=100
+    - @3.5 NOTE C2 0.5 dyn=100
+    - @4.0 NOTE F2 0.5 dyn=100
+    - @4.5 NOTE C2 0.5 dyn=100
+  Saw Lead:
+    - @1.0 NOTE C5 0.25 dyn=127
+    - @1.5 NOTE E4 0.25 dyn=127
+    - @2.0 NOTE Ab4 0.25 dyn=127
+    - @2.5 NOTE E4 0.25 dyn=127
+    - @3.0 NOTE C5 0.25 dyn=127
+    - @3.5 NOTE E4 0.25 dyn=127
+    - @4.0 NOTE Ab4 0.25 dyn=127
+    - @4.5 NOTE E4 0.25 dyn=127
+  Finger Bass:
+    - @1.0 NOTE F2 1.5 dyn=100
+    - @2.5 NOTE F2 0.375 dyn=100
+    - @3.5 NOTE C2 0.5 dyn=100
+    - @4.0 NOTE F2 0.5 dyn=100
+    - @4.5 NOTE C2 0.5 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM snare 0.125 dyn=105
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM hihat_c 0.125 dyn=114
+    - @1.125 DRUM snare 0.125 dyn=100
+    - @1.25 DRUM snare 0.125 dyn=93
+    - @1.25 DRUM hihat_c 0.125 dyn=85
+    - @1.375 DRUM snare 0.125 dyn=83
+    - @1.5 DRUM snare 0.125 dyn=77
+    - @1.5 DRUM hihat_c 0.125 dyn=85
+    - @1.625 DRUM snare 0.125 dyn=74
+    - @1.75 DRUM kick 0.125 dyn=108
+    - @1.75 DRUM snare 0.125 dyn=70
+    - @1.75 DRUM hihat_c 0.125 dyn=85
+    - @1.875 DRUM snare 0.125 dyn=67
+    - @2.0 DRUM snare 0.125 dyn=66
+    - @2.0 DRUM hihat_c 0.125 dyn=114
+    - @2.125 DRUM snare 0.125 dyn=69
+    - @2.25 DRUM snare 0.125 dyn=75
+    - @2.25 DRUM hihat_c 0.125 dyn=85
+    - @2.375 DRUM snare 0.125 dyn=82
+    - @2.5 DRUM snare 0.125 dyn=116
+    - @2.5 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_c 0.125 dyn=85
+    - @2.75 DRUM hihat_c 0.125 dyn=85
+    - @3.0 DRUM hihat_c 0.125 dyn=114
+    - @3.25 DRUM hihat_c 0.125 dyn=85
+    - @3.5 DRUM snare_electric 0.125 dyn=62
+    - @3.5 DRUM hihat_c 0.125 dyn=85
+    - @3.75 DRUM [snare_electric,hihat_c] 0.125 dyn=85
+    - @4.0 DRUM snare_electric 0.125 dyn=116
+    - @4.0 DRUM hihat_c 0.125 dyn=114
+    - @4.25 DRUM hihat_c 0.125 dyn=85
+    - @4.5 DRUM kick 0.125 dyn=108
+    - @4.5 DRUM hihat_c 0.125 dyn=85
+    - @4.75 DRUM hihat_c 0.125 dyn=85
+  Bright Piano:
+    - @1.0 CHORD [E4,Ab4,C5] 1.875 dyn=127
+    - @3.0 NOTE C5 0.75 dyn=127
+    - @3.75 NOTE Ab4 0.625 dyn=127
+    - @4.5 NOTE E4 0.5 dyn=127
+
+BAR 27:
+  HARMONY: "Em"
+  Lead Sax:
+    - @1.0 NOTE D4 0.75 dyn=127
+    - @1.75 NOTE D4 0.75 dyn=127
+    - @2.5 NOTE D4 0.5 dyn=127
+    - @3.0 NOTE D4 0.5 dyn=127
+    - @3.5 NOTE D4 0.5 dyn=127
+    - @4.0 NOTE E4 0.5 dyn=127
+    - @4.5 NOTE F4 0.25 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [B3,E4,G4,B4] 4.0 dyn=85
+  Pick Bass:
+    - @1.0 NOTE E2 1.5 dyn=100
+    - @2.5 NOTE E2 0.375 dyn=100
+    - @3.5 NOTE B1 0.5 dyn=100
+    - @4.0 NOTE E2 0.5 dyn=100
+    - @4.5 NOTE B1 0.5 dyn=100
+  Saw Lead:
+    - @1.0 NOTE B4 0.25 dyn=127
+    - @1.5 NOTE E4 0.25 dyn=127
+    - @2.0 NOTE G4 0.25 dyn=127
+    - @2.5 NOTE E4 0.25 dyn=127
+    - @3.0 NOTE B4 0.25 dyn=127
+    - @3.5 NOTE E4 0.25 dyn=127
+    - @4.0 NOTE G4 0.25 dyn=127
+    - @4.5 NOTE G4 0.25 dyn=127
+  Finger Bass:
+    - @1.0 NOTE E2 1.5 dyn=100
+    - @2.5 NOTE E2 0.375 dyn=100
+    - @3.5 NOTE B1 0.5 dyn=100
+    - @4.0 NOTE E2 0.5 dyn=100
+    - @4.5 NOTE B1 0.5 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM hihat_c 0.125 dyn=114
+    - @1.0 DRUM snare 0.125 dyn=105
+    - @1.125 DRUM snare 0.125 dyn=100
+    - @1.25 DRUM snare 0.125 dyn=93
+    - @1.25 DRUM hihat_c 0.125 dyn=85
+    - @1.375 DRUM snare 0.125 dyn=83
+    - @1.5 DRUM hihat_c 0.125 dyn=85
+    - @1.5 DRUM snare 0.125 dyn=77
+    - @1.625 DRUM snare 0.125 dyn=74
+    - @1.75 DRUM hihat_c 0.125 dyn=85
+    - @1.75 DRUM snare 0.125 dyn=70
+    - @1.875 DRUM snare 0.125 dyn=67
+    - @2.0 DRUM hihat_c 0.125 dyn=114
+    - @2.0 DRUM snare 0.125 dyn=66
+    - @2.125 DRUM snare 0.125 dyn=69
+    - @2.25 DRUM hihat_c 0.125 dyn=85
+    - @2.25 DRUM snare 0.125 dyn=75
+    - @2.375 DRUM snare 0.125 dyn=82
+    - @2.5 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_c 0.125 dyn=85
+    - @2.5 DRUM snare 0.125 dyn=116
+    - @2.75 DRUM hihat_c 0.125 dyn=85
+    - @3.0 DRUM hihat_c 0.125 dyn=114
+    - @3.25 DRUM hihat_c 0.125 dyn=85
+    - @3.5 DRUM hihat_c 0.125 dyn=85
+    - @3.5 DRUM snare_electric 0.125 dyn=62
+    - @3.75 DRUM [snare_electric,hihat_c] 0.125 dyn=85
+    - @4.0 DRUM snare_electric 0.125 dyn=116
+    - @4.0 DRUM hihat_c 0.125 dyn=114
+    - @4.25 DRUM hihat_c 0.125 dyn=85
+    - @4.5 DRUM kick 0.125 dyn=108
+    - @4.5 DRUM hihat_c 0.125 dyn=85
+    - @4.75 DRUM hihat_c 0.125 dyn=85
+  Bright Piano:
+    - @1.0 CHORD [E4,G4,B4] 1.875 dyn=127
+    - @3.0 NOTE B4 0.75 dyn=127
+    - @3.75 NOTE G4 0.625 dyn=127
+    - @4.5 NOTE E4 0.5 dyn=127
+
+BAR 28:
+  HARMONY: "Faug/A"
+  HARMONY @2.0: "A"
+  HARMONY @3.0: "A(add#11)"
+  HARMONY @4.0: "A"
+  Lead Sax:
+    - @1.0 NOTE F4 0.375 dyn=127
+    - @2.0 NOTE E4 0.375 dyn=127
+    - @3.0 NOTE Eb4 0.375 dyn=127
+    - @4.0 NOTE E4 0.375 dyn=127
+  Music Box:
+    - @1.0 CHORD [F5,F6] 0.5 dyn=92
+    - @2.0 CHORD [E5,E6] 0.5 dyn=92
+    - @3.0 CHORD [Eb5,Eb6] 0.5 dyn=92
+    - @4.0 CHORD [E5,E6] 0.5 dyn=92
+  String Ensemble:
+    - @1.0 CHORD [A3,Db4,F4] 0.25 dyn=104
+    - @2.0 CHORD [A3,Db4,E4] 0.25 dyn=104
+    - @3.0 CHORD [A3,Db4,Eb4] 0.25 dyn=104
+    - @4.0 CHORD [A3,Db4,E4] 0.25 dyn=104
+  Pick Bass:
+    - @1.0 NOTE A1 0.375 dyn=100
+    - @2.0 NOTE A1 0.375 dyn=100
+    - @3.0 NOTE A1 0.375 dyn=100
+    - @4.0 NOTE A1 0.375 dyn=100
+  Finger Bass:
+    - @1.0 NOTE A1 0.375 dyn=100
+    - @2.0 NOTE A1 0.375 dyn=100
+    - @3.0 NOTE A1 0.375 dyn=100
+    - @4.0 NOTE A1 0.375 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM tambourine 0.125 dyn=114
+    - @1.0 DRUM snare_electric 0.125 dyn=60
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @2.0 DRUM tambourine 0.125 dyn=114
+    - @2.0 DRUM snare_electric 0.125 dyn=60
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @3.0 DRUM tambourine 0.125 dyn=114
+    - @3.0 DRUM snare_electric 0.125 dyn=60
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM tambourine 0.125 dyn=114
+    - @4.0 DRUM snare_electric 0.125 dyn=60
+    - @4.0 DRUM kick 0.125 dyn=108
+  Bright Piano:
+    - @1.0 CHORD [A3,Db4,F4] 0.375 dyn=127
+    - @2.0 CHORD [A3,Db4,E4] 0.375 dyn=127
+    - @3.0 CHORD [A3,Db4,Eb4] 0.375 dyn=127
+    - @4.0 CHORD [A3,Db4,E4] 0.375 dyn=127
+
+BAR 29:
+  HARMONY: "Dm"
+  Lead Sax:
+    - @1.0 NOTE F4 0.375 dyn=127
+    - @1.75 NOTE F4 0.75 dyn=127
+    - @2.5 NOTE F4 0.375 dyn=127
+    - @3.0 NOTE F4 1.125 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [F3,A3,D4,F4] 3.375 dyn=104
+  Pick Bass:
+    - @1.0 NOTE D2 0.75 dyn=100
+    - @1.75 NOTE D2 0.75 dyn=100
+    - @2.5 NOTE D2 0.5 dyn=100
+    - @3.5 NOTE A2 0.5 dyn=100
+    - @4.0 NOTE D2 0.625 dyn=100
+  Saw Lead:
+    - @1.0 NOTE D2 0.5 dyn=127
+    - @1.75 NOTE D2 0.5 dyn=127
+    - @2.5 NOTE D2 0.5 dyn=127
+    - @3.5 NOTE A2 0.5 dyn=127
+    - @4.0 NOTE D2 0.625 dyn=127
+  Finger Bass:
+    - @1.0 NOTE D2 0.75 dyn=100
+    - @1.75 NOTE D2 0.75 dyn=100
+    - @2.5 NOTE D2 0.5 dyn=100
+    - @3.5 NOTE A2 0.5 dyn=100
+    - @4.0 NOTE D2 0.625 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=114
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM crash 0.125 dyn=127
+    - @1.5 DRUM hihat_o 0.125 dyn=114
+    - @2.0 DRUM hihat_c 0.125 dyn=114
+    - @2.0 DRUM snare_electric 0.125 dyn=85
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_o 0.125 dyn=114
+    - @3.0 DRUM hihat_c 0.125 dyn=114
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM [hihat_o,ride,tambourine] 0.125 dyn=114
+    - @3.5 DRUM clap 0.125 dyn=127
+    - @4.0 DRUM [hihat_c,ride,tambourine] 0.125 dyn=114
+    - @4.0 DRUM clap 0.125 dyn=127
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM snare_electric 0.125 dyn=85
+    - @4.5 DRUM hihat_o 0.125 dyn=114
+  Bright Piano:
+    - @1.0 CHORD [A3,D4,F4] 0.375 dyn=86
+    - @1.75 CHORD [A3,D4,F4] 0.375 dyn=86
+    - @2.5 CHORD [A3,D4,F4] 0.25 dyn=86
+    - @3.0 CHORD [A3,D4,F4] 1.0 dyn=86
+  Vibraphone:
+    - @1.0 NOTE F4 0.25 dyn=117
+    - @1.75 NOTE F4 0.25 dyn=117
+    - @2.5 NOTE F4 0.25 dyn=117
+    - @3.0 NOTE F4 0.375 dyn=116
+
+BAR 30:
+  HARMONY: "D/F#"
+  Lead Sax:
+    - @1.0 NOTE F#4 0.375 dyn=127
+    - @1.75 NOTE F#4 0.625 dyn=127
+    - @2.5 NOTE F#4 0.25 dyn=127
+    - @3.0 NOTE F#4 1.0 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [F#3,A3,D4,F#4] 3.375 dyn=104
+  Pick Bass:
+    - @1.0 NOTE F#2 0.75 dyn=100
+    - @1.75 NOTE F#2 0.75 dyn=100
+    - @2.5 NOTE F#2 0.5 dyn=100
+    - @3.5 NOTE A2 0.5 dyn=100
+    - @4.0 NOTE F#2 0.625 dyn=100
+  Saw Lead:
+    - @1.0 NOTE F#2 0.5 dyn=127
+    - @1.75 NOTE F#2 0.5 dyn=127
+    - @2.5 NOTE F#2 0.5 dyn=127
+    - @3.5 NOTE A2 0.5 dyn=127
+    - @4.0 NOTE F#2 0.75 dyn=127
+  Finger Bass:
+    - @1.0 NOTE F#2 0.75 dyn=100
+    - @1.75 NOTE F#2 0.75 dyn=100
+    - @2.5 NOTE F#2 0.5 dyn=100
+    - @3.5 NOTE A2 0.5 dyn=100
+    - @4.0 NOTE F#2 0.625 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM crash_2 0.125 dyn=127
+    - @1.0 DRUM hihat_c 0.125 dyn=114
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.5 DRUM hihat_o 0.125 dyn=114
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.0 DRUM hihat_c 0.125 dyn=114
+    - @2.0 DRUM snare_electric 0.125 dyn=85
+    - @2.5 DRUM hihat_o 0.125 dyn=114
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.0 DRUM hihat_c 0.125 dyn=114
+    - @3.5 DRUM [hihat_o,ride,tambourine] 0.125 dyn=114
+    - @3.5 DRUM clap 0.125 dyn=127
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM [hihat_c,ride,tambourine] 0.125 dyn=114
+    - @4.0 DRUM clap 0.125 dyn=127
+    - @4.0 DRUM snare_electric 0.125 dyn=85
+    - @4.5 DRUM hihat_o 0.125 dyn=114
+  Bright Piano:
+    - @1.0 CHORD [A3,D4,F#4] 0.375 dyn=86
+    - @1.75 CHORD [A3,D4,F#4] 0.375 dyn=86
+    - @2.5 CHORD [A3,D4,F#4] 0.25 dyn=86
+    - @3.0 CHORD [A3,D4,F#4] 1.0 dyn=86
+  Vibraphone:
+    - @1.0 NOTE F#4 0.25 dyn=117
+    - @1.75 NOTE F#4 0.25 dyn=117
+    - @2.5 NOTE F#4 0.25 dyn=117
+    - @3.0 NOTE F#4 0.375 dyn=116
+
+BAR 31:
+  Lead Sax:
+    - @1.0 NOTE G4 0.375 dyn=127
+    - @1.5 NOTE Ab4 0.375 dyn=127
+    - @2.0 NOTE G4 0.375 dyn=127
+    - @2.5 NOTE F4 0.375 dyn=127
+    - @3.0 NOTE G4 0.5 dyn=127
+    - @3.5 NOTE Ab4 0.375 dyn=127
+    - @4.0 NOTE G4 0.5 dyn=127
+    - @4.5 NOTE F4 0.375 dyn=127
+  Music Box:
+    - @1.0 NOTE G5 0.375 dyn=93
+    - @1.5 NOTE Ab5 0.375 dyn=93
+    - @2.0 NOTE G5 0.375 dyn=93
+    - @2.5 NOTE F5 0.375 dyn=93
+    - @3.0 NOTE G5 0.375 dyn=93
+    - @3.5 NOTE Ab5 0.375 dyn=93
+    - @4.0 NOTE G5 0.375 dyn=93
+    - @4.5 NOTE F5 0.375 dyn=93
+  Pick Bass:
+    - @1.0 NOTE G2 0.5 dyn=87
+    - @1.5 NOTE Ab2 0.5 dyn=87
+    - @2.0 NOTE G2 0.5 dyn=87
+    - @2.5 NOTE F2 0.5 dyn=87
+    - @3.0 NOTE G2 0.5 dyn=87
+    - @3.5 NOTE Ab2 0.5 dyn=87
+    - @4.0 NOTE G2 0.5 dyn=87
+    - @4.5 NOTE F2 0.5 dyn=87
+  Saw Lead:
+    - @1.0 NOTE G3 0.5 dyn=87
+    - @1.5 NOTE Ab3 0.5 dyn=87
+    - @2.0 NOTE G3 0.5 dyn=87
+    - @2.5 NOTE F3 0.5 dyn=87
+    - @3.0 NOTE G3 0.5 dyn=87
+    - @3.5 NOTE Ab3 0.5 dyn=87
+    - @4.0 NOTE G3 0.5 dyn=87
+    - @4.5 NOTE F3 0.5 dyn=87
+  Finger Bass:
+    - @1.0 NOTE G2 0.5 dyn=87
+    - @1.5 NOTE Ab2 0.5 dyn=87
+    - @2.0 NOTE G2 0.5 dyn=87
+    - @2.5 NOTE F2 0.5 dyn=87
+    - @3.0 NOTE G2 0.5 dyn=87
+    - @3.5 NOTE Ab2 0.5 dyn=87
+    - @4.0 NOTE G2 0.5 dyn=87
+    - @4.5 NOTE F2 0.5 dyn=87
+  Electronic Drums:
+    - @1.0 DRUM snare_electric 0.125 dyn=85
+    - @1.0 DRUM crash 0.125 dyn=127
+    - @1.0 DRUM kick 0.125 dyn=108
+  Bright Piano:
+    - @1.0 CHORD [G4,G5] 0.375 dyn=127
+    - @1.5 CHORD [Ab4,Ab5] 0.375 dyn=127
+    - @2.0 CHORD [G4,G5] 0.375 dyn=127
+    - @2.5 CHORD [F4,F5] 0.375 dyn=127
+    - @3.0 CHORD [G4,G5] 0.5 dyn=127
+    - @3.5 CHORD [Ab4,Ab5] 0.375 dyn=127
+    - @4.0 CHORD [G4,G5] 0.5 dyn=127
+    - @4.5 CHORD [F4,F5] 0.375 dyn=127
+  Vibraphone:
+    - @1.0 NOTE G5 0.375 dyn=116
+    - @1.5 NOTE Ab5 0.375 dyn=116
+    - @2.0 NOTE G5 0.375 dyn=116
+    - @2.5 NOTE F5 0.375 dyn=116
+    - @3.0 NOTE G5 0.375 dyn=116
+    - @3.5 NOTE Ab5 0.375 dyn=116
+    - @4.0 NOTE G5 0.375 dyn=116
+    - @4.5 NOTE F5 0.375 dyn=116
+
+BAR 32:
+  HARMONY: "G"
+  Lead Sax:
+    - @1.0 NOTE G4 3.875 dyn=127
+  Music Box:
+    - @1.0 NOTE G5 0.375 dyn=93
+  String Ensemble:
+    - @1.0 CHORD [G3,D4,G4] 4.0 dyn=104
+  Pick Bass:
+    - @1.0 NOTE G2 1.0 dyn=87
+    - @2.0 NOTE G1 0.875 dyn=100
+    - @3.0 NOTE G1 0.875 dyn=100
+    - @4.0 NOTE G1 0.875 dyn=100
+  Saw Lead:
+    - @1.0 CHORD [G2,G3] 3.125 dyn=87
+  Finger Bass:
+    - @1.0 NOTE G2 1.0 dyn=87
+    - @2.0 NOTE G1 0.875 dyn=100
+    - @3.0 NOTE G1 0.875 dyn=100
+    - @4.0 NOTE G1 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.0 DRUM snare_electric 0.125 dyn=32
+    - @2.5 DRUM snare_electric 0.125 dyn=51
+    - @3.0 DRUM snare_electric 0.125 dyn=57
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM snare_electric 0.125 dyn=71
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM snare_electric 0.125 dyn=82
+    - @4.5 DRUM snare_electric 0.125 dyn=104
+  Bright Piano:
+    - @1.0 CHORD [G4,G5] 3.875 dyn=127
+    - @2.0 CHORD [D2,G2,D3] 1.0 dyn=108 voice=2
+    - @3.0 CHORD [G2,D3,G3] 1.0 dyn=108 voice=2
+    - @4.0 CHORD [D2,G2,D3] 1.0 dyn=108 voice=2
+  Vibraphone:
+    - @1.0 NOTE G5 0.375 dyn=116
+
+BAR 33:
+  HARMONY: "Ab"
+  String Ensemble:
+    - @1.0 CHORD [Ab3,C4,Eb4,Ab4] 4.0 dyn=104
+  Pick Bass:
+    - @1.0 NOTE Ab1 4.0 dyn=100
+  Finger Bass:
+    - @1.0 NOTE Ab1 4.0 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM [kick,snare_electric,crash] 0.125 dyn=108
+    - @4.0 DRUM snare_electric 0.125 dyn=108
+  Bright Piano:
+    - @1.0 NOTE Ab3 0.333333333333 dyn=116
+    - @1.333333333333 NOTE C4 0.333333333333 dyn=116
+    - @1.666666666667 NOTE Eb4 0.333333333333 dyn=116
+    - @2.0 NOTE Ab4 0.333333333333 dyn=116
+    - @2.333333333333 NOTE C5 0.333333333333 dyn=116
+    - @2.666666666667 NOTE Eb5 0.333333333333 dyn=116
+    - @3.0 NOTE Eb5 0.333333333333 dyn=116
+    - @3.333333333333 NOTE C5 0.333333333333 dyn=116
+    - @3.666666666667 NOTE Ab4 0.333333333333 dyn=116
+    - @4.0 NOTE Eb4 0.333333333333 dyn=116
+    - @4.333333333333 NOTE C4 0.333333333333 dyn=116
+    - @4.666666666667 NOTE Ab3 0.333333333333 dyn=116
+  Orchestral Harp:
+    - @1.0 MARK "Harp Transition"
+    - @1.0 NOTE Ab4 0.333333333333 dyn=116
+    - @1.333333333333 NOTE C5 0.333333333333 dyn=116
+    - @1.666666666667 NOTE Eb5 0.333333333333 dyn=116
+    - @2.0 NOTE Ab5 0.333333333333 dyn=116
+    - @2.333333333333 NOTE C6 0.333333333333 dyn=116
+    - @2.666666666667 NOTE Eb6 0.333333333333 dyn=116
+    - @3.0 NOTE Eb6 0.333333333333 dyn=116
+    - @3.333333333333 NOTE C6 0.333333333333 dyn=116
+    - @3.666666666667 NOTE Ab5 0.333333333333 dyn=116
+    - @4.0 NOTE Eb5 0.333333333333 dyn=116
+    - @4.333333333333 NOTE C5 0.333333333333 dyn=116
+    - @4.666666666667 NOTE Ab4 0.333333333333 dyn=116
+  Seashore FX:
+    - @1.0 NOTE D3 4.0 dyn=100 tie=next
+
+BAR 34:
+  HARMONY: "Bb"
+  HARMONY @4.5: "Eb"
+  Lead Sax:
+    - @4.5 NOTE Bb3 0.5 dyn=127 tie=next
+  String Ensemble:
+    - @1.0 CHORD [Bb3,D4,F4,Bb4] 3.5 dyn=104
+    - @4.5 CHORD [Eb4,G4,Bb4,Eb5] 0.5 dyn=85 tie=next
+  Pick Bass:
+    - @1.0 NOTE Bb1 3.5 dyn=100
+    - @4.5 NOTE Eb2 0.5 dyn=100 tie=next
+  Saw Lead:
+    - @4.5 NOTE Eb3 0.5 dyn=100 tie=next
+  Finger Bass:
+    - @1.0 NOTE Bb1 3.5 dyn=100
+    - @4.5 NOTE Eb2 0.5 dyn=100 tie=next
+  Electronic Drums:
+    - @1.0 DRUM [kick,snare_electric,crash_2] 0.125 dyn=108
+    - @3.5 DRUM china_cymbal 1.0 dyn=127
+    - @4.5 DRUM snare_electric 0.125 dyn=100
+    - @4.5 DRUM [hihat_c,crash_2] 0.125 dyn=127
+    - @4.5 DRUM kick 0.125 dyn=108
+  Bright Piano:
+    - @1.0 NOTE Bb3 0.333333333333 dyn=116
+    - @1.333333333333 NOTE D4 0.333333333333 dyn=116
+    - @1.666666666667 NOTE F4 0.333333333333 dyn=116
+    - @2.0 NOTE Bb4 0.333333333333 dyn=116
+    - @2.333333333333 NOTE D5 0.333333333333 dyn=116
+    - @2.666666666667 NOTE F5 0.333333333333 dyn=116
+    - @3.0 NOTE F5 0.333333333333 dyn=116
+    - @3.333333333333 NOTE D5 0.333333333333 dyn=116
+    - @3.666666666667 NOTE Bb4 0.333333333333 dyn=116
+    - @4.0 NOTE F4 0.333333333333 dyn=116
+    - @4.5 CHORD [Eb3,G3,Bb3,Eb4] 0.5 dyn=102 tie=next
+  Vibraphone:
+    - @4.5 NOTE Bb4 0.5 dyn=127 tie=next
+  Orchestral Harp:
+    - @1.0 NOTE Bb4 0.333333333333 dyn=116
+    - @1.333333333333 NOTE D5 0.333333333333 dyn=116
+    - @1.666666666667 NOTE F5 0.333333333333 dyn=116
+    - @2.0 NOTE Bb5 0.333333333333 dyn=116
+    - @2.333333333333 NOTE D6 0.333333333333 dyn=116
+    - @2.666666666667 NOTE F6 0.333333333333 dyn=116
+    - @3.0 NOTE F6 0.333333333333 dyn=116
+    - @3.333333333333 NOTE D6 0.333333333333 dyn=116
+    - @3.666666666667 NOTE Bb5 0.333333333333 dyn=116
+    - @4.0 NOTE F5 0.333333333333 dyn=116
+    - @4.333333333333 NOTE D5 0.333333333333 dyn=116
+  Seashore FX:
+    - @1.0 NOTE D3 3.5 dyn=100
+    - @3.0 NOTE Bb4 1.5 dyn=127 voice=2
+
+BAR 35:
+  HARMONY: "Eb"
+  HARMONY @4.5: "G7"
+  Lead Sax:
+    - @1.0 MARK "Theme Reprise"
+    - @1.0 NOTE Bb3 0.5 dyn=127
+    - @1.5 NOTE Eb4 0.25 dyn=127
+    - @2.0 NOTE Eb4 0.5 dyn=127
+    - @2.5 NOTE F4 0.25 dyn=127
+    - @3.0 NOTE F4 0.75 dyn=127
+    - @3.75 NOTE G4 0.5 dyn=127
+    - @4.5 NOTE B3 0.5 dyn=127 tie=next
+  Music Box:
+    - @3.5 NOTE Bb5 0.25 dyn=92
+    - @3.75 NOTE Eb6 0.25 dyn=92
+    - @4.0 NOTE G6 0.25 dyn=92
+  String Ensemble:
+    - @1.0 CHORD [Eb4,G4,Bb4,Eb5] 3.5 dyn=85
+    - @4.5 CHORD [D4,G4,B4,D5,F5] 0.5 dyn=85 tie=next
+  Harpsichord:
+    - @1.5 CHORD [Bb3,Eb4,G4,Bb4] 0.375 dyn=100
+    - @2.5 CHORD [Bb3,Eb4,G4,Bb4] 0.375 dyn=100
+    - @3.5 CHORD [Bb3,Eb4,G4,Bb4] 0.375 dyn=100
+    - @4.5 CHORD [B3,D4,G4,B4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE Eb2 0.5 dyn=100
+    - @1.5 NOTE Eb2 0.25 dyn=100
+    - @2.0 NOTE Eb2 0.5 dyn=100
+    - @2.5 NOTE Eb2 0.5 dyn=100
+    - @3.0 NOTE Eb2 0.5 dyn=100
+    - @3.5 NOTE Bb1 0.5 dyn=100
+    - @4.0 NOTE Eb2 0.5 dyn=100
+    - @4.5 NOTE G2 0.5 dyn=100 tie=next
+  Saw Lead:
+    - @1.0 NOTE Eb3 0.375 dyn=100
+    - @1.5 NOTE Eb4 0.5 dyn=100
+    - @2.0 NOTE Eb3 0.75 dyn=100
+    - @2.5 NOTE Eb4 0.5 dyn=100 voice=2
+    - @3.0 NOTE Eb3 0.75 dyn=100
+    - @3.5 NOTE Eb4 0.5 dyn=100 voice=2
+    - @4.0 NOTE Eb3 0.75 dyn=100
+    - @4.5 NOTE G3 0.5 dyn=100 voice=2
+  Finger Bass:
+    - @1.0 NOTE Eb2 0.5 dyn=100
+    - @1.5 NOTE Eb2 0.25 dyn=100
+    - @2.0 NOTE Eb2 0.5 dyn=100
+    - @2.5 NOTE Eb2 0.5 dyn=100
+    - @3.0 NOTE Eb2 0.5 dyn=100
+    - @3.5 NOTE Bb1 0.5 dyn=100
+    - @4.0 NOTE Eb2 0.5 dyn=100
+    - @4.5 NOTE G2 0.5 dyn=100 tie=next
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.0 DRUM percussion_fx 0.25 dyn=127
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM percussion_fx 0.25 dyn=127
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+    - @4.5 DRUM crash 0.125 dyn=127
+  Bright Piano:
+    - @1.0 CHORD [Eb3,G3,Bb3,Eb4] 0.5 dyn=102
+    - @1.5 NOTE G2 0.5 dyn=102
+    - @2.0 CHORD [Eb3,G3,Bb3,Eb4] 0.75 dyn=102
+    - @2.5 NOTE G2 0.5 dyn=102 voice=2
+    - @3.0 CHORD [Eb3,G3,Bb3,Eb4] 0.75 dyn=102
+    - @3.75 CHORD [G3,Bb3,Eb4,G4] 0.75 dyn=102
+    - @4.5 CHORD [D3,G3,B3,D4] 0.5 dyn=102 tie=next
+  Vibraphone:
+    - @1.0 NOTE Bb4 0.5 dyn=127
+    - @1.5 NOTE Eb5 0.25 dyn=127
+    - @2.0 NOTE Eb5 0.5 dyn=127
+    - @2.5 NOTE F5 0.25 dyn=127
+    - @3.0 NOTE F5 0.75 dyn=127
+    - @3.75 NOTE G5 0.5 dyn=127
+    - @4.5 NOTE B4 0.5 dyn=127 tie=next
+
+BAR 36:
+  HARMONY: "G7"
+  HARMONY @4.5: "Cm"
+  Lead Sax:
+    - @1.0 NOTE B3 0.25 dyn=127
+    - @1.5 NOTE Eb4 0.25 dyn=127
+    - @2.0 NOTE Eb4 0.5 dyn=127
+    - @2.5 NOTE F4 0.25 dyn=127
+    - @3.0 NOTE F4 0.75 dyn=127
+    - @3.75 NOTE G4 0.5 dyn=127
+    - @4.5 NOTE G4 0.5 dyn=127 tie=next
+  Music Box:
+    - @3.5 NOTE B5 0.25 dyn=92
+    - @3.75 NOTE D6 0.25 dyn=92
+    - @4.0 NOTE G6 0.25 dyn=92
+  String Ensemble:
+    - @1.0 CHORD [D4,G4,B4,D5,F5] 3.5 dyn=85
+    - @4.5 CHORD [Eb4,G4,C5,Eb5] 0.5 dyn=85 tie=next
+  Harpsichord:
+    - @1.5 CHORD [B3,D4,G4,B4] 0.375 dyn=100
+    - @2.5 CHORD [B3,D4,G4,B4] 0.375 dyn=100
+    - @3.5 CHORD [B3,D4,G4,B4] 0.375 dyn=100
+    - @4.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE G2 0.5 dyn=100
+    - @1.5 NOTE G2 0.5 dyn=100
+    - @2.5 NOTE G2 0.5 dyn=100
+    - @3.0 NOTE G2 0.5 dyn=100
+    - @3.5 NOTE D2 0.5 dyn=100
+    - @4.0 NOTE G2 0.5 dyn=100
+    - @4.5 NOTE C2 0.5 dyn=100 tie=next
+  Saw Lead:
+    - @1.0 NOTE G2 0.75 dyn=100
+    - @1.5 NOTE G3 0.5 dyn=100 voice=2
+    - @2.0 NOTE G2 0.75 dyn=100
+    - @2.5 NOTE G3 0.5 dyn=100 voice=2
+    - @3.0 NOTE G2 0.75 dyn=100
+    - @3.5 NOTE D4 0.5 dyn=100 voice=2
+    - @4.0 NOTE B3 0.5 dyn=100
+    - @4.5 NOTE C4 0.5 dyn=100
+  Finger Bass:
+    - @1.0 NOTE G2 0.5 dyn=100
+    - @1.5 NOTE G2 0.5 dyn=100
+    - @2.5 NOTE G2 0.5 dyn=100
+    - @3.0 NOTE G2 0.5 dyn=100
+    - @3.5 NOTE D2 0.5 dyn=100
+    - @4.0 NOTE G2 0.5 dyn=100
+    - @4.5 NOTE C2 0.5 dyn=100 tie=next
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.0 DRUM percussion_fx 0.25 dyn=127
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM percussion_fx 0.25 dyn=127
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+    - @4.5 DRUM crash_2 0.125 dyn=127
+  Bright Piano:
+    - @1.0 CHORD [D3,G3,B3,D4] 0.25 dyn=102
+    - @1.5 NOTE G2 0.5 dyn=102
+    - @2.0 CHORD [D3,G3,B3,D4] 0.75 dyn=102
+    - @2.5 NOTE G2 0.5 dyn=102 voice=2
+    - @3.0 CHORD [D3,G3,B3,D4] 0.75 dyn=102
+    - @3.75 CHORD [G3,B3,D4,G4] 0.75 dyn=102
+    - @4.5 CHORD [Eb3,G3,C4,Eb4] 0.5 dyn=102 tie=next
+  Vibraphone:
+    - @1.0 NOTE B4 0.25 dyn=127
+    - @1.5 NOTE Eb5 0.25 dyn=127
+    - @2.0 NOTE Eb5 0.5 dyn=127
+    - @2.5 NOTE F5 0.25 dyn=127
+    - @3.0 NOTE F5 0.75 dyn=127
+    - @3.75 NOTE G5 0.5 dyn=127
+    - @4.5 NOTE G5 0.5 dyn=127 tie=next
+
+BAR 37:
+  HARMONY: "Cm"
+  Lead Sax:
+    - @1.0 NOTE G4 0.5 dyn=127
+    - @1.5 NOTE F4 0.5 dyn=127
+    - @2.0 NOTE G4 0.5 dyn=127
+    - @2.5 NOTE F4 0.5 dyn=127
+    - @3.0 NOTE G4 0.5 dyn=127
+    - @3.5 NOTE F4 0.5 dyn=127
+    - @4.0 NOTE G4 0.5 dyn=127
+    - @4.5 NOTE C5 0.5 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [Eb4,G4,C5,Eb5] 4.0 dyn=85
+  Harpsichord:
+    - @1.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+    - @2.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+    - @3.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+    - @4.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE C2 0.5 dyn=100
+    - @1.5 NOTE C2 0.5 dyn=100
+    - @2.0 NOTE C2 0.875 dyn=100
+    - @3.0 NOTE C2 0.5 dyn=100
+    - @3.5 NOTE G2 0.5 dyn=100
+    - @4.0 NOTE C2 1.0 dyn=100
+  Saw Lead:
+    - @1.0 NOTE C3 0.75 dyn=100
+    - @1.5 NOTE C4 0.5 dyn=100 voice=2
+    - @2.0 NOTE C3 0.75 dyn=100
+    - @2.5 NOTE C4 0.5 dyn=100 voice=2
+    - @3.0 NOTE C3 0.75 dyn=100
+    - @3.5 NOTE G3 0.5 dyn=100 voice=2
+    - @4.0 NOTE C3 0.75 dyn=100
+    - @4.5 NOTE G3 0.5 dyn=100 voice=2
+  Finger Bass:
+    - @1.0 NOTE C2 0.5 dyn=100
+    - @1.5 NOTE C2 0.5 dyn=100
+    - @2.0 NOTE C2 0.875 dyn=100
+    - @3.0 NOTE C2 0.5 dyn=100
+    - @3.5 NOTE G2 0.5 dyn=100
+    - @4.0 NOTE C2 1.0 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM percussion_fx 0.25 dyn=127
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @4.0 DRUM percussion_fx 0.25 dyn=127
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+  Bright Piano:
+    - @1.0 CHORD [Eb3,G3,C4,Eb4] 0.25 dyn=102
+    - @1.5 NOTE G2 0.5 dyn=102
+    - @2.0 CHORD [Eb3,G3,C4,Eb4] 0.75 dyn=102
+    - @2.5 NOTE G2 0.5 dyn=102 voice=2
+    - @3.0 CHORD [Eb3,G3,C4,Eb4] 0.5 dyn=102
+    - @3.5 CHORD [D3,G3,Bb3,D4] 0.5 dyn=102
+    - @4.0 CHORD [Eb3,G3,C4,Eb4] 0.875 dyn=102
+  Vibraphone:
+    - @1.0 NOTE G5 0.5 dyn=127
+    - @1.5 NOTE F5 0.5 dyn=127
+    - @2.0 NOTE G5 0.5 dyn=127
+    - @2.5 NOTE F5 0.5 dyn=127
+    - @3.0 NOTE G5 0.5 dyn=127
+    - @3.5 NOTE F5 0.5 dyn=127
+    - @4.0 NOTE G5 0.5 dyn=127
+    - @4.5 NOTE C6 0.5 dyn=127
+
+BAR 38:
+  HARMONY: "Bbm"
+  HARMONY @3.0: "Eb"
+  Lead Sax:
+    - @1.0 NOTE Bb4 2.0 dyn=127
+    - @4.5 NOTE Eb4 0.25 dyn=127
+    - @4.75 NOTE Eb4 0.25 dyn=127
+  Music Box:
+    - @1.0 NOTE G6 0.375 dyn=92
+    - @2.0 NOTE F6 0.375 dyn=92
+    - @3.0 NOTE Eb6 0.375 dyn=92
+    - @4.0 NOTE F6 0.375 dyn=92
+    - @4.5 NOTE Eb6 0.125 dyn=92
+    - @4.75 NOTE Eb6 0.125 dyn=92
+  String Ensemble:
+    - @1.0 CHORD [Db4,F4,Bb4,Db5] 2.0 dyn=85
+    - @3.0 CHORD [Eb4,G4,Bb4,Eb5] 2.0 dyn=85
+  Harpsichord:
+    - @1.5 CHORD [Bb3,Db4,F4,Bb4] 0.375 dyn=100
+    - @2.5 CHORD [Bb3,Db4,F4,Bb4] 0.375 dyn=100
+    - @3.5 CHORD [Bb3,Eb4,G4,Bb4] 0.375 dyn=100
+    - @4.5 CHORD [Bb3,Eb4,G4,Bb4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE Bb1 0.875 dyn=100
+    - @2.0 NOTE Bb1 0.875 dyn=100
+    - @3.0 NOTE Eb2 0.875 dyn=100
+    - @4.0 NOTE Eb2 0.875 dyn=100
+  Accordion:
+    - @1.0 NOTE Db4 1.0 dyn=80
+    - @2.0 NOTE Eb4 1.0 dyn=80
+    - @3.0 NOTE F4 1.0 dyn=80
+    - @4.0 NOTE G4 1.0 dyn=80
+  Saw Lead:
+    - @1.0 NOTE Bb2 0.75 dyn=100
+    - @1.5 NOTE Bb3 0.375 dyn=100 voice=2
+    - @2.0 NOTE Bb2 0.75 dyn=100
+    - @2.5 NOTE Bb3 0.375 dyn=100 voice=2
+    - @3.0 NOTE Eb3 0.75 dyn=100
+    - @3.5 NOTE Eb4 0.375 dyn=100 voice=2
+    - @4.0 NOTE Eb3 0.75 dyn=100
+    - @4.5 NOTE Eb4 0.375 dyn=100 voice=2
+  Finger Bass:
+    - @1.0 NOTE Bb1 0.875 dyn=100
+    - @2.0 NOTE Bb1 0.875 dyn=100
+    - @3.0 NOTE Eb2 0.875 dyn=100
+    - @4.0 NOTE Eb2 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM crash 0.125 dyn=127
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+  Bright Piano:
+    - @1.0 CHORD [Bb1,Db4,F4,Bb4] 0.875 dyn=102
+    - @1.0 NOTE G5 0.958333333333 dyn=116 voice=2
+    - @2.0 NOTE F5 0.958333333333 dyn=116
+    - @2.0 CHORD [Bb1,Db4,F4,Bb4] 0.875 dyn=102 voice=2
+    - @3.0 CHORD [Eb2,Eb4,G4,Bb4] 0.875 dyn=102
+    - @3.0 NOTE Eb5 0.958333333333 dyn=116 voice=2
+    - @4.0 CHORD [Eb2,Eb4,G4,Bb4] 0.875 dyn=102
+    - @4.0 NOTE F5 0.958333333333 dyn=116 voice=2
+  Vibraphone:
+    - @1.0 NOTE Bb5 2.0 dyn=127
+
+BAR 39:
+  HARMONY: "Ab"
+  HARMONY @3.0: "Bb"
+  Lead Sax:
+    - @1.0 NOTE Eb4 0.75 dyn=127
+    - @2.0 NOTE Ab4 0.5 dyn=127
+    - @2.5 NOTE Bb4 0.5 dyn=127
+    - @3.0 NOTE Ab4 0.5 dyn=127
+    - @3.5 NOTE G4 0.375 dyn=127
+    - @4.0 NOTE F4 0.5 dyn=127
+    - @4.5 NOTE Eb4 0.5 dyn=127
+  Music Box:
+    - @1.0 NOTE Eb6 0.125 dyn=92
+    - @2.0 NOTE Bb6 0.5 dyn=96
+    - @3.0 NOTE Ab6 0.5 dyn=96
+    - @3.5 NOTE G6 0.375 dyn=96
+    - @4.0 NOTE F6 0.5 dyn=96
+    - @4.5 NOTE Eb6 0.5 dyn=96
+  String Ensemble:
+    - @1.0 CHORD [Eb4,Ab4,C5,Eb5] 2.0 dyn=73
+    - @3.0 CHORD [F4,Bb4,D5,F5] 2.0 dyn=73
+  Harpsichord:
+    - @1.5 CHORD [C4,Eb4,Ab4,C5] 0.375 dyn=100
+    - @2.5 CHORD [C4,Eb4,Ab4,C5] 0.375 dyn=100
+    - @3.5 CHORD [Bb3,D4,F4,Bb4] 0.375 dyn=100
+    - @4.5 CHORD [Bb3,D4,F4,Bb4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE Ab2 0.875 dyn=100
+    - @2.0 NOTE Ab2 0.875 dyn=100
+    - @3.0 NOTE Bb2 0.875 dyn=100
+    - @4.0 NOTE Bb2 0.875 dyn=100
+  Saw Lead:
+    - @1.0 NOTE Ab2 0.75 dyn=100
+    - @1.5 NOTE Ab3 0.375 dyn=100 voice=2
+    - @2.0 NOTE Ab2 0.75 dyn=100
+    - @2.5 NOTE Ab3 0.375 dyn=100 voice=2
+    - @3.0 NOTE Bb2 0.75 dyn=100
+    - @3.5 NOTE Bb3 0.375 dyn=100 voice=2
+    - @4.0 NOTE Bb2 0.75 dyn=100
+    - @4.5 NOTE Bb3 0.375 dyn=100 voice=2
+  Finger Bass:
+    - @1.0 NOTE Ab2 0.875 dyn=100
+    - @2.0 NOTE Ab2 0.875 dyn=100
+    - @3.0 NOTE Bb2 0.875 dyn=100
+    - @4.0 NOTE Bb2 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM crash_2 0.125 dyn=127
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+  Bright Piano:
+    - @1.0 NOTE Ab2 0.875 dyn=102
+    - @1.0 NOTE Eb6 0.25 dyn=77 voice=2
+    - @1.25 NOTE Ab5 0.25 dyn=77 voice=2
+    - @1.5 CHORD [Eb4,Ab4,C5] 0.5 dyn=102 voice=2
+    - @1.5 NOTE C6 0.25 dyn=77 voice=3
+    - @1.75 NOTE Ab5 0.25 dyn=77 voice=3
+    - @2.0 NOTE Ab2 0.875 dyn=102
+    - @2.0 NOTE Eb6 0.25 dyn=77 voice=2
+    - @2.25 NOTE Ab5 0.25 dyn=77 voice=2
+    - @2.5 NOTE C6 0.25 dyn=77 voice=2
+    - @2.5 CHORD [Eb4,Ab4,C5] 0.5 dyn=102 voice=3
+    - @2.75 NOTE Ab5 0.25 dyn=77 voice=2
+    - @3.0 NOTE Bb2 0.875 dyn=102
+    - @3.0 NOTE F6 0.25 dyn=77 voice=2
+    - @3.25 NOTE Bb5 0.25 dyn=77 voice=2
+    - @3.5 NOTE D6 0.25 dyn=77 voice=2
+    - @3.5 CHORD [F4,Bb4,D5] 0.5 dyn=102 voice=3
+    - @3.75 NOTE Bb5 0.25 dyn=77 voice=2
+    - @4.0 NOTE Bb2 0.875 dyn=102
+    - @4.0 NOTE F6 0.25 dyn=77 voice=2
+    - @4.25 NOTE Bb5 0.25 dyn=77 voice=2
+    - @4.5 CHORD [F4,Bb4,D5] 0.5 dyn=102 voice=2
+    - @4.5 NOTE D6 0.25 dyn=77 voice=3
+    - @4.75 NOTE Bb5 0.25 dyn=77 voice=3
+
+BAR 40:
+  HARMONY: "G/B"
+  HARMONY @3.0: "Cm"
+  Lead Sax:
+    - @1.0 NOTE G4 1.0 dyn=127
+    - @2.0 NOTE F4 0.875 dyn=127
+    - @3.0 NOTE D4 0.5 dyn=127
+    - @3.5 NOTE Eb4 0.375 dyn=127
+    - @4.0 NOTE Eb4 0.5 dyn=127
+  Music Box:
+    - @1.0 NOTE G6 1.0 dyn=96
+    - @2.0 NOTE F6 0.875 dyn=96
+    - @3.0 NOTE D6 0.5 dyn=96
+    - @3.5 NOTE Eb6 0.375 dyn=96
+    - @4.0 NOTE Eb6 0.5 dyn=96
+  String Ensemble:
+    - @1.0 CHORD [G4,B4,D5,G5] 2.0 dyn=73
+    - @3.0 CHORD [G4,C5,Eb5,G5] 2.0 dyn=73
+  Harpsichord:
+    - @1.5 CHORD [B3,D4,G4,B4] 0.375 dyn=100
+    - @2.5 CHORD [B3,D4,G4,B4] 0.375 dyn=100
+    - @3.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+    - @4.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE G2 0.875 dyn=100
+    - @2.0 NOTE G2 0.875 dyn=100
+    - @3.0 NOTE C3 0.875 dyn=100
+    - @4.0 NOTE C3 0.875 dyn=100
+  Accordion:
+    - @1.0 NOTE G4 1.0 dyn=80
+    - @2.0 NOTE F4 1.0 dyn=80
+    - @3.0 NOTE Eb4 1.0 dyn=80
+    - @4.0 NOTE G3 0.25 dyn=80
+    - @4.25 NOTE Ab3 0.25 dyn=80
+    - @4.5 NOTE Bb3 0.25 dyn=80
+    - @4.75 NOTE B3 0.25 dyn=80
+  Saw Lead:
+    - @1.0 NOTE G2 0.75 dyn=100
+    - @1.5 NOTE G3 0.375 dyn=100 voice=2
+    - @2.0 NOTE G2 0.75 dyn=100
+    - @2.5 NOTE G3 0.375 dyn=100 voice=2
+    - @3.0 NOTE C3 0.75 dyn=100
+    - @3.5 NOTE C4 0.375 dyn=100 voice=2
+    - @4.0 NOTE C3 0.75 dyn=100
+    - @4.5 NOTE C4 0.375 dyn=100 voice=2
+  Finger Bass:
+    - @1.0 NOTE G2 0.875 dyn=100
+    - @2.0 NOTE G2 0.875 dyn=100
+    - @3.0 NOTE C3 0.875 dyn=100
+    - @4.0 NOTE C3 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM crash 0.125 dyn=127
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+  Bright Piano:
+    - @1.0 NOTE G2 0.875 dyn=102
+    - @1.0 NOTE G6 0.25 dyn=77 voice=2
+    - @1.25 NOTE Bb5 0.25 dyn=77 voice=2
+    - @1.5 CHORD [G4,B4,D5] 0.5 dyn=102 voice=2
+    - @1.5 NOTE D6 0.25 dyn=77 voice=3
+    - @1.75 NOTE Bb5 0.25 dyn=77 voice=3
+    - @2.0 NOTE G2 0.875 dyn=102
+    - @2.0 NOTE F6 0.25 dyn=77 voice=2
+    - @2.25 NOTE Bb5 0.25 dyn=77 voice=2
+    - @2.5 NOTE D6 0.25 dyn=77 voice=2
+    - @2.5 CHORD [G4,B4,D5] 0.5 dyn=102 voice=3
+    - @2.75 NOTE Bb5 0.25 dyn=77 voice=2
+    - @3.0 NOTE C3 0.875 dyn=102
+    - @3.0 NOTE G6 0.25 dyn=77 voice=2
+    - @3.25 NOTE C6 0.25 dyn=77 voice=2
+    - @3.5 CHORD [G4,C5,Eb5] 0.5 dyn=102 voice=2
+    - @3.5 NOTE Eb6 0.25 dyn=77 voice=3
+    - @3.75 NOTE C6 0.25 dyn=77 voice=3
+    - @4.0 NOTE G6 0.25 dyn=77
+    - @4.0 NOTE C3 0.875 dyn=102 voice=2
+    - @4.25 NOTE C6 0.25 dyn=77
+    - @4.5 CHORD [G4,C5,Eb5] 0.5 dyn=102
+    - @4.5 NOTE Eb6 0.25 dyn=77 voice=3
+    - @4.75 NOTE C6 0.25 dyn=77 voice=3
+
+BAR 41:
+  HARMONY: "Fm"
+  HARMONY @3.0: "Eb/G"
+  Lead Sax:
+    - @1.0 NOTE C4 0.75 dyn=127
+    - @1.75 NOTE D4 0.75 dyn=127
+    - @2.5 NOTE Eb4 0.25 dyn=127
+    - @3.0 NOTE Eb4 0.75 dyn=127
+    - @3.75 NOTE F4 0.75 dyn=127
+    - @4.5 NOTE G4 0.25 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [F4,Ab4,C5,F5] 2.0 dyn=73
+    - @3.0 CHORD [Eb4,G4,Bb4,Eb5] 2.0 dyn=73
+  Harpsichord:
+    - @1.5 CHORD [C4,F4,Ab4,C5] 0.375 dyn=100
+    - @2.5 CHORD [C4,F4,Ab4,C5] 0.375 dyn=100
+    - @3.5 CHORD [Bb3,Eb4,G4,Bb4] 0.375 dyn=100
+    - @4.5 CHORD [Bb3,Eb4,G4,Bb4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE F2 1.5 dyn=100
+    - @2.5 NOTE C2 0.5 dyn=100
+    - @3.0 NOTE G2 1.5 dyn=100
+    - @4.5 NOTE G2 0.5 dyn=100
+  Accordion:
+    - @1.0 NOTE C4 4.0 dyn=80
+  Saw Lead:
+    - @1.0 NOTE F2 0.5 dyn=100
+    - @1.75 NOTE F2 0.75 dyn=100
+    - @2.5 NOTE C3 0.5 dyn=100
+    - @3.0 NOTE G2 0.5 dyn=100
+    - @3.75 NOTE G2 0.75 dyn=100
+    - @4.5 NOTE G2 0.375 dyn=100
+  Finger Bass:
+    - @1.0 NOTE F2 1.5 dyn=100
+    - @2.5 NOTE C2 0.5 dyn=100
+    - @3.0 NOTE G2 1.5 dyn=100
+    - @4.5 NOTE G2 0.5 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM crash_2 0.125 dyn=127
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM crash 0.125 dyn=127
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+  Bright Piano:
+    - @1.0 CHORD [C4,C5] 0.75 dyn=102
+    - @1.75 CHORD [D4,D5] 0.75 dyn=102
+    - @2.5 CHORD [Eb4,Eb5] 0.25 dyn=102
+    - @3.0 CHORD [Eb4,Eb5] 0.75 dyn=102
+    - @3.75 CHORD [F4,F5] 0.75 dyn=102
+    - @4.5 CHORD [G4,G5] 0.25 dyn=102
+
+BAR 42:
+  HARMONY: "Ab"
+  HARMONY @2.0: "Adim"
+  HARMONY @3.0: "Bb"
+  HARMONY @4.5: "Eb"
+  Lead Sax:
+    - @1.0 NOTE Ab4 0.625 dyn=127
+    - @2.0 NOTE A4 0.625 dyn=127
+    - @3.0 NOTE Bb4 0.875 dyn=127
+    - @4.5 CHORD [G3,Bb3] 0.5 dyn=127 tie=next
+  String Ensemble:
+    - @1.0 CHORD [Eb4,Ab4,C5,Eb5] 1.0 dyn=73
+    - @2.0 CHORD [Eb4,A4,C5,Eb5] 1.0 dyn=73
+    - @3.0 CHORD [F4,Bb4,D5,F5] 1.0 dyn=73
+    - @4.5 CHORD [Eb4,G4,Bb4,Eb5] 0.5 dyn=85 tie=next
+  Harpsichord:
+    - @1.5 CHORD [Ab3,C4,Eb4,Ab4] 0.375 dyn=100
+    - @2.5 CHORD [A3,C4,Eb4,A4] 0.375 dyn=100
+    - @3.5 CHORD [Bb3,D4,F4,Bb4] 0.375 dyn=100
+    - @4.5 CHORD [Bb3,Eb4,G4,Bb4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE Ab2 0.875 dyn=100
+    - @2.0 NOTE A2 0.875 dyn=100
+    - @3.0 NOTE Bb2 0.875 dyn=100
+    - @4.5 NOTE Eb2 0.5 dyn=100 tie=next
+  Accordion:
+    - @1.0 NOTE Eb4 2.0 dyn=80
+    - @3.0 NOTE F4 2.0 dyn=80
+  Saw Lead:
+    - @1.0 NOTE Ab2 1.0 dyn=100
+    - @1.5 NOTE Ab3 0.5 dyn=100 voice=2
+    - @2.0 NOTE A2 1.0 dyn=100
+    - @2.5 NOTE A3 0.5 dyn=100 voice=2
+    - @3.0 NOTE Bb2 1.0 dyn=100
+    - @4.5 NOTE Eb3 0.5 dyn=100 tie=next
+  Finger Bass:
+    - @1.0 NOTE Ab2 0.875 dyn=100
+    - @2.0 NOTE A2 0.875 dyn=100
+    - @3.0 NOTE Bb2 0.875 dyn=100
+    - @4.5 NOTE Eb2 0.5 dyn=100 tie=next
+  Electronic Drums:
+    - @1.0 DRUM crash_2 0.125 dyn=127
+    - @1.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.0 DRUM crash 0.125 dyn=127
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.0 DRUM crash_2 0.125 dyn=127
+    - @3.5 DRUM china_cymbal 1.0 dyn=127
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM hihat_c 0.125 dyn=122
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.5 DRUM snare_electric 0.125 dyn=100
+    - @4.5 DRUM [hihat_c,crash_2] 0.125 dyn=127
+    - @4.5 DRUM kick 0.125 dyn=108
+  Bright Piano:
+    - @1.0 CHORD [Ab4,Ab5] 0.625 dyn=102
+    - @2.0 CHORD [A4,A5] 0.625 dyn=102
+    - @3.0 CHORD [Bb4,Bb5] 0.875 dyn=102
+    - @4.5 CHORD [Eb3,G3,Bb3,Eb4] 0.5 dyn=102 tie=next
+  Vibraphone:
+    - @4.5 NOTE Bb4 0.5 dyn=127 tie=next
+
+BAR 43:
+  HARMONY: "Eb"
+  HARMONY @4.5: "G7"
+  Lead Sax:
+    - @1.0 MARK "Final Reprise"
+    - @1.0 CHORD [G3,Bb3] 0.5 dyn=127
+    - @1.5 CHORD [Bb3,Eb4] 0.25 dyn=127
+    - @2.0 CHORD [Bb3,Eb4] 0.5 dyn=127
+    - @2.5 CHORD [Bb3,F4] 0.25 dyn=127
+    - @3.0 CHORD [Bb3,F4] 0.75 dyn=127
+    - @3.75 CHORD [Eb4,G4] 0.5 dyn=127
+    - @4.5 CHORD [G3,B3] 0.5 dyn=127 tie=next
+  Music Box:
+    - @3.5 NOTE Bb5 0.25 dyn=92
+    - @3.75 NOTE Eb6 0.25 dyn=92
+    - @4.0 NOTE G6 0.25 dyn=92
+  String Ensemble:
+    - @1.0 CHORD [Eb4,G4,Bb4,Eb5] 3.5 dyn=85
+    - @4.5 CHORD [D4,G4,B4,D5,F5] 0.5 dyn=85 tie=next
+  Harpsichord:
+    - @1.5 CHORD [Bb3,Eb4,G4,Bb4] 0.375 dyn=100
+    - @2.5 CHORD [Bb3,Eb4,G4,Bb4] 0.375 dyn=100
+    - @3.5 CHORD [Bb3,Eb4,G4,Bb4] 0.375 dyn=100
+    - @4.5 CHORD [B3,D4,G4,B4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE Eb2 0.5 dyn=100
+    - @1.5 NOTE Eb2 0.25 dyn=100
+    - @2.0 NOTE Eb2 0.5 dyn=100
+    - @2.5 NOTE Eb2 0.5 dyn=100
+    - @3.0 NOTE Eb2 0.5 dyn=100
+    - @3.5 NOTE Bb1 0.5 dyn=100
+    - @4.0 NOTE Eb2 0.5 dyn=100
+    - @4.5 NOTE G2 0.5 dyn=100 tie=next
+  Saw Lead:
+    - @1.0 NOTE Eb3 0.375 dyn=100
+    - @1.5 NOTE Eb4 0.5 dyn=100
+    - @2.0 NOTE Eb3 0.75 dyn=100
+    - @2.5 NOTE Eb4 0.5 dyn=100 voice=2
+    - @3.0 NOTE Eb3 0.75 dyn=100
+    - @3.5 NOTE Eb4 0.5 dyn=100 voice=2
+    - @4.0 NOTE Eb3 0.75 dyn=100
+    - @4.5 NOTE G3 0.5 dyn=100 voice=2
+  Finger Bass:
+    - @1.0 NOTE Eb2 0.5 dyn=100
+    - @1.5 NOTE Eb2 0.25 dyn=100
+    - @2.0 NOTE Eb2 0.5 dyn=100
+    - @2.5 NOTE Eb2 0.5 dyn=100
+    - @3.0 NOTE Eb2 0.5 dyn=100
+    - @3.5 NOTE Bb1 0.5 dyn=100
+    - @4.0 NOTE Eb2 0.5 dyn=100
+    - @4.5 NOTE G2 0.5 dyn=100 tie=next
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+    - @4.5 DRUM crash 0.125 dyn=127
+  Bright Piano:
+    - @1.0 CHORD [Eb3,G3,Bb3,Eb4] 0.5 dyn=102
+    - @1.5 NOTE G2 0.5 dyn=102
+    - @2.0 CHORD [Eb3,G3,Bb3,Eb4] 0.75 dyn=102
+    - @2.5 NOTE G2 0.5 dyn=102 voice=2
+    - @3.0 CHORD [Eb3,G3,Bb3,Eb4] 0.75 dyn=102
+    - @3.75 CHORD [G3,Bb3,Eb4,G4] 0.75 dyn=102
+    - @4.5 CHORD [D3,G3,B3,D4] 0.5 dyn=102 tie=next
+  Vibraphone:
+    - @1.0 NOTE Bb4 0.5 dyn=127
+    - @1.5 NOTE Eb5 0.25 dyn=127
+    - @2.0 NOTE Eb5 0.5 dyn=127
+    - @2.5 NOTE F5 0.25 dyn=127
+    - @3.0 NOTE F5 0.75 dyn=127
+    - @3.75 NOTE G5 0.5 dyn=127
+    - @4.5 NOTE B4 0.5 dyn=127 tie=next
+
+BAR 44:
+  HARMONY: "G7"
+  HARMONY @4.5: "Cm"
+  Lead Sax:
+    - @1.0 CHORD [G3,B3] 0.25 dyn=127
+    - @1.5 CHORD [B3,Eb4] 0.25 dyn=127
+    - @2.0 CHORD [B3,Eb4] 0.5 dyn=127
+    - @2.5 CHORD [B3,F4] 0.25 dyn=127
+    - @3.0 CHORD [B3,F4] 0.75 dyn=127
+    - @3.75 CHORD [D4,G4] 0.5 dyn=127
+    - @4.5 CHORD [C4,G4] 0.5 dyn=127 tie=next
+  Music Box:
+    - @3.5 NOTE B5 0.25 dyn=92
+    - @3.75 NOTE D6 0.25 dyn=92
+    - @4.0 NOTE G6 0.25 dyn=92
+  String Ensemble:
+    - @1.0 CHORD [D4,G4,B4,D5,F5] 3.5 dyn=85
+    - @4.5 CHORD [Eb4,G4,C5,Eb5] 0.5 dyn=85 tie=next
+  Harpsichord:
+    - @1.5 CHORD [B3,D4,G4,B4] 0.375 dyn=100
+    - @2.5 CHORD [B3,D4,G4,B4] 0.375 dyn=100
+    - @3.5 CHORD [B3,D4,G4,B4] 0.375 dyn=100
+    - @4.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE G2 0.5 dyn=100
+    - @1.5 NOTE G2 0.5 dyn=100
+    - @2.5 NOTE G2 0.5 dyn=100
+    - @3.0 NOTE G2 0.5 dyn=100
+    - @3.5 NOTE D2 0.5 dyn=100
+    - @4.0 NOTE G2 0.5 dyn=100
+    - @4.5 NOTE C2 0.5 dyn=100 tie=next
+  Saw Lead:
+    - @1.0 NOTE G2 0.75 dyn=100
+    - @1.5 NOTE G3 0.5 dyn=100 voice=2
+    - @2.0 NOTE G2 0.75 dyn=100
+    - @2.5 NOTE G3 0.5 dyn=100 voice=2
+    - @3.0 NOTE G2 0.75 dyn=100
+    - @3.5 NOTE D4 0.5 dyn=100 voice=2
+    - @4.0 NOTE B3 0.5 dyn=100
+    - @4.5 NOTE C4 0.5 dyn=100
+  Finger Bass:
+    - @1.0 NOTE G2 0.5 dyn=100
+    - @1.5 NOTE G2 0.5 dyn=100
+    - @2.5 NOTE G2 0.5 dyn=100
+    - @3.0 NOTE G2 0.5 dyn=100
+    - @3.5 NOTE D2 0.5 dyn=100
+    - @4.0 NOTE G2 0.5 dyn=100
+    - @4.5 NOTE C2 0.5 dyn=100 tie=next
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+    - @4.5 DRUM crash_2 0.125 dyn=127
+  Bright Piano:
+    - @1.0 CHORD [D3,G3,B3,D4] 0.25 dyn=102
+    - @1.5 NOTE G2 0.5 dyn=102
+    - @2.0 CHORD [D3,G3,B3,D4] 0.75 dyn=102
+    - @2.5 NOTE G2 0.5 dyn=102 voice=2
+    - @3.0 CHORD [D3,G3,B3,D4] 0.75 dyn=102
+    - @3.75 CHORD [G3,B3,D4,G4] 0.75 dyn=102
+    - @4.5 CHORD [Eb3,G3,C4,Eb4] 0.5 dyn=102 tie=next
+  Vibraphone:
+    - @1.0 NOTE B4 0.25 dyn=127
+    - @1.5 NOTE Eb5 0.25 dyn=127
+    - @2.0 NOTE Eb5 0.5 dyn=127
+    - @2.5 NOTE F5 0.25 dyn=127
+    - @3.0 NOTE F5 0.75 dyn=127
+    - @3.75 NOTE G5 0.5 dyn=127
+    - @4.5 NOTE G5 0.5 dyn=127 tie=next
+
+BAR 45:
+  HARMONY: "Cm"
+  Lead Sax:
+    - @1.0 CHORD [C4,G4] 0.5 dyn=127
+    - @1.5 CHORD [Bb3,F4] 0.375 dyn=127
+    - @2.0 CHORD [C4,G4] 0.5 dyn=127
+    - @2.5 CHORD [Bb3,F4] 0.375 dyn=127
+    - @3.0 CHORD [C4,G4] 0.5 dyn=127
+    - @3.5 CHORD [Bb3,F4] 0.375 dyn=127
+    - @4.0 CHORD [C4,G4] 0.5 dyn=127
+    - @4.5 CHORD [Eb4,C5] 0.5 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [Eb4,G4,C5,Eb5] 4.0 dyn=85
+  Harpsichord:
+    - @1.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+    - @2.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+    - @3.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+    - @4.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE C2 0.5 dyn=100
+    - @1.5 NOTE C2 0.5 dyn=100
+    - @2.0 NOTE C2 0.875 dyn=100
+    - @3.0 NOTE C2 0.5 dyn=100
+    - @3.5 NOTE G2 0.5 dyn=100
+    - @4.0 NOTE C2 1.0 dyn=100
+  Saw Lead:
+    - @1.0 NOTE C3 0.75 dyn=100
+    - @1.5 NOTE C4 0.5 dyn=100 voice=2
+    - @2.0 NOTE C3 0.75 dyn=100
+    - @2.5 NOTE C4 0.5 dyn=100 voice=2
+    - @3.0 NOTE C3 0.75 dyn=100
+    - @3.5 NOTE G3 0.5 dyn=100 voice=2
+    - @4.0 NOTE C3 0.75 dyn=100
+    - @4.5 NOTE C4 0.5 dyn=100 voice=2
+  Finger Bass:
+    - @1.0 NOTE C2 0.5 dyn=100
+    - @1.5 NOTE C2 0.5 dyn=100
+    - @2.0 NOTE C2 0.875 dyn=100
+    - @3.0 NOTE C2 0.5 dyn=100
+    - @3.5 NOTE G2 0.5 dyn=100
+    - @4.0 NOTE C2 1.0 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+  Bright Piano:
+    - @1.0 CHORD [Eb3,G3,C4,Eb4] 0.25 dyn=102
+    - @1.5 NOTE G2 0.5 dyn=102
+    - @2.0 CHORD [Eb3,G3,C4,Eb4] 0.75 dyn=102
+    - @2.5 NOTE G2 0.5 dyn=102 voice=2
+    - @3.0 CHORD [Eb3,G3,C4,Eb4] 0.5 dyn=102
+    - @3.5 CHORD [D3,G3,Bb3,D4] 0.5 dyn=102
+    - @4.0 CHORD [Eb3,G3,C4,Eb4] 0.875 dyn=102
+  Vibraphone:
+    - @1.0 NOTE G5 0.5 dyn=127
+    - @1.5 NOTE F5 0.5 dyn=127
+    - @2.0 NOTE G5 0.5 dyn=127
+    - @2.5 NOTE F5 0.5 dyn=127
+    - @3.0 NOTE G5 0.5 dyn=127
+    - @3.5 NOTE F5 0.5 dyn=127
+    - @4.0 NOTE G5 0.5 dyn=127
+    - @4.5 NOTE C6 0.5 dyn=127
+
+BAR 46:
+  HARMONY: "Bbm"
+  HARMONY @3.0: "Eb"
+  Lead Sax:
+    - @1.0 CHORD [Db4,Bb4] 2.0 dyn=127
+    - @4.5 NOTE Eb4 0.25 dyn=127
+    - @4.75 NOTE Eb4 0.25 dyn=127
+  Music Box:
+    - @1.0 NOTE Eb6 0.125 dyn=96
+    - @1.25 NOTE F6 0.125 dyn=96
+    - @1.5 NOTE Eb6 0.125 dyn=96
+    - @1.75 NOTE F6 0.125 dyn=96
+    - @2.0 NOTE Eb6 0.125 dyn=96
+    - @2.25 NOTE F6 0.125 dyn=96
+    - @2.5 NOTE Eb6 0.125 dyn=96
+    - @2.75 NOTE F6 0.125 dyn=96
+    - @3.0 NOTE Eb6 0.125 dyn=96
+    - @4.5 NOTE Eb6 0.125 dyn=96
+    - @4.75 NOTE Eb6 0.125 dyn=96
+  String Ensemble:
+    - @1.0 CHORD [Db4,F4,Bb4,Db5] 2.0 dyn=85
+    - @3.0 CHORD [Eb4,G4,Bb4,Eb5] 2.0 dyn=85
+  Harpsichord:
+    - @1.5 CHORD [Bb3,Db4,F4,Bb4] 0.375 dyn=100
+    - @2.5 CHORD [Bb3,Db4,F4,Bb4] 0.375 dyn=100
+    - @3.5 CHORD [Bb3,Eb4,G4,Bb4] 0.375 dyn=100
+    - @4.5 CHORD [Bb3,Eb4,G4,Bb4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE Bb1 0.875 dyn=100
+    - @2.0 NOTE Bb1 0.875 dyn=100
+    - @3.0 NOTE Eb2 0.875 dyn=100
+    - @4.0 NOTE Eb2 0.875 dyn=100
+  Accordion:
+    - @1.0 NOTE Db4 1.0 dyn=80
+    - @2.0 NOTE Eb4 1.0 dyn=80
+    - @3.0 NOTE F4 1.0 dyn=80
+    - @4.0 NOTE G4 1.0 dyn=80
+  Saw Lead:
+    - @1.0 NOTE Bb2 0.75 dyn=100
+    - @1.5 NOTE Bb3 0.375 dyn=100 voice=2
+    - @2.0 NOTE Bb2 0.75 dyn=100
+    - @2.5 NOTE Bb3 0.375 dyn=100 voice=2
+    - @3.0 NOTE Eb3 0.75 dyn=100
+    - @3.5 NOTE Eb4 0.375 dyn=100 voice=2
+    - @4.0 NOTE Eb3 0.75 dyn=100
+    - @4.5 NOTE Eb4 0.375 dyn=100 voice=2
+  Finger Bass:
+    - @1.0 NOTE Bb1 0.875 dyn=100
+    - @2.0 NOTE Bb1 0.875 dyn=100
+    - @3.0 NOTE Eb2 0.875 dyn=100
+    - @4.0 NOTE Eb2 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM crash 0.125 dyn=127
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+  Bright Piano:
+    - @1.0 CHORD [Bb1,Db4,F4,Bb4] 0.875 dyn=102
+    - @1.0 NOTE G5 0.958333333333 dyn=116 voice=2
+    - @2.0 CHORD [Bb1,Db4,F4,Bb4] 0.875 dyn=102
+    - @2.0 NOTE F5 0.958333333333 dyn=116 voice=2
+    - @3.0 CHORD [Eb2,Eb4,G4,Bb4] 0.875 dyn=102
+    - @3.0 NOTE Eb5 0.958333333333 dyn=116 voice=2
+    - @4.0 CHORD [Eb2,Eb4,G4,Bb4] 0.875 dyn=102
+    - @4.0 NOTE F5 0.958333333333 dyn=116 voice=2
+  Vibraphone:
+    - @1.0 NOTE Bb5 2.0 dyn=127
+
+BAR 47:
+  HARMONY: "Ab"
+  HARMONY @3.0: "Bb"
+  Lead Sax:
+    - @1.0 CHORD [C4,Eb4] 0.75 dyn=127
+    - @2.0 CHORD [Eb4,Ab4] 0.5 dyn=127
+    - @2.5 CHORD [F4,Bb4] 0.5 dyn=127
+    - @3.0 CHORD [Eb4,Ab4] 0.5 dyn=127
+    - @3.5 CHORD [D4,G4] 0.5 dyn=127
+    - @4.0 CHORD [Eb4,Ab4] 0.5 dyn=127
+    - @4.5 CHORD [F4,Bb4] 0.5 dyn=127
+  Music Box:
+    - @1.0 NOTE Eb6 0.125 dyn=96
+    - @2.0 NOTE Bb6 0.5 dyn=96
+    - @3.0 NOTE Ab6 0.5 dyn=96
+    - @3.5 NOTE G6 0.5 dyn=96
+    - @4.0 NOTE Ab6 0.5 dyn=96
+    - @4.5 NOTE Bb6 0.5 dyn=96
+  String Ensemble:
+    - @1.0 CHORD [Eb4,Ab4,C5,Eb5] 2.0 dyn=73
+    - @3.0 CHORD [F4,Bb4,D5,F5] 2.0 dyn=73
+  Harpsichord:
+    - @1.5 CHORD [C4,Eb4,Ab4,C5] 0.375 dyn=100
+    - @2.5 CHORD [C4,Eb4,Ab4,C5] 0.375 dyn=100
+    - @3.5 CHORD [Bb3,D4,F4,Bb4] 0.375 dyn=100
+    - @4.5 CHORD [Bb3,D4,F4,Bb4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE Ab2 0.875 dyn=100
+    - @2.0 NOTE Ab2 0.875 dyn=100
+    - @3.0 NOTE Bb2 0.875 dyn=100
+    - @4.0 NOTE Bb2 0.875 dyn=100
+  Saw Lead:
+    - @1.0 NOTE Ab2 0.75 dyn=100
+    - @1.5 NOTE Ab3 0.375 dyn=100 voice=2
+    - @2.0 NOTE Ab2 0.75 dyn=100
+    - @2.5 NOTE Ab3 0.375 dyn=100 voice=2
+    - @3.0 NOTE Bb2 0.75 dyn=100
+    - @3.5 NOTE Bb3 0.375 dyn=100 voice=2
+    - @4.0 NOTE Bb2 0.75 dyn=100
+    - @4.5 NOTE Bb3 0.375 dyn=100 voice=2
+  Finger Bass:
+    - @1.0 NOTE Ab2 0.875 dyn=100
+    - @2.0 NOTE Ab2 0.875 dyn=100
+    - @3.0 NOTE Bb2 0.875 dyn=100
+    - @4.0 NOTE Bb2 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM crash_2 0.125 dyn=127
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+  Bright Piano:
+    - @1.0 NOTE Ab2 0.875 dyn=102
+    - @1.0 NOTE Eb6 0.25 dyn=77 voice=2
+    - @1.25 NOTE Ab5 0.25 dyn=77 voice=2
+    - @1.5 CHORD [Eb4,Ab4,C5] 0.5 dyn=102 voice=2
+    - @1.5 NOTE C6 0.25 dyn=77 voice=3
+    - @1.75 NOTE Ab5 0.25 dyn=77 voice=3
+    - @2.0 NOTE Ab2 0.875 dyn=102
+    - @2.0 NOTE Eb6 0.25 dyn=77 voice=2
+    - @2.25 NOTE Ab5 0.25 dyn=77 voice=2
+    - @2.5 CHORD [Eb4,Ab4,C5] 0.5 dyn=102 voice=2
+    - @2.5 NOTE C6 0.25 dyn=77 voice=3
+    - @2.75 NOTE Ab5 0.25 dyn=77 voice=3
+    - @3.0 NOTE Bb2 0.875 dyn=102
+    - @3.0 NOTE F6 0.25 dyn=77 voice=2
+    - @3.25 NOTE Bb5 0.25 dyn=77 voice=2
+    - @3.5 CHORD [F4,Bb4,D5] 0.5 dyn=102 voice=2
+    - @3.5 NOTE D6 0.25 dyn=77 voice=3
+    - @3.75 NOTE Bb5 0.25 dyn=77 voice=3
+    - @4.0 NOTE Bb2 0.875 dyn=102
+    - @4.0 NOTE F6 0.25 dyn=77 voice=2
+    - @4.25 NOTE Bb5 0.25 dyn=77 voice=2
+    - @4.5 CHORD [F4,Bb4,D5] 0.5 dyn=102 voice=2
+    - @4.5 NOTE D6 0.25 dyn=77 voice=3
+    - @4.75 NOTE Bb5 0.25 dyn=77 voice=3
+
+BAR 48:
+  HARMONY: "G/B"
+  HARMONY @3.0: "Cm"
+  Lead Sax:
+    - @1.0 CHORD [G4,B4] 0.75 dyn=127
+    - @2.0 CHORD [D4,G4] 0.5 dyn=127
+    - @2.5 CHORD [D4,F4] 0.5 dyn=127
+    - @3.0 CHORD [C4,Eb4] 1.0 dyn=127
+  Music Box:
+    - @1.0 NOTE B6 0.75 dyn=96
+    - @2.0 NOTE G6 0.5 dyn=96
+    - @2.5 NOTE F6 0.5 dyn=96
+    - @3.0 NOTE Eb6 1.0 dyn=96
+  String Ensemble:
+    - @1.0 CHORD [G4,B4,D5,G5] 2.0 dyn=73
+    - @3.0 CHORD [G4,C5,Eb5,G5] 2.0 dyn=73
+  Harpsichord:
+    - @1.5 CHORD [B3,D4,G4,B4] 0.375 dyn=100
+    - @2.5 CHORD [B3,D4,G4,B4] 0.375 dyn=100
+    - @3.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+    - @4.5 CHORD [C4,Eb4,G4,C5] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE B2 0.875 dyn=100
+    - @2.0 NOTE B2 0.875 dyn=100
+    - @3.0 NOTE C3 0.875 dyn=100
+    - @4.0 NOTE C3 0.875 dyn=100
+  Accordion:
+    - @1.0 NOTE G4 1.0 dyn=80
+    - @2.0 NOTE F4 1.0 dyn=80
+    - @3.0 NOTE Eb4 1.0 dyn=80
+    - @4.0 NOTE G3 0.25 dyn=80
+    - @4.25 NOTE Ab3 0.25 dyn=80
+    - @4.5 NOTE Bb3 0.25 dyn=80
+    - @4.75 NOTE B3 0.25 dyn=80
+  Saw Lead:
+    - @1.0 NOTE G2 0.75 dyn=100
+    - @1.5 NOTE G3 0.375 dyn=100 voice=2
+    - @2.0 NOTE G2 0.75 dyn=100
+    - @2.5 NOTE G3 0.375 dyn=100 voice=2
+    - @3.0 NOTE C3 0.75 dyn=100
+    - @3.5 NOTE C4 0.375 dyn=100 voice=2
+    - @4.0 NOTE C3 0.75 dyn=100
+    - @4.5 NOTE C4 0.5 dyn=100 voice=2
+  Finger Bass:
+    - @1.0 NOTE B2 0.875 dyn=100
+    - @2.0 NOTE B2 0.875 dyn=100
+    - @3.0 NOTE C3 0.875 dyn=100
+    - @4.0 NOTE C3 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.0 DRUM crash 0.125 dyn=127
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM crash_2 0.125 dyn=127
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+  Bright Piano:
+    - @1.0 NOTE G2 0.875 dyn=102
+    - @1.0 NOTE G6 0.25 dyn=77 voice=2
+    - @1.25 NOTE Bb5 0.25 dyn=77 voice=2
+    - @1.5 CHORD [G4,B4,D5] 0.5 dyn=102 voice=2
+    - @1.5 NOTE D6 0.25 dyn=77 voice=3
+    - @1.75 NOTE Bb5 0.25 dyn=77 voice=3
+    - @2.0 NOTE G2 0.875 dyn=102
+    - @2.0 NOTE F6 0.25 dyn=77 voice=2
+    - @2.25 NOTE Bb5 0.25 dyn=77 voice=2
+    - @2.5 CHORD [G4,B4,D5] 0.5 dyn=102 voice=2
+    - @2.5 NOTE D6 0.25 dyn=77 voice=3
+    - @2.75 NOTE Bb5 0.25 dyn=77 voice=3
+    - @3.0 NOTE C3 0.875 dyn=102
+    - @3.0 NOTE G6 0.25 dyn=77 voice=2
+    - @3.25 NOTE C6 0.25 dyn=77 voice=2
+    - @3.5 CHORD [G4,C5,Eb5] 0.5 dyn=102 voice=2
+    - @3.5 NOTE Eb6 0.25 dyn=77 voice=3
+    - @3.75 NOTE C6 0.25 dyn=77 voice=3
+    - @4.0 NOTE C3 0.875 dyn=102
+    - @4.0 NOTE G6 0.25 dyn=77 voice=2
+    - @4.25 NOTE C6 0.25 dyn=77 voice=2
+    - @4.5 CHORD [G4,C5,Eb5] 0.5 dyn=102 voice=2
+    - @4.5 NOTE Eb6 0.25 dyn=77 voice=3
+    - @4.75 NOTE C6 0.25 dyn=77 voice=3
+  Vibraphone:
+    - @4.0 NOTE G6 0.25 dyn=79
+    - @4.25 NOTE Ab6 0.25 dyn=79
+    - @4.5 NOTE A6 0.25 dyn=79
+    - @4.75 NOTE Bb6 0.25 dyn=79
+
+BAR 49:
+  HARMONY: "Fm7"
+  Lead Sax:
+    - @1.0 CHORD [Ab3,C4] 2.0 dyn=127
+    - @3.5 NOTE C4 0.25 dyn=127
+    - @4.0 NOTE C4 0.5 dyn=127
+    - @4.5 NOTE Eb4 0.5 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [Eb3,Ab3,C4,Eb4] 4.0 dyn=73
+  Pick Bass:
+    - @1.0 NOTE F2 0.875 dyn=100
+    - @2.0 NOTE F2 0.875 dyn=100
+    - @3.0 NOTE F2 0.875 dyn=100
+    - @4.0 NOTE F2 0.875 dyn=100
+  Accordion:
+    - @1.0 NOTE C4 4.0 dyn=80
+  Saw Lead:
+    - @1.0 CHORD [C3,C4] 4.0 dyn=100
+  Finger Bass:
+    - @1.0 NOTE F2 0.875 dyn=100
+    - @2.0 NOTE F2 0.875 dyn=100
+    - @3.0 NOTE F2 0.875 dyn=100
+    - @4.0 NOTE F2 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @1.5 DRUM hihat_o 0.125 dyn=100
+    - @2.0 DRUM tambourine 0.125 dyn=127
+    - @2.0 DRUM hihat_c 0.125 dyn=100
+    - @2.0 DRUM kick 0.125 dyn=108
+    - @2.5 DRUM hihat_o 0.125 dyn=100
+    - @3.0 DRUM snare 0.125 dyn=36
+    - @3.0 DRUM hihat_c 0.125 dyn=100
+    - @3.0 DRUM kick 0.125 dyn=108
+    - @3.25 DRUM snare 0.125 dyn=46
+    - @3.5 DRUM snare 0.125 dyn=56
+    - @3.5 DRUM hihat_o 0.125 dyn=100
+    - @3.75 DRUM snare 0.125 dyn=71
+    - @4.0 DRUM snare 0.125 dyn=83
+    - @4.0 DRUM tambourine 0.125 dyn=127
+    - @4.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM hihat_c 0.125 dyn=100
+    - @4.25 DRUM snare 0.125 dyn=91
+    - @4.5 DRUM snare 0.125 dyn=105
+    - @4.5 DRUM hihat_o 0.125 dyn=100
+    - @4.75 DRUM snare 0.125 dyn=121
+  Bright Piano:
+    - @1.0 CHORD [C4,Eb4,Ab4] 0.5 dyn=102
+    - @1.5 CHORD [C3,C4] 0.5 dyn=102
+    - @2.0 CHORD [C4,Eb4,Ab4] 0.5 dyn=102
+    - @2.5 CHORD [C3,C4] 0.5 dyn=102
+    - @3.0 CHORD [C4,Eb4,Ab4] 0.5 dyn=102
+    - @3.5 CHORD [C3,C4] 0.5 dyn=102
+    - @4.0 CHORD [C3,Ab3,C4,Eb4] 0.5 dyn=102
+    - @4.5 CHORD [C3,Ab3,C4,Eb4] 0.5 dyn=102
+  Vibraphone:
+    - @1.0 NOTE C7 0.125 dyn=97
+    - @1.125 NOTE F6 0.125 dyn=95
+    - @1.25 NOTE C7 0.125 dyn=94
+    - @1.375 NOTE F6 0.125 dyn=93
+    - @1.5 NOTE C7 0.125 dyn=89
+    - @1.625 NOTE F6 0.125 dyn=89
+    - @1.75 NOTE C7 0.125 dyn=88
+    - @1.875 NOTE F6 0.125 dyn=86
+    - @2.0 NOTE C7 0.125 dyn=82
+    - @2.125 NOTE F6 0.125 dyn=81
+    - @2.25 NOTE C7 0.125 dyn=79
+    - @2.375 NOTE F6 0.125 dyn=77
+    - @2.5 NOTE C7 0.125 dyn=75
+    - @2.625 NOTE F6 0.125 dyn=73
+    - @2.75 NOTE C7 0.125 dyn=71
+    - @2.875 NOTE F6 0.125 dyn=70
+    - @3.0 NOTE C7 0.125 dyn=68
+    - @3.125 NOTE F6 0.125 dyn=65
+    - @3.25 NOTE C7 0.125 dyn=63
+    - @3.375 NOTE F6 0.125 dyn=62
+    - @3.5 NOTE C7 0.125 dyn=60
+    - @3.625 NOTE F6 0.125 dyn=58
+    - @3.75 NOTE C7 0.125 dyn=57
+    - @3.875 NOTE F6 0.125 dyn=55
+    - @4.0 NOTE C7 0.125 dyn=53
+    - @4.125 NOTE F6 0.125 dyn=50
+    - @4.25 NOTE C7 0.125 dyn=49
+    - @4.375 NOTE F6 0.125 dyn=47
+    - @4.5 NOTE C7 0.125 dyn=45
+    - @4.625 NOTE F6 0.125 dyn=44
+    - @4.75 NOTE C7 0.125 dyn=43
+    - @4.875 NOTE F6 0.125 dyn=41
+
+BAR 50:
+  HARMONY: "Bbsus4"
+  Lead Sax:
+    - @1.0 NOTE Bb4 0.75 dyn=127
+    - @2.0 NOTE Eb4 0.875 dyn=127
+    - @3.0 NOTE Eb4 0.875 dyn=127
+    - @4.0 NOTE F4 0.875 dyn=127
+  String Ensemble:
+    - @1.0 CHORD [F3,Bb3,F4,Bb4] 4.0 dyn=73
+  Pick Bass:
+    - @1.0 NOTE Bb2 4.0 dyn=100
+  Accordion:
+    - @1.0 NOTE Eb4 2.0 dyn=80
+    - @3.0 NOTE F4 2.0 dyn=80
+  Saw Lead:
+    - @1.0 CHORD [Bb2,Bb3,Eb4] 4.0 dyn=100
+  Finger Bass:
+    - @1.0 NOTE Bb2 4.0 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM crash 0.125 dyn=127
+    - @1.0 DRUM [snare_electric,hihat_c] 0.125 dyn=100
+    - @1.0 DRUM kick 0.125 dyn=108
+    - @4.0 DRUM china_cymbal 1.0 dyn=127
+    - @4.0 DRUM snare_electric 0.125 dyn=92
+    - @4.0 DRUM kick 0.125 dyn=114
+  Bright Piano:
+    - @1.0 NOTE Bb2 4.0 dyn=102
+    - @1.0 CHORD [Bb3,Eb4,F4,Bb4,Eb5] 2.0 dyn=85 voice=2
+  Vibraphone:
+    - @1.0 NOTE Eb7 0.125 dyn=89
+    - @1.125 NOTE Bb6 0.125 dyn=86
+    - @1.25 NOTE Eb7 0.125 dyn=84
+    - @1.375 NOTE Bb6 0.125 dyn=81
+    - @1.5 NOTE Eb7 0.125 dyn=78
+    - @1.625 NOTE Bb6 0.125 dyn=73
+    - @1.75 NOTE Eb7 0.125 dyn=68
+    - @1.875 NOTE Bb6 0.125 dyn=65
+    - @2.0 NOTE Eb7 0.125 dyn=63
+    - @2.125 NOTE Bb6 0.125 dyn=59
+    - @2.25 NOTE Eb7 0.125 dyn=54
+    - @2.375 NOTE Bb6 0.125 dyn=50
+    - @2.5 NOTE Eb7 0.125 dyn=47
+    - @2.625 NOTE Bb6 0.125 dyn=44
+    - @2.75 NOTE Eb7 0.125 dyn=41
+    - @2.875 NOTE Bb6 0.125 dyn=41
+    - @3.0 NOTE F7 0.125 dyn=89
+    - @3.125 NOTE Bb6 0.125 dyn=87
+    - @3.25 NOTE F7 0.125 dyn=85
+    - @3.375 NOTE Bb6 0.125 dyn=82
+    - @3.5 NOTE F7 0.125 dyn=80
+    - @3.625 NOTE Bb6 0.125 dyn=78
+    - @3.75 NOTE F7 0.125 dyn=76
+    - @3.875 NOTE Bb6 0.125 dyn=73
+    - @4.0 NOTE F7 0.125 dyn=71
+    - @4.125 NOTE Bb6 0.125 dyn=68
+    - @4.25 NOTE F7 0.125 dyn=65
+    - @4.375 NOTE Bb6 0.125 dyn=62
+    - @4.5 NOTE F7 0.125 dyn=60
+    - @4.625 NOTE Bb6 0.125 dyn=57
+    - @4.75 NOTE F7 0.125 dyn=55
+    - @4.875 NOTE Bb6 0.125 dyn=51
+
+BAR 51:
+  HARMONY: "Cm"
+  Lead Sax:
+    - @1.0 MARK "Coda"
+    - @1.0 NOTE Eb4 1.5 dyn=127
+  String Ensemble:
+    - @1.5 CHORD [G3,Eb4,G4] 0.375 dyn=63
+    - @2.5 CHORD [G3,Eb4,G4] 0.375 dyn=63
+    - @3.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=63
+    - @4.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=63
+  Harpsichord:
+    - @1.5 CHORD [G3,Eb4,G4] 0.375 dyn=100
+    - @2.5 CHORD [G3,Eb4,G4] 0.375 dyn=100
+    - @3.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=100
+    - @4.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE C3 0.875 dyn=100
+    - @2.0 NOTE C3 0.875 dyn=100
+    - @3.0 NOTE C3 0.875 dyn=100
+    - @4.0 NOTE C3 0.875 dyn=100
+  Saw Lead:
+    - @1.0 NOTE C3 0.875 dyn=85
+    - @1.5 NOTE C4 0.375 dyn=85 voice=2
+    - @2.0 NOTE C3 0.875 dyn=85
+    - @2.5 NOTE C4 0.375 dyn=85 voice=2
+    - @3.0 NOTE C3 0.875 dyn=85
+    - @3.5 NOTE C4 0.375 dyn=85 voice=2
+    - @4.0 NOTE C3 0.875 dyn=85
+    - @4.5 NOTE C4 0.375 dyn=85 voice=2
+  Finger Bass:
+    - @1.0 NOTE C3 0.875 dyn=100
+    - @2.0 NOTE C3 0.875 dyn=100
+    - @3.0 NOTE C3 0.875 dyn=100
+    - @4.0 NOTE C3 0.875 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM hihat_c 0.125 dyn=91
+    - @1.0 DRUM crash_2 0.125 dyn=127
+    - @1.0 DRUM kick 0.125 dyn=114
+    - @1.5 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM snare_electric 0.125 dyn=100
+    - @2.0 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM kick 0.125 dyn=114
+    - @2.0 DRUM tambourine 0.125 dyn=123
+    - @2.5 DRUM hihat_c 0.125 dyn=91
+    - @3.0 DRUM hihat_c 0.125 dyn=91
+    - @3.0 DRUM kick 0.125 dyn=114
+    - @3.5 DRUM hihat_c 0.125 dyn=91
+    - @3.5 DRUM snare 0.125 dyn=100
+    - @3.625 DRUM snare 0.125 dyn=100
+    - @3.75 DRUM snare 0.125 dyn=100
+    - @3.875 DRUM snare 0.125 dyn=100
+    - @4.0 DRUM hihat_c 0.125 dyn=91
+    - @4.0 DRUM kick 0.125 dyn=114
+    - @4.0 DRUM tambourine 0.125 dyn=123
+    - @4.0 DRUM snare_electric 0.125 dyn=100
+    - @4.5 DRUM hihat_c 0.125 dyn=91
+  Bright Piano:
+    - @1.5 CHORD [Eb4,G4] 0.375 dyn=59
+    - @2.5 CHORD [Eb4,G4] 0.375 dyn=81
+    - @3.5 CHORD [Eb4,Ab4] 0.375 dyn=81
+    - @4.5 CHORD [Eb4,Ab4] 0.375 dyn=81
+  Vibraphone:
+    - @1.0 NOTE G7 1.375 dyn=79
+
+BAR 52:
+  HARMONY: "Cm"
+  String Ensemble:
+    - @1.5 CHORD [A3,Eb4,A4] 0.375 dyn=63
+    - @2.5 CHORD [A3,Eb4,A4] 0.375 dyn=63
+    - @3.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=63
+    - @4.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=63
+  Harpsichord:
+    - @1.5 CHORD [A3,Eb4,A4] 0.375 dyn=100
+    - @2.5 CHORD [A3,Eb4,A4] 0.375 dyn=100
+    - @3.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=100
+    - @4.5 CHORD [Ab3,Eb4,Ab4] 0.375 dyn=100
+  Pick Bass:
+    - @1.0 NOTE C3 0.875 dyn=100
+    - @2.0 NOTE C3 0.875 dyn=100
+    - @3.0 NOTE C3 0.5 dyn=100
+    - @3.5 NOTE G2 0.5 dyn=100
+    - @4.0 NOTE C3 0.5 dyn=100
+  Saw Lead:
+    - @1.0 NOTE C3 0.875 dyn=85
+    - @1.5 NOTE C4 0.375 dyn=85 voice=2
+    - @2.0 NOTE C3 0.875 dyn=85
+    - @2.5 NOTE C4 0.375 dyn=85 voice=2
+    - @3.0 NOTE C3 0.5 dyn=85
+    - @3.5 NOTE G2 0.5 dyn=85
+    - @4.0 NOTE C3 0.875 dyn=85
+    - @4.5 NOTE C4 0.375 dyn=85 voice=2
+  Finger Bass:
+    - @1.0 NOTE C3 0.875 dyn=100
+    - @2.0 NOTE C3 0.875 dyn=100
+    - @3.0 NOTE C3 0.5 dyn=100
+    - @3.5 NOTE G2 0.5 dyn=100
+    - @4.0 NOTE C3 0.5 dyn=100
+  Electronic Drums:
+    - @1.0 DRUM kick 0.125 dyn=114
+    - @1.0 DRUM hihat_c 0.125 dyn=91
+    - @1.5 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM snare_electric 0.125 dyn=100
+    - @2.0 DRUM hihat_c 0.125 dyn=91
+    - @2.0 DRUM kick 0.125 dyn=114
+    - @2.0 DRUM tambourine 0.125 dyn=123
+    - @2.5 DRUM hihat_c 0.125 dyn=91
+    - @3.0 DRUM kick 0.125 dyn=114
+    - @3.0 DRUM hihat_c 0.125 dyn=91
+    - @3.5 DRUM hihat_c 0.125 dyn=91
+    - @3.5 DRUM snare 0.125 dyn=100
+    - @3.625 DRUM snare 0.125 dyn=100
+    - @3.75 DRUM snare 0.125 dyn=100
+    - @3.875 DRUM snare 0.125 dyn=100
+    - @4.0 DRUM snare_electric 0.125 dyn=100
+    - @4.0 DRUM tambourine 0.125 dyn=123
+    - @4.0 DRUM kick 0.125 dyn=114
+    - @4.0 DRUM hihat_c 0.125 dyn=91
+    - @4.5 DRUM hihat_c 0.125 dyn=91
+  Bright Piano:
+    - @1.5 CHORD [Eb4,A4] 0.375 dyn=81
+    - @2.5 CHORD [Eb4,A4] 0.375 dyn=81
+    - @3.5 NOTE F#5 0.25 dyn=122
+    - @3.5 CHORD [Eb4,Ab4] 0.375 dyn=81 voice=2
+    - @3.75 NOTE F5 0.25 dyn=122
+    - @4.0 NOTE Eb5 0.25 dyn=122
+    - @4.5 NOTE D5 0.25 dyn=122
+    - @4.5 CHORD [Eb4,Ab4] 0.375 dyn=81 voice=2
+
+BAR 53:
+  HARMONY: "C"
+  Pick Bass:
+    - @1.0 NOTE C2 4.0 dyn=100 tie=next
+  Finger Bass:
+    - @1.0 NOTE C2 4.0 dyn=100 tie=next
+  Bright Piano:
+    - @1.0 CHORD [C3,C4,G4,C5,E5] 4.0 dyn=94 tie=next
+
+BAR 54:
+  HARMONY: "C"
+  Pick Bass:
+    - @1.0 NOTE C2 0.5 dyn=100
+  Finger Bass:
+    - @1.0 NOTE C2 0.5 dyn=100
+  Bright Piano:
+    - @1.0 CHORD [C3,C4,G4,C5,E5] 0.5 dyn=94
