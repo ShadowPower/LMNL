@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildMinimapSegments } from './minimap'
+import { buildMinimapSegments, minimapQuarterAtClientX } from './minimap'
 import type { Song } from './types'
 
 const event = (index: number, quarterPosition: number) => ({
@@ -8,6 +8,13 @@ const event = (index: number, quarterPosition: number) => ({
 })
 
 describe('timeline minimap', () => {
+  it('maps the viewport client coordinate instead of a clicked child offset', () => {
+    const bounds = { left: 100, width: 400 }
+    expect(minimapQuarterAtClientX(300, bounds, 32)).toBe(16)
+    expect(minimapQuarterAtClientX(50, bounds, 32)).toBe(0)
+    expect(minimapQuarterAtClientX(550, bounds, 32)).toBe(32)
+  })
+
   it('covers the complete song while capping long arrangements', () => {
     const song = {
       tracks: [

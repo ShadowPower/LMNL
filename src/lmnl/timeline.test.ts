@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { parseLMNL } from './parser'
-import { barAtQuarter, barPositionToQuarter, durationSeconds, quarterSpanForBars, quarterToBarPosition, quarterToSeconds, secondsToQuarter } from './timeline'
+import { barAtQuarter, barPositionToQuarter, buildHarmonySegments, durationSeconds, quarterSpanForBars, quarterToBarPosition, quarterToSeconds, secondsToQuarter } from './timeline'
 
 const CHANGING_SONG = `META:
   title: "Changes"
@@ -102,5 +102,46 @@ BAR 1:
     expect(barAtQuarter(song.barMap, 1e6)?.number).toBe(4)
     expect(quarterToBarPosition(song.barMap, song.signature, -2)).toBeCloseTo(-.5)
     expect(secondsToQuarter(song, -3)).toBe(0)
+  })
+
+  it('merges equal harmony labels across a bar boundary', () => {
+    const song = parseLMNL(`META:
+  title: "Harmony merge"
+  bpm: 120
+  key: C_major
+  sig: 4/4
+TRACKS:
+  - id: Lead | type: pitched
+BAR 1:
+  HARMONY @1.0: "C"
+  HARMONY @3.0: "G7"
+BAR 2:
+  HARMONY @1.0: "G7"
+  HARMONY @3.0: "Am"`)
+
+    expect(buildHarmonySegments(song.harmonies, song.barMap)).toEqual([
+      { label: 'C', start: 0, end: 2 },
+      { label: 'G7', start: 2, end: 6 },
+      { label: 'Am', start: 6, end: 8 },
+    ])
+  })
+
+  it('does not bridge harmony labels across an unmarked start of a bar', () => {
+    const song = parseLMNL(`META:
+  title: "Harmony gap"
+  bpm: 120
+  key: C_major
+  sig: 4/4
+TRACKS:
+  - id: Lead | type: pitched
+BAR 1:
+  HARMONY @3.0: "G7"
+BAR 2:
+  HARMONY @2.0: "G7"`)
+
+    expect(buildHarmonySegments(song.harmonies, song.barMap)).toEqual([
+      { label: 'G7', start: 2, end: 4 },
+      { label: 'G7', start: 5, end: 8 },
+    ])
   })
 })

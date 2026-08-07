@@ -4,7 +4,7 @@ import Editor from './components/Editor'
 import PianoRoll from './components/PianoRoll'
 import AutomationLane from './components/AutomationLane'
 import { BUILT_IN_DEMOS, type BuiltInDemo } from './lmnl/demos'
-import { buildMinimapSegments } from './lmnl/minimap'
+import { buildMinimapSegments, minimapQuarterAtClientX } from './lmnl/minimap'
 import { formatLMNL } from './lmnl/formatter'
 import { midiToPitch, parseLMNL } from './lmnl/parser'
 import { serializeLMNL } from './lmnl/serializer'
@@ -502,7 +502,7 @@ function App() {
         </div>
         <div className={`roll-wrap ${activeTab === 'editor' ? 'mobile-off' : ''}`} data-viewport-start={rollViewport.start} data-viewport-span={rollViewport.span} data-viewport-bar-start={rollViewport.barStart} data-viewport-bar-span={rollViewport.barSpan}><PianoRoll song={song} position={position} selectedTrack={selectedTrack} selected={selected} onSelect={selectEvent} zoom={zoom} onZoom={setZoom} follow={followPlayhead && !reduceMotion} highContrast={highContrast} onViewportChange={updateRollViewport}/></div>
         <AutomationLane song={song} selectedTrack={selectedTrack} viewportBarStart={rollViewport.barStart} viewportBarSpan={rollViewport.barSpan} onSelect={selectEvent}/>
-        <div className="minimap" onClick={e => seek((e.nativeEvent.offsetX / e.currentTarget.clientWidth) * song.quarterLength)}>{minimapSegments.map(segment => <i key={segment.id} style={{ left: `${segment.left}%`, width: `${segment.width}%`, background: segment.background }}/>) }<span style={{ left: `${position / Math.max(1, song.quarterLength) * 100}%` }}/></div>
+        <div className="minimap" onClick={event => seek(minimapQuarterAtClientX(event.clientX, event.currentTarget.getBoundingClientRect(), song.quarterLength))}>{minimapSegments.map(segment => <i key={segment.id} style={{ left: `${segment.left}%`, width: `${segment.width}%`, background: segment.background }}/>) }<span style={{ left: `${position / Math.max(1, song.quarterLength) * 100}%` }}/></div>
       </section>
 
       {(!editorOpen || song.source !== 'lmnl') && <aside className="inspector panel">

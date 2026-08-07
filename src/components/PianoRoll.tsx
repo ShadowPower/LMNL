@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Song, TimelineEvent } from '../lmnl/types'
-import { barPositionToQuarter, quarterToBarPosition } from '../lmnl/timeline'
+import { barPositionToQuarter, buildHarmonySegments, quarterToBarPosition } from '../lmnl/timeline'
 
 interface HitRegion { event: TimelineEvent; x: number; y: number; width: number; height: number }
 
@@ -32,6 +32,7 @@ export default function PianoRoll({ song, position, selectedTrack, selected, onS
   const totalBars = Math.max(song.barMap.length, quarterToBarPosition(song.barMap, song.signature, song.quarterLength), 1)
   const visibleBars = 8 / clamp(zoom, MIN_ZOOM, MAX_ZOOM)
   const maxStart = Math.max(0, totalBars - visibleBars)
+  const harmonySegments = useMemo(() => buildHarmonySegments(song.harmonies, song.barMap), [song.harmonies, song.barMap])
 
   useEffect(() => {
     const start = barPositionToQuarter(song.barMap, song.signature, viewStart)
@@ -175,9 +176,8 @@ export default function PianoRoll({ song, position, selectedTrack, selected, onS
       ctx.fillStyle = item.color; ctx.fillRect(x, 18 + index % 2 * 13, 2, 10)
       ctx.fillStyle = item.color; ctx.font = '8px ui-monospace'; ctx.fillText(item.text, x + 4, 23 + index % 2 * 13)
     })
-    song.harmonies.forEach((harmony, index) => {
-      const next = song.harmonies[index + 1]?.absolutePosition ?? song.barMap.find(bar => bar.number === harmony.bar)?.quarterStart! + (song.barMap.find(bar => bar.number === harmony.bar)?.quarterLength ?? 1)
-      const x = quarterX(harmony.absolutePosition), end = quarterX(next)
+    harmonySegments.forEach(harmony => {
+      const x = quarterX(harmony.start), end = quarterX(harmony.end)
       if (end < keyboard || x > width) return
       ctx.fillStyle = '#6963c9'; ctx.fillRect(Math.max(keyboard, x), 43, Math.max(2, end - Math.max(keyboard, x) - 1), 15)
       ctx.fillStyle = '#fff'; ctx.font = '9px ui-monospace'; ctx.fillText(harmony.label, Math.max(keyboard, x) + 5, 50.5)
@@ -210,7 +210,7 @@ export default function PianoRoll({ song, position, selectedTrack, selected, onS
     const playX = quarterX(position)
     if (playX >= keyboard && playX <= width) { ctx.strokeStyle = '#42d392'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(playX, 0); ctx.lineTo(playX, height); ctx.stroke(); ctx.fillStyle = '#42d392'; ctx.beginPath(); ctx.moveTo(playX - 5, 0); ctx.lineTo(playX + 5, 0); ctx.lineTo(playX, 8); ctx.fill() }
     hits.current = hitRegions
-  }, [song, position, selectedTrack, selected, visibleBars, viewStart, sizeVersion, highContrast])
+  }, [song, position, selectedTrack, selected, visibleBars, viewStart, sizeVersion, highContrast, harmonySegments])
 
   const pointerDown = (event: React.PointerEvent<HTMLCanvasElement>) => {
     event.currentTarget.setPointerCapture(event.pointerId)

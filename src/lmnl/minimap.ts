@@ -13,6 +13,11 @@ const gradient = (colors: string[]) => {
   return `linear-gradient(90deg, ${colors.map((color, index) => `${color} ${index * size}% ${(index + 1) * size}%`).join(', ')})`
 }
 
+export function minimapQuarterAtClientX(clientX: number, bounds: Pick<DOMRect, 'left' | 'width'>, quarterLength: number): number {
+  const ratio = bounds.width > 0 ? Math.max(0, Math.min(1, (clientX - bounds.left) / bounds.width)) : 0
+  return ratio * Math.max(0, quarterLength)
+}
+
 export function buildMinimapSegments(song: Pick<Song, 'events' | 'tracks' | 'quarterLength'>, maxSegments = 512): MinimapSegment[] {
   const length = Math.max(1, song.quarterLength)
   const colors = new Map(song.tracks.map(track => [track.id, track.color]))

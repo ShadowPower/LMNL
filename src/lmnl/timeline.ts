@@ -1,4 +1,10 @@
-import type { BarInfo, Song, TempoChange, TimelineEvent } from './types'
+import type { BarInfo, Harmony, Song, TempoChange, TimelineEvent } from './types'
+
+export interface HarmonySegment {
+  label: string
+  start: number
+  end: number
+}
 
 export function normalizeTempoMap(changes: TempoChange[], fallbackBpm: number): TempoChange[] {
   const sorted = [...changes].sort((a, b) => a.quarterPosition - b.quarterPosition || a.line - b.line)
@@ -94,6 +100,30 @@ export function quarterSpanForBars(barMap: BarInfo[], signature: [number, number
   const measured = last.quarterStart + last.quarterLength - bars[0].quarterStart
   const missing = Math.max(0, count - bars.length)
   return measured + missing * (last.quarterLength || fallbackLength)
+}
+
+export function buildHarmonySegments(harmonies: Harmony[], barMap: BarInfo[]): HarmonySegment[] {
+  const bars = new Map(barMap.map(bar => [bar.number, bar]))
+  const ordered = [...harmonies].sort((a, b) => a.absolutePosition - b.absolutePosition || a.position - b.position)
+  const segments: HarmonySegment[] = []
+
+  ordered.forEach((harmony, index) => {
+    const bar = bars.get(harmony.bar)
+    if (!bar) return
+    const barEnd = bar.quarterStart + bar.quarterLength
+    const next = ordered[index + 1]
+    const end = next?.bar === harmony.bar ? Math.min(next.absolutePosition, barEnd) : barEnd
+    if (end <= harmony.absolutePosition) return
+
+    const previous = segments.at(-1)
+    if (previous?.label === harmony.label && Math.abs(previous.end - harmony.absolutePosition) < 1e-8) {
+      previous.end = end
+    } else {
+      segments.push({ label: harmony.label, start: harmony.absolutePosition, end })
+    }
+  })
+
+  return segments
 }
 
 export function mergeTiedNotes(events: TimelineEvent[]): TimelineEvent[] {
