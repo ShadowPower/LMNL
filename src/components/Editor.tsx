@@ -38,13 +38,29 @@ export default function Editor({ value, onChange, activeLines, followLine, issue
         '.cm-scroller': { fontFamily: '"SFMono-Regular", Consolas, monospace', fontSize: 'var(--editor-font-size)' },
         '.cm-content': { padding: '14px 0', caretColor: '#ffffff' },
         '.cm-gutters': { background: '#0b111e', color: '#516079', border: 'none' },
+        '.cm-tooltip-hover, .cm-tooltip.cm-tooltip-lint': {
+          maxWidth: 'min(420px, calc(100vw - 24px))',
+          overflow: 'hidden',
+          border: '1px solid #3a465b',
+          borderRadius: '4px',
+          backgroundColor: '#161f30',
+          color: '#e7ecf5',
+          boxShadow: '0 8px 24px #050810b3',
+          fontFamily: 'Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+          fontSize: '11px',
+          lineHeight: '1.5',
+        },
+        '.cm-tooltip-lint .cm-diagnostic': { padding: '7px 10px', borderLeftWidth: '3px' },
+        '.cm-tooltip-lint .cm-diagnostic-error': { borderLeftColor: '#ff6b7a' },
+        '.cm-tooltip-lint .cm-diagnostic-warning': { borderLeftColor: '#e4b85c' },
+        '.cm-tooltip-lint .cm-diagnosticText': { color: '#e7ecf5' },
         '.cm-activeLine': { background: '#19243a' },
         '.cm-activeLineGutter': { background: '#26344b', color: '#eef3fa' },
         '.cm-active-event': { background: '#2c2956 !important', boxShadow: 'inset 3px 0 #8c82ff' },
         '.cm-cursor, .cm-dropCursor': { borderLeftColor: '#ffffff', borderLeftWidth: '2px' },
         '&.cm-focused .cm-selectionBackground, .cm-selectionBackground': { background: '#33415c !important' },
         '&.cm-focused': { outline: 'none' },
-      })
+      }, { dark: true })
     ] }) })
     return () => view.current?.destroy()
   }, [])
