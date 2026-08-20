@@ -1,0 +1,4 @@
+interface:
+  display_name: "专业编曲技巧"
+  short_description: "系统掌握高级和声、对位、律动、配器、曲式与多风格编曲方法"
+  default_prompt: "使用 $arrange-music 为这首曲子设计一套专业、具体且可执行的编曲方案。"

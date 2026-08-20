@@ -1,0 +1,4 @@
+interface:
+  display_name: "LMNL 与 MIDI"
+  short_description: "编写和检查 LMNL，或在 LMNL 与 MIDI 之间转换"
+  default_prompt: "使用 $lmnl-skill 处理这份 LMNL 或 MIDI 文件。"
